@@ -1,0 +1,1588 @@
+skuId,armSkuName,unitPrice,meterName,productName
+DZH318Z0R67S/006W,Standard_NC320ds_xl_RTXPRO6000BSE_v6,2.95,NC320dsxlRTX6Kv6 Spot,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006W,Standard_NC320ds_xl_RTXPRO6000BSE_v6,7.0276,NC320dsxlRTX6Kv6 Spot,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006W,Standard_NC320ds_xl_RTXPRO6000BSE_v6,0.00604,NC320dsxlRTX6Kv6 Spot,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006W,Standard_NC320ds_xl_RTXPRO6000BSE_v6,4.0836,NC320dsxlRTX6Kv6 Spot,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z09B6C/000H,Standard_DC8as_v5,0.0688,DC8as v5 Low Priority,DCasv5-series Linux
+DZH318Z0H7DN/00B7,Standard_FX64mds_v2,4.679,FX64mds v2 Low Priority,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/00B7,Standard_FX64mds_v2,1.751,FX64mds v2 Low Priority,Virtual Machines FXmdsv2 Series Windows
+DZH318Z093X0/045L,Standard_E112iads_v5,1.614,E112iads v5 Low Priority,Virtual Machines Eadsv5 Series
+DZH318Z0K1LG/000H,Standard_HX176-48rs,6.694,HX176-48rs Low Priority,Virtual Machines HXrs Windows
+DZH318Z0K1LG/000H,Standard_HX176-48rs,1.728,HX176-48rs Low Priority,Virtual Machines HXrs Windows
+DZH318Z0BQ4W/04DL,Standard_M32ts,0.500254,M32ts Spot,Virtual Machines MS Series
+DZH318Z0CM29/0058,Standard_E48a_v4,0.614779,E48a v4/E48as v4 Spot,Virtual Machines Eav4 Series
+DZH318Z08M9J/003F,Standard_E8_v5,0.101,E8 v5 Low Priority,Virtual Machines Ev5 Series
+DZH318Z093WZ/00JN,Standard_E8-4as_v5,0.0904,E8-4as v5 Low Priority,Virtual Machines Easv5 Series
+DZH318Z0BXDW/001W,Standard_H16_Promo,1.085,H16,Virtual Machines H Promo Series
+DZH318Z0BQ4W/00FQ,Standard_M8ms,1.5365,M8ms,Virtual Machines MS Series
+DZH318Z0BQPT/00MP,Standard_GS2,0.225456,GS2 Spot,Virtual Machines GS Series Windows
+DZH318Z0BQPT/00MP,Standard_GS2,0.20328,GS2 Spot,Virtual Machines GS Series Windows
+DZH318Z0CSHL/001N,Standard_E32-8s_v4,0.438883,E32-8s v4 Spot,Virtual Machines Esv4 Series
+DZH318Z0D1L2/00TW,Standard_D48d_v4,0.542,D48d v4 Low Priority,Virtual Machines Ddv4 Series
+DZH318Z0BXFD/0007,Standard_NC24r_Promo,2.846,NC24r,Virtual Machines NC Promo Series Windows
+DZH318Z09B68/000M,Standard_EC96as_v5,1.086427,EC96as_v5 Spot,ECasv5-series Linux
+DZH318Z0BPW5/01WK,Standard_M32-8ms,1.55742,M32-8ms Spot,Virtual Machines MS Series Windows
+DZH318Z0BPW5/01WK,Standard_M32-8ms,1.135781,M32-8ms Spot,Virtual Machines MS Series Windows
+DZH318Z092R4/00BZ,Standard_E32-16ads_v5,1.427,E32-16ads v5 Low Priority,Eadsv5 Series CloudServices
+DZH318Z0FRG8/004Q,Standard_M128-64bs_v3,2.607528,Standard_M128-64bs_v3 Spot,Virtual Machines Mbsv3 Series Windows
+DZH318Z0FRG8/004Q,Standard_M128-64bs_v3,2.062368,Standard_M128-64bs_v3 Spot,Virtual Machines Mbsv3 Series Windows
+DZH318Z0TBL2/00M3,Standard_E4ads_v7,0.053592,E4ads v7 Spot,Virtual Machines Eadsv7 Series
+DZH318Z092S2/00FG,Standard_D64pls_v5,0.442381,D64pls v5 Spot,Virtual Machines Dplsv5 Series
+DZH318Z0DB0Z/0026,Esv4_Type1,4.435,Esv4 Type1,ESv4 Series Dedicated Host
+DZH318Z0TBKC/00LS,Standard_F16-8ams_v7,0.400646,F16-8ams v7 Spot,Virtual Machines Famsv7 Series Windows
+DZH318Z0TBKC/00LS,Standard_F16-8ams_v7,0.264634,F16-8ams v7 Spot,Virtual Machines Famsv7 Series Windows
+DZH318Z08M99/00MV,Standard_D8lds_v5,0.172283,D8lds v5 Spot,Virtual Machines Dldsv5 Series Windows
+DZH318Z08M99/00MV,Standard_D8lds_v5,0.086784,D8lds v5 Spot,Virtual Machines Dldsv5 Series Windows
+DZH318Z08M99/00MV,Standard_D8lds_v5,0.085018,D8lds v5 Spot,Virtual Machines Dldsv5 Series Windows
+DZH318Z0K7CZ/00SX,Standard_M48ds_1_v3,1.223376,Standard_M48ds_1_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0FG7F/0029,Standard_DC48as_v6,0.436454,DC48asv6 Spot,Virtual Machines DCasv6 series
+DZH318Z093WX/02V6,Standard_E112iads_v5,13.222,E112iads v5,Virtual Machines Eadsv5 Series Windows
+DZH318Z093WX/02V6,Standard_E112iads_v5,8.07,E112iads v5,Virtual Machines Eadsv5 Series Windows
+DZH318Z0M2SH/005M,Standard_L16as_v4,2.112,L16as v4,Virtual Machines Lasv4 Series Windows
+DZH318Z0M2SH/005M,Standard_L16as_v4,1.376,L16as v4,Virtual Machines Lasv4 Series Windows
+DZH318Z0LM94/001L,Standard_NV4ads_V710_v5,0.0667,NV4adsV710v5 Low Priority,Virtual Machines NVadsV710v5 Series
+DZH318Z0CM2B/001L,Standard_D2a_v4,0.0192,D2a v4/D2as v4 Low Priority,Virtual Machines Dav4 Series
+DZH318Z0BX5L/039H,Standard_M128ms_v2,26.269,M128ms_v2,Virtual Machines MSv2 Series
+DZH318Z0K7CZ/010C,Standard_M12ds_v3,0.301224,Standard_M12ds_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0BPRT/00PK,Standard_A8,0.195,A8 Low Priority,Virtual Machines A Series
+DZH318Z0K9JD/01NP,Standard_B16als_v2,0.606,B16als v2,Basv2 Series Cloud Services
+DZH318Z08NRF/00H1,Standard_DC32ds_v3,3.616,DC32ds_v3,DCdsv3 Series Linux
+DZH318Z0FG7C/0077,Standard_DC16ads_v6,0.912,DC16adsv6,Virtual Machines DCadsv6 series
+DZH318Z0BDCH/008B,Standard_EC48ads_cc_v5,3.144,EC48adscc v5,Virtual Machines ECadsccv5 Series
+DZH318Z0TBH5/003D,Standard_D2als_v7,0.0804,D2als v7,Virtual Machines Dalsv7 Series
+DZH318Z08NR7/005R,Standard_L48s_v3,4.176,L48s v3,Virtual Machines Lsv3 Series
+DZH318Z0G1H0/006C,Standard_E2ps_v6,0.026517,E2ps v6 Spot,Virtual Machines Epsv6 Series
+DZH318Z0TBJH/0001,Standard_E16-4as_v7,0.312312,E16-4as v7 Spot,Virtual Machines Easv7 Series Windows
+DZH318Z0TBJH/0001,Standard_E16-4as_v7,0.176299,E16-4as v7 Spot,Virtual Machines Easv7 Series Windows
+DZH318Z0K1LF/0023,Standard_HX176-144rs,1.728,HX176-144rs Low Priority,Virtual Machines HXrs Series
+DZH318Z0FG7C/006T,Standard_DC2ads_v6,0.114,DC2adsv6,Virtual Machines DCadsv6 series
+DZH318Z0F6ZS/0022,Standard_EC2ads_v6,0.145,EC2adsv6,Virtual Machines ECadsv6 series Linux
+DZH318Z0F5F9/0044,Standard_D64ads_v6,6.592,D64ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0F5F9/0044,Standard_D64ads_v6,3.648,D64ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0M2SF/008R,Standard_L4as_v4,0.067424,L4as v4 Spot,Virtual Machines Lasv4 Series
+DZH318Z0M2SF/008R,Standard_L4as_v4,0.069144,L4as v4 Spot,Virtual Machines Lasv4 Series
+DZH318Z0GNGZ/007G,Standard_D48ls_v6,4.35,D48ls v6,Virtual Machines Dlsv6 Series Windows
+DZH318Z0GNGZ/007G,Standard_D48ls_v6,2.142,D48ls v6,Virtual Machines Dlsv6 Series Windows
+DZH318Z0G1GP/000B,Standard_D48pls_v6,0.349234,D48pls v6 Spot,Virtual Machines Dplsv6 Series
+DZH318Z0K7CZ/00T9,Standard_M96ds_2_v3,2.646,Standard_M96ds_2_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0FRGC/0068,Standard_M176bds_v3,16.11,Standard_M176bds_v3,Virtual Machines Mbdsv3 Series
+DZH318Z0S1W2/00BL,Standard_E2bs_v6,0.266,Standard_E2bs_v6,Virtual Machines Ebsv6-Series Windows
+DZH318Z0F6ZS/0020,Standard_EC8ads_v6,0.116,EC8adsv6 Low Priority,Virtual Machines ECadsv6 series Linux
+DZH318Z0CHCB/0008,Standard_NP20s,0.60984,NP20s Spot,Virtual Machines NP Series
+DZH318Z0CSHJ/0014,Standard_D8s_v4,0.384,D8s v4,Virtual Machines Dsv4 Series
+DZH318Z09B6C/000F,Standard_DC96as_v5,4.128,DC96as v5,DCasv5-series Linux
+DZH318Z09TGJ/0023,Standard_NC48ads_A100_v4,1.469,NC48ads_A100_v4 Low Priority,NCads A100 v4 Series Linux
+DZH318Z0G1GS/006M,Standard_E32pds_v6,1.872,E32pds v6,Virtual Machines Epdsv6 Series
+DZH318Z0H7F2/005V,Standard_FX2ms_v2,0.125,FX2ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/005V,Standard_FX2ms_v2,0.0443,FX2ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z096SN/00RN,Standard_E96-24ds_v5,6.912,E96-24ds v5,Virtual Machines Edsv5 Series
+DZH318Z0CSHK/041G,Standard_E80ids_v4,5.76,E80ids v4,Virtual Machines Edsv4 Series
+DZH318Z096SR/014M,Standard_E4s_v5,0.057506,E4s v5 Spot,Virtual Machines Esv5 Series
+DZH318Z09LR5/0032,Standard_E48bs_v5,0.715,E48bs v5 Low Priority,Virtual Machines Ebsv5 Series
+DZH318Z0G1H0/00KR,Standard_E96ps_v6,1.272918,E96ps v6 Spot,Virtual Machines Epsv6 Series
+DZH318Z0BQM3/0056,Standard_L48s_v2,3.744,L48s v2,Virtual Machines LSv2 Series
+DZH318Z0CM92/0028,Standard_E2as_v4,0.218,E2as v4,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/0028,Standard_E2as_v4,0.126,E2as v4,Virtual Machines Easv4 Series Windows
+DZH318Z08LV0/006J,Standard_M64ds_v2,3.845,M64ds_v2 Low Priority,Virtual Machines MdSv2 Series Windows
+DZH318Z08LV0/006J,Standard_M64ds_v2,1.334,M64ds_v2 Low Priority,Virtual Machines MdSv2 Series Windows
+DZH318Z0BDL6/001P,Standard_DC4as_cc_v5,0.172,DC4ascc v5,Virtual Machines DCasccv5 Series
+DZH318Z0BQ4C/025C,Standard_DS13-2_v2,0.148,DS13 v2 Low Priority,Virtual Machines DSv2 Series
+DZH318Z0G1GK/0032,Standard_D48plds_v6,0.399485,D48plds v6 Spot,Virtual Machines Dpldsv6 Series
+DZH318Z0G1GK/0032,Standard_D48plds_v6,0.439358,D48plds v6 Spot,Virtual Machines Dpldsv6 Series
+DZH318Z0BDCG/000R,Standard_EC48ads_cc_v5,5.352,EC48adscc v5,Virtual Machines ECadsccv5 Series Windows
+DZH318Z0BDCG/000R,Standard_EC48ads_cc_v5,3.144,EC48adscc v5,Virtual Machines ECadsccv5 Series Windows
+DZH318Z0CM93/004Q,Standard_D32as_v4,0.566406,D32as v4 Spot,Virtual Machines Dasv4 Series Windows
+DZH318Z0CM93/004Q,Standard_D32as_v4,0.595584,D32as v4 Spot,Virtual Machines Dasv4 Series Windows
+DZH318Z0CM93/004Q,Standard_D32as_v4,0.283853,D32as v4 Spot,Virtual Machines Dasv4 Series Windows
+DZH318Z0CM93/004Q,Standard_D32as_v4,0.304128,D32as v4 Spot,Virtual Machines Dasv4 Series Windows
+DZH318Z0BPRB/004B,Basic_A3,0.0352,A3 Low Priority,Virtual Machines A Series Basic
+DZH318Z09JCM/00D6,Standard_NV36ads_A10_v5,4.856,NV36ads A10 v5,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z09JCM/00D6,Standard_NV36ads_A10_v5,3.2,NV36ads A10 v5,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z0BQ4B/00HG,Standard_D3,0.0616,D3/DS3 Low Priority,Virtual Machines D Series
+DZH318Z09JCM/00D2,Standard_NV36adms_A10_v5,6.176,NV36adms A10 v5,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z09JCM/00D2,Standard_NV36adms_A10_v5,4.52,NV36adms A10 v5,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z0M2SH/004W,Standard_L2as_v4,0.053064,L2as v4 Spot,Virtual Machines Lasv4 Series Windows
+DZH318Z0M2SH/004W,Standard_L2as_v4,0.034572,L2as v4 Spot,Virtual Machines Lasv4 Series Windows
+DZH318Z0R67S/006B,Standard_NC32ds_xl_RTXPRO6000BSE_v6,1.475,NC32dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006B,Standard_NC32ds_xl_RTXPRO6000BSE_v6,3.247,NC32dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006B,Standard_NC32ds_xl_RTXPRO6000BSE_v6,0.00262,NC32dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006B,Standard_NC32ds_xl_RTXPRO6000BSE_v6,1.775,NC32dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0TBL2/009T,Standard_E8-2ads_v7,0.581,E8-2ads v7,Virtual Machines Eadsv7 Series
+DZH318Z09B66/000N,Standard_EC96as_v5,3.936,EC96as_v5 Low Priority,ECasv5-series Windows
+DZH318Z09B66/000N,Standard_EC96as_v5,1.085,EC96as_v5 Low Priority,ECasv5-series Windows
+DZH318Z08NRF/00GR,Standard_DC8ds_v3,0.181,DC8ds_v3 Low Priority,DCdsv3 Series Linux
+DZH318Z0D1MV/00FN,Standard_D8_v4,0.301,D8 v4 Low Priority,Virtual Machines Dv4 Series Windows
+DZH318Z0D1MV/00FN,Standard_D8_v4,0.0768,D8 v4 Low Priority,Virtual Machines Dv4 Series Windows
+DZH318Z092R4/00BM,Standard_E96-48ads_v5,10.704,E96-48ads v5,Eadsv5 Series CloudServices
+DZH318Z0DWTB/002G,Standard_D96as_v6,0.854168,D96as v6 Spot,Virtual Machines Dasv6 Series
+DZH318Z0DWTB/002G,Standard_D96as_v6,0.875958,D96as v6 Spot,Virtual Machines Dasv6 Series
+DZH318Z0CM92/004J,Standard_E48as_v4,0.966874,E48as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004J,Standard_E48as_v4,1.063666,E48as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004J,Standard_E48as_v4,0.558835,E48as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004J,Standard_E48as_v4,0.614779,E48as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0D1L3/00LQ,Standard_E8_v4,0.349,E8 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z0D1L3/00LQ,Standard_E8_v4,0.101,E8 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z08MC5/00GM,Standard_D4ds_v5,0.41,D4ds v5,Virtual Machines Ddsv5 Series Windows
+DZH318Z08MC5/00GM,Standard_D4ds_v5,0.226,D4ds v5,Virtual Machines Ddsv5 Series Windows
+DZH318Z0H7F2/0070,Standard_FX48ms_v2,1.389696,FX48ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/0070,Standard_FX48ms_v2,1.528816,FX48ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/0070,Standard_FX48ms_v2,0.981658,FX48ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/0070,Standard_FX48ms_v2,1.07993,FX48ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0BQM2/000G,Standard_NC24s_v3,2.448,NC24s v3 Low Priority,Virtual Machines NCSv3 Series
+DZH318Z0G1GH/000N,Standard_D4pds_v6,0.184,D4pds v6,Virtual Machines Dpdsv6 Series
+DZH318Z093WZ/00LQ,Standard_E16as_v5,0.181,E16as v5 Low Priority,Virtual Machines Easv5 Series
+DZH318Z0GNHP/001G,Standard_E64-32ds_v6,8.177,E64-32ds v6,Virtual Machines Edsv6 Series Windows
+DZH318Z0GNHP/001G,Standard_E64-32ds_v6,5.233,E64-32ds v6,Virtual Machines Edsv6 Series Windows
+DZH318Z0GNHF/005T,Standard_D96s_v6,2.05809,D96s v6 Spot,Virtual Machines Dsv6 Series Windows
+DZH318Z0GNHF/005T,Standard_D96s_v6,1.07452,D96s v6 Spot,Virtual Machines Dsv6 Series Windows
+DZH318Z0BQ4W/04JX,Standard_M8-2ms,0.283945,M8-2ms Spot,Virtual Machines MS Series
+DZH318Z0H7F3/00TX,Standard_FX16-4ms_v2,1.771,FX16-4ms v2,Virtual Machines FXmsv2 Series
+DZH318Z0H7F2/00XM,Standard_FX32-8ms_v2,5.013,FX32-8ms v2,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/00XM,Standard_FX32-8ms_v2,3.541,FX32-8ms v2,Virtual Machines FXmsv2 Series Windows
+DZH318Z0BP44/002H,Standard_L48s_v2,5.952,L48s v2,Virtual Machines LSv2 Series Windows
+DZH318Z0BP44/002H,Standard_L48s_v2,3.744,L48s v2,Virtual Machines LSv2 Series Windows
+DZH318Z0K9JM/0097,Standard_B2ps_v2,0.0764,B2ps v2,Bpsv2 Series Cloud Services
+DZH318Z08NR0/00H0,Standard_DC1s_v3,0.096,DC1s_v3,DCsv3 Series Linux
+DZH318Z0M7XV/001X,Standard_EC8es_v6,0.529,EC8esv6,Virtual Machines ECesv6 Series
+DZH318Z0F5F8/0089,Standard_D64ads_v6,0.73,D64ads v6 Low Priority,Virtual Machines Dadsv6 Series
+DZH318Z092SH/00G9,Standard_E4pds_v5,0.042504,E4pds v5 Spot,Virtual Machines Epdsv5 Series
+DZH318Z092SH/00G9,Standard_E4pds_v5,0.046759,E4pds v5 Spot,Virtual Machines Epdsv5 Series
+DZH318Z092QW/0010,Standard_E96-48as_v5,9.84,E96-48as v5,Easv5 Series CloudServices
+DZH318Z0BX63/0011,Standard_M208s_v2,12.751,M208s v2 Low Priority,Virtual Machines MSv2 Series Windows
+DZH318Z0BX63/0011,Standard_M208s_v2,4.462,M208s v2 Low Priority,Virtual Machines MSv2 Series Windows
+DZH318Z08W0R/003C,Standard_D4as_v5,0.142,D4as v5 Low Priority,Dasv5 Series Cloud Services
+DZH318Z08MC6/00J5,Standard_D16ds_v5,0.904,D16ds v5,Virtual Machines Ddsv5 Series
+DZH318Z0TBJM/004Q,Standard_F48ads_v7,6.324,F48ads v7,Virtual Machines Fadsv7 Series Windows
+DZH318Z0TBJM/004Q,Standard_F48ads_v7,4.116,F48ads v7,Virtual Machines Fadsv7 Series Windows
+DZH318Z0BPVW/00HV,Standard_D14,0.398135,D14/DS14 Spot,Virtual Machines D Series Windows
+DZH318Z0BPVW/00HV,Standard_D14,0.290513,D14/DS14 Spot,Virtual Machines D Series Windows
+DZH318Z08W28/0005,Dadsv5_Type1,6.345,Dadsv5 Type1,Dadsv5 Series Dedicated Host
+DZH318Z0F6ZT/002G,Standard_EC48ads_v6,1.140308,EC48adsv6 Spot,Virtual Machines ECadsv6 series Windows
+DZH318Z0F6ZT/002G,Standard_EC48ads_v6,0.69804600000000006,EC48adsv6 Spot,Virtual Machines ECadsv6 series Windows
+DZH318Z08W2P/004M,Standard_D96ads_v5,3.744,D96ads v5 Low Priority,Virtual Machines Dadsv5 Series Windows
+DZH318Z08W2P/004M,Standard_D96ads_v5,0.989,D96ads v5 Low Priority,Virtual Machines Dadsv5 Series Windows
+DZH318Z0KN53/0046,Standard_ND96isr_H100_v5,98.32,ND96isrH100v5,Virtual Machines NDsr H100 v5 Series
+DZH318Z0FD25/01FN,Standard_M624s-156_12_v3,117.7788,Standard_M624-156s_12_v3,Virtual Machines Msv3 High Memory Series Windows
+DZH318Z0FD25/01FN,Standard_M624s-156_12_v3,110.6028,Standard_M624-156s_12_v3,Virtual Machines Msv3 High Memory Series Windows
+DZH318Z0BX5L/03M1,Standard_M64s_v2,1.193623,M64s_v2 Spot,Virtual Machines MSv2 Series
+DZH318Z0FZ0B/003T,Standard_F16als_v6,0.968,F16als v6,Virtual Machines Falsv6 Series
+DZH318Z0TBL1/002B,Standard_E4-2ads_v7,0.474,E4-2ads v7,Virtual Machines Eadsv7 Series Windows
+DZH318Z0TBL1/002B,Standard_E4-2ads_v7,0.29,E4-2ads v7,Virtual Machines Eadsv7 Series Windows
+DZH318Z0CM2B/003S,Standard_D2a_v4,0.019008,D2a v4/D2as v4 Spot,Virtual Machines Dav4 Series
+DZH318Z0TBJT/005Q,Standard_D96alds_v7,1.749574,D96alds v7 Spot,Virtual Machines Daldsv7 Series Windows
+DZH318Z0TBJT/005Q,Standard_D96alds_v7,0.889779,D96alds v7 Spot,Virtual Machines Daldsv7 Series Windows
+DZH318Z0F6ZS/001C,Standard_EC16ads_v6,0.232,EC16adsv6 Low Priority,Virtual Machines ECadsv6 series Linux
+DZH318Z0BPW5/0022,Standard_M128ms,35.814,M128ms,Virtual Machines MS Series Windows
+DZH318Z0BPW5/0022,Standard_M128ms,26.688,M128ms,Virtual Machines MS Series Windows
+DZH318Z096T1/0721,Standard_E104is_v5,2.956981,E104is v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/0721,Standard_E104is_v5,2.906618,E104is v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/0721,Standard_E104is_v5,1.776526,E104is v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/0721,Standard_E104is_v5,1.644637,E104is v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z0BPW4/0010,Standard_DS11,0.264,DS11,Virtual Machines DS Series Windows
+DZH318Z0BPW4/0010,Standard_DS11,0.193,DS11,Virtual Machines DS Series Windows
+DZH318Z0CSHB/00CG,Standard_E8-2ds_v4,0.944,E8-2ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00CG,Standard_E8-2ds_v4,0.576,E8-2ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z09B62/000L,Standard_EC8ads_v5,0.105,EC8ads_v5 Low Priority,ECadsv5-series Linux
+DZH318Z0H7DR/0119,Standard_FX48-12mds_v2,1.334664,FX48-12mds v2 Spot,Virtual Machines FXmdsv2 Series
+DZH318Z0BQ4X/0066,Standard_F2s_v2,0.0169,F2s v2 Low Priority,Virtual Machines FSv2 Series
+DZH318Z0M80J/006B,Standard_EC128es_v6,14.355,EC128esv6,Virtual Machines ECesv6 Series Windows
+DZH318Z0M80J/006B,Standard_EC128es_v6,8.467,EC128esv6,Virtual Machines ECesv6 Series Windows
+DZH318Z08W0R/002Q,Standard_D64as_v5,2.278,D64as v5 Low Priority,Dasv5 Series Cloud Services
+DZH318Z0BPVL/00XN,Standard_D16_v3,0.277939,D16 v3/D16s v3 Spot,Virtual Machines Dv3 Series Windows
+DZH318Z0BPVL/00XN,Standard_D16_v3,0.283354,D16 v3/D16s v3 Spot,Virtual Machines Dv3 Series Windows
+DZH318Z0BPVL/00XN,Standard_D16_v3,0.141926,D16 v3/D16s v3 Spot,Virtual Machines Dv3 Series Windows
+DZH318Z0BPVL/00XN,Standard_D16_v3,0.144691,D16 v3/D16s v3 Spot,Virtual Machines Dv3 Series Windows
+DZH318Z0R685/0021,Standard_NC8lds_xl_RTXPRO6000BSE_v6,0.1354,NC8ldsxlRTX6Kv6 Spot,Virtual Machines NCldsxlRTX6kv6
+DZH318Z0GNH4/009P,Standard_D2lds_v6,0.202,D2lds v6,Virtual Machines Dldsv6 Series Windows
+DZH318Z0GNH4/009P,Standard_D2lds_v6,0.11,D2lds v6,Virtual Machines Dldsv6 Series Windows
+DZH318Z0FG7F/0026,Standard_DC32as_v6,0.291,DC32asv6 Low Priority,Virtual Machines DCasv6 series
+DZH318Z0BPRT/004D,Standard_A2,0.12,A2,Virtual Machines A Series
+DZH318Z08NRF/00GP,Standard_DC1ds_v3,0.022916,DC1ds_v3 Spot,DCdsv3 Series Linux
+DZH318Z0D1MV/00G1,Standard_D64_v4,1.19177,D64 v4 Spot,Virtual Machines Dv4 Series Windows
+DZH318Z0D1MV/00G1,Standard_D64_v4,0.608563,D64 v4 Spot,Virtual Machines Dv4 Series Windows
+DZH318Z0BXNG/00DV,Standard_HB60-45rs,2.016,HB60-45rs Low Priority,Virtual Machines HBS Series Windows
+DZH318Z0BXNG/00DV,Standard_HB60-45rs,0.456,HB60-45rs Low Priority,Virtual Machines HBS Series Windows
+DZH318Z0BXNH/00BW,Standard_HC44-16rs,5.192,HC44-16rs,Virtual Machines HCS Series Windows
+DZH318Z0BXNH/00BW,Standard_HC44-16rs,3.168,HC44-16rs,Virtual Machines HCS Series Windows
+DZH318Z0BQ4S/00GV,Standard_DS2,0.0308,DS2 Low Priority,Virtual Machines DS Series
+DZH318Z09JCN/00F0,Standard_NV6ads_A10_v5,0.454,NV6ads A10 v5,Virtual Machines NVadsA10v5 Series
+DZH318Z0F5DN/0020,Standard_D32als_v6,2.758,D32als v6,Virtual Machines Dalsv6 Series Windows
+DZH318Z0F5DN/0020,Standard_D32als_v6,1.286,D32als v6,Virtual Machines Dalsv6 Series Windows
+DZH318Z0CSHH/004H,Standard_D4ds_v4,0.41,D4ds v4,Virtual Machines Ddsv4 Series Windows
+DZH318Z0CSHH/004H,Standard_D4ds_v4,0.226,D4ds v4,Virtual Machines Ddsv4 Series Windows
+DZH318Z096SN/038K,Standard_E104ids_v5,1.816258,E104ids v5 Spot,Virtual Machines Edsv5 Series
+DZH318Z0TBJG/004L,Standard_E128-64as_v7,7.629,E128-64as v7,Virtual Machines Easv7 Series
+DZH318Z0M2S2/0063,Standard_L48s_v4,0.771725,L48s v4 Spot,Virtual Machines Lsv4 Series
+DZH318Z0M2S2/0063,Standard_L48s_v4,0.848563,L48s v4 Spot,Virtual Machines Lsv4 Series
+DZH318Z0BPW1/00ZX,Standard_A8_v2,0.11304,A8 v2 Spot,Virtual Machines Av2 Series Windows
+DZH318Z0BPW1/00ZX,Standard_A8_v2,0.075172,A8 v2 Spot,Virtual Machines Av2 Series Windows
+DZH318Z08MC6/000M,Standard_D48ds_v5,0.600437,D48ds v5 Spot,Virtual Machines Ddsv5 Series
+DZH318Z092QW/0035,Standard_E16-8as_v5,1.64,E16-8as v5,Easv5 Series CloudServices
+DZH318Z0M80M/0083,Standard_EC32eds_v6,2.616,EC32edsv6,Virtual Machines ECedsv6 Series
+DZH318Z0K7B2/01BH,Standard_M176s_4_v3,4.98,Standard_M176s_4_v3 Low Priority,Virtual Machines Msv3 Medium Memory Series Linux
+DZH318Z0CM29/0055,Standard_E4a_v4,0.051232,E4a v4/E4as v4 Spot,Virtual Machines Eav4 Series
+DZH318Z0GNHM/00S5,Standard_E8ds_v6,0.654,E8ds v6,Virtual Machines Edsv6 Series
+DZH318Z08NR0/00GV,Standard_DC8s_v3,0.768,DC8s_v3,DCsv3 Series Linux
+DZH318Z0K7D1/020D,Standard_M176ds-88_4_v3,6.1036,Standard_M176-88ds_4_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/020D,Standard_M176ds-88_4_v3,5.294,Standard_M176-88ds_4_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7B3/019B,Standard_M176s_4_v3,6.0984,Standard_M176s_4_v3 Spot,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K7B3/019B,Standard_M176s_4_v3,4.603368,Standard_M176s_4_v3 Spot,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K9K9/01F6,Standard_B2ls_v2,0.00832,B2ls v2 Low Priority,Virtual Machines Bsv2 Series
+DZH318Z096SN/00VL,Standard_E2ds_v5,0.0288,E2ds v5 Low Priority,Virtual Machines Edsv5 Series
+DZH318Z0K9K9/01G8,Standard_B8s_v2,0.2997,B8s v2 Spot,Virtual Machines Bsv2 Series
+DZH318Z0H7DR/00DS,Standard_FX64mds_v2,8.753,FX64mds v2,Virtual Machines FXmdsv2 Series
+DZH318Z0CGR8/00D2,Standard_HB120-64rs_v2,0.72,HB120-64rs v2 Low Priority,Virtual Machines HBSv2 Series
+DZH318Z0H7F3/00CW,Standard_FX24ms_v2,2.656,FX24ms v2,Virtual Machines FXmsv2 Series
+DZH318Z0BDCH/008L,Standard_EC20ads_cc_v5,0.262,EC20adscc v5 Low Priority,Virtual Machines ECadsccv5 Series
+DZH318Z0D1L4/008J,Standard_D4_v4,0.038035,D4 v4 Spot,Virtual Machines Dv4 Series
+DZH318Z0BQPW/004F,Standard_DS15_v2,1.056,DS15 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/004F,Standard_DS15_v2,0.371,DS15 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z08VHS/0029,Mdsv2MedMem_Type1,14.674,Mdsv2MedMem Type1,MdSv2 Series Dedicated Host
+DZH318Z0CSHB/00CV,Standard_E8-2ds_v4,0.219291,E8-2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00CV,Standard_E8-2ds_v4,0.215987,E8-2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00CV,Standard_E8-2ds_v4,0.12672,E8-2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00CV,Standard_E8-2ds_v4,0.124474,E8-2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z08W2R/004B,Standard_D8ads_v5,0.412,D8ads v5,Virtual Machines Dadsv5 Series
+DZH318Z0CSHK/00B6,Standard_E16ds_v4,1.152,E16ds v4,Virtual Machines Edsv4 Series
+DZH318Z0BDLB/005L,Standard_EC20as_cc_v5,0.37884,EC20ascc v5 Spot,Virtual Machines ECasccv5 Series Windows
+DZH318Z0BDLB/005L,Standard_EC20as_cc_v5,0.410615,EC20ascc v5 Spot,Virtual Machines ECasccv5 Series Windows
+DZH318Z0BDLB/005L,Standard_EC20as_cc_v5,0.208824,EC20ascc v5 Spot,Virtual Machines ECasccv5 Series Windows
+DZH318Z0BDLB/005L,Standard_EC20as_cc_v5,0.226339,EC20ascc v5 Spot,Virtual Machines ECasccv5 Series Windows
+DZH318Z0TBH5/003B,Standard_D4als_v7,0.161,D4als v7,Virtual Machines Dalsv7 Series
+DZH318Z0CSHB/00F8,Standard_E2ds_v4,0.054823,E2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00F8,Standard_E2ds_v4,0.053997,E2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00F8,Standard_E2ds_v4,0.03168,E2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00F8,Standard_E2ds_v4,0.031118,E2ds v4 Spot,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/0057,Standard_E20ds_v4,0.944,E20ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/0057,Standard_E20ds_v4,0.288,E20ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0LDRF/008V,Standard_D32nds_v6,0.647071,D32nds v6 Spot,Virtual Machines Dndv6 Series Linux
+DZH318Z0BQ4B/00CV,Standard_D11,0.193,D11/DS11,Virtual Machines D Series
+DZH318Z0DS6S/0004,Standard_ND96asr_v4,12.645,ND96asr_A100_v4 Low Priority,Virtual Machines NDasr A100 v4 Series Windows
+DZH318Z0DS6S/0004,Standard_ND96asr_v4,5.439,ND96asr_A100_v4 Low Priority,Virtual Machines NDasr A100 v4 Series Windows
+DZH318Z0FD26/0036,Standard_M416s_6_v3,10.219699,Standard_M416s_6_v3 Spot,Virtual Machines Msv3 High Memory Series Linux
+DZH318Z0D1L4/008M,Standard_D2_v4,0.096,D2 v4,Virtual Machines Dv4 Series
+DZH318Z0CSHL/0414,Standard_E80is_v4,1.097208,E80is v4 Spot,Virtual Machines Esv4 Series
+DZH318Z0CCGS/001X,Standard_DC1s_v2,0.142,DC1s v2,Virtual Machines DCSv2 Series Windows
+DZH318Z0CCGS/001X,Standard_DC1s_v2,0.096,DC1s v2,Virtual Machines DCSv2 Series Windows
+DZH318Z08NR0/00H3,Standard_DC1s_v3,0.0192,DC1s_v3 Low Priority,DCsv3 Series Linux
+DZH318Z096SR/013X,Standard_E8-4s_v5,0.101,E8-4s v5 Low Priority,Virtual Machines Esv5 Series
+DZH318Z093X0/00KJ,Standard_E16-4ads_v5,0.19367,E16-4ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z093X0/00KJ,Standard_E16-4ads_v5,0.212744,E16-4ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z0BDL4/0044,Standard_DC32as_cc_v5,1.139,DC32ascc v5 Low Priority,Virtual Machines DCasccv5 Series Windows
+DZH318Z0BDL4/0044,Standard_DC32as_cc_v5,0.275,DC32ascc v5 Low Priority,Virtual Machines DCasccv5 Series Windows
+DZH318Z0K7CZ/0109,Standard_M12ds_v3,1.63,Standard_M12ds_v3,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z08MC6/00JB,Standard_D16ds_v5,0.200146,D16ds v5 Spot,Virtual Machines Ddsv5 Series
+DZH318Z0M2S0/0070,Standard_L2s_v4,0.049157,L2s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z0M2S0/0070,Standard_L2s_v4,0.054078,L2s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z0M2S0/0070,Standard_L2s_v4,0.032155,L2s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z0M2S0/0070,Standard_L2s_v4,0.035357,L2s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z0D1L2/00VG,Standard_D4d_v4,0.226,D4d v4,Virtual Machines Ddv4 Series
+DZH318Z0BX5L/0018,Standard_M208s_v2,22.31,M208s v2,Virtual Machines MSv2 Series
+DZH318Z09B68/0010,Standard_EC20as_v5,0.226339,EC20as_v5 Spot,ECasv5-series Linux
+DZH318Z0TBKD/0092,Standard_F48ams_v7,0.793901,F48ams v7 Spot,Virtual Machines Famsv7 Series
+DZH318Z0F5F9/000N,Standard_D96ads_v6,3.955,D96ads v6 Low Priority,Virtual Machines Dadsv6 Series Windows
+DZH318Z0F5F9/000N,Standard_D96ads_v6,1.094,D96ads v6 Low Priority,Virtual Machines Dadsv6 Series Windows
+DZH318Z0GNH4/006Q,Standard_D48lds_v6,1.087258,D48lds v6 Spot,Virtual Machines Dldsv6 Series Windows
+DZH318Z0GNH4/006Q,Standard_D48lds_v6,0.592887,D48lds v6 Spot,Virtual Machines Dldsv6 Series Windows
+DZH318Z0BQ4L/016K,Standard_E20_v3,1.26,E20 v3/E20s v3,Virtual Machines Ev3 Series
+DZH318Z0LDR3/006G,Standard_E16nds_v6,0.498085,E16nds v6 Spot,Virtual Machines Endv6 Series Windows
+DZH318Z0LDR3/006G,Standard_E16nds_v6,0.348456,E16nds v6 Spot,Virtual Machines Endv6 Series Windows
+DZH318Z0GNHJ/0003,Standard_D16ds_v6,0.223228,D16ds v6 Spot,Virtual Machines Ddsv6 Series
+DZH318Z0BQ34/00TS,Standard_D14_v2,0.296,D14 v2/DS14 v2 Low Priority,Virtual Machines Dv2 Series
+DZH318Z0BQ51/00GX,Standard_F1,0.0497,F1/F1s,Virtual Machines F Series
+DZH318Z0BPW1/00GB,Standard_A1_v2,0.026,A1 v2 Low Priority,Virtual Machines Av2 Series Windows
+DZH318Z0BPW1/00GB,Standard_A1_v2,0.0086,A1 v2 Low Priority,Virtual Machines Av2 Series Windows
+DZH318Z0FRGC/006Z,Standard_M128bds_v3,11.71,Standard_M128bds_v3,Virtual Machines Mbdsv3 Series
+DZH318Z0M7ZD/004C,Standard_DC4eds_v6,0.046015,DC4edsv6 Spot,Virtual Machines DCedsv6 Series
+DZH318Z0K9JF/025X,Standard_B2ats_v2,0.01674,B2ats v2 Spot,Virtual Machines Basv2 Series Windows
+DZH318Z0K9JF/025X,Standard_B2ats_v2,0.00846,B2ats v2 Spot,Virtual Machines Basv2 Series Windows
+DZH318Z0FD2D/01FW,Standard_M416ds-208_8_v3,86.98996,Standard_M416-208ds_8_v3,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z0FD2D/01FW,Standard_M416ds-208_8_v3,77.42196,Standard_M416-208ds_8_v3,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z0K9JK/00NF,Standard_B4ps_v2,0.1206,B4ps v2 Spot,Virtual Machines Bpsv2 Series
+DZH318Z0H7DR/0111,Standard_FX8-4mds_v2,1.094,FX8-4mds v2,Virtual Machines FXmdsv2 Series
+DZH318Z0S1W2/00BJ,Standard_E128bs_v6,3.15084,Standard_E128bs_v6 Spot,Virtual Machines Ebsv6-Series Windows
+DZH318Z0TBJM/008R,Standard_F1ads_v7,0.132,F1ads v7,Virtual Machines Fadsv7 Series Windows
+DZH318Z0TBJM/008R,Standard_F1ads_v7,0.0858,F1ads v7,Virtual Machines Fadsv7 Series Windows
+DZH318Z0K7CZ/0231,Standard_M176ds-44_3_v3,19,Standard_M176-44ds_3_v3,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z096SR/013W,Standard_E16-8s_v5,0.202,E16-8s v5 Low Priority,Virtual Machines Esv5 Series
+DZH318Z0F5DN/001X,Standard_D64als_v6,1.081332,D64als v6 Spot,Virtual Machines Dalsv6 Series Windows
+DZH318Z0F5DN/001X,Standard_D64als_v6,1.108917,D64als v6 Spot,Virtual Machines Dalsv6 Series Windows
+DZH318Z0F5DN/001X,Standard_D64als_v6,0.504308,D64als v6 Spot,Virtual Machines Dalsv6 Series Windows
+DZH318Z0F5DN/001X,Standard_D64als_v6,0.517173,D64als v6 Spot,Virtual Machines Dalsv6 Series Windows
+DZH318Z0BQPW/00C7,Standard_DS14_v2,1.904,DS14 v2,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/00C7,Standard_DS14_v2,1.482,DS14 v2,Virtual Machines DSv2 Series Windows
+DZH318Z08KCH/001N,Standard_HB120-96rs_v3,9.12,HB120-96rs_v3,Virtual Machines HBrsv3 Series Windows
+DZH318Z08KCH/001N,Standard_HB120-96rs_v3,3.6,HB120-96rs_v3,Virtual Machines HBrsv3 Series Windows
+DZH318Z08M9T/007S,Standard_D48s_v5,0.957898,D48s v5 Spot,Virtual Machines Dsv5 Series Windows
+DZH318Z08M9T/007S,Standard_D48s_v5,0.488678,D48s v5 Spot,Virtual Machines Dsv5 Series Windows
+DZH318Z0BPW4/00M3,Standard_DS11,0.04979,DS11 Spot,Virtual Machines DS Series Windows
+DZH318Z0BPW4/00M3,Standard_DS11,0.036361,DS11 Spot,Virtual Machines DS Series Windows
+DZH318Z0CP07/003J,Standard_D48s_v4,4.512,D48s v4,Virtual Machines Dsv4 Series Windows
+DZH318Z0CP07/003J,Standard_D48s_v4,2.304,D48s v4,Virtual Machines Dsv4 Series Windows
+DZH318Z0FG7F/000K,Standard_DC2as_v6,0.0908,DC2asv6,Virtual Machines DCasv6 series
+DZH318Z0TBJH/0050,Standard_E96-48as_v7,10.138,E96-48as v7,Virtual Machines Easv7 Series Windows
+DZH318Z0TBJH/0050,Standard_E96-48as_v7,5.722,E96-48as v7,Virtual Machines Easv7 Series Windows
+DZH318Z09TH1/000L,Standard_NC48ads_A100_v4,3.822,NC48ads_A100_v4 Low Priority,NCads A100 v4 Series Windows
+DZH318Z09TH1/000L,Standard_NC48ads_A100_v4,1.469,NC48ads_A100_v4 Low Priority,NCads A100 v4 Series Windows
+DZH318Z0M80J/005W,Standard_EC48es_v6,0.994778,EC48esv6 Spot,Virtual Machines ECesv6 Series Windows
+DZH318Z0M80J/005W,Standard_EC48es_v6,0.58674,EC48esv6 Spot,Virtual Machines ECesv6 Series Windows
+DZH318Z0BPVN/000X,Standard_E64s_v3,2.629,E64s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/000X,Standard_E64s_v3,0.726,E64s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z0G1GB/005X,Standard_D8ps_v6,0.281,D8ps v6,Virtual Machines Dpsv6 Series
+DZH318Z0TBJM/000D,Standard_F32ads_v7,4.216,F32ads v7,Virtual Machines Fadsv7 Series Windows
+DZH318Z0TBJM/000D,Standard_F32ads_v7,2.744,F32ads v7,Virtual Machines Fadsv7 Series Windows
+DZH318Z0K7B2/025P,Standard_M176s-44_3_v3,3.576,Standard_M176-44s_3_v3 Low Priority,Virtual Machines Msv3 Medium Memory Series Linux
+DZH318Z0K9JH/01JR,Standard_B2als_v2,0.00752,B2als v2 Low Priority,Virtual Machines Basv2 Series
+DZH318Z093X0/00MR,Standard_E2ads_v5,0.131,E2ads v5,Virtual Machines Eadsv5 Series
+DZH318Z08LV0/002H,Standard_M192idms_v2,40.896,M192idms_v2,Virtual Machines MdSv2 Series Windows
+DZH318Z08LV0/002H,Standard_M192idms_v2,32.064,M192idms_v2,Virtual Machines MdSv2 Series Windows
+DZH318Z0CSHL/001B,Standard_E48s_v4,0.605,E48s v4 Low Priority,Virtual Machines Esv4 Series
+DZH318Z0FD2W/0053,Standard_M832ds_12_v3,116.505984,Standard_M832ds_12_v3,Virtual Machines Mdsv3 High Memory Series Linux
+DZH318Z09JCM/00CZ,Standard_NV72ads_A10_v5,1.816954,NV72ads A10 v5 Spot,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z09JCM/00CZ,Standard_NV72ads_A10_v5,1.204896,NV72ads A10 v5 Spot,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z0K9JK/00MQ,Standard_B2pls_v2,0.0336,B2pls v2,Virtual Machines Bpsv2 Series
+DZH318Z08M9B/00DB,Standard_D96lds_v5,0.922,D96lds v5 Low Priority,Virtual Machines Dldsv5 Series
+DZH318Z0K1N4/004S,Standard_HB176rs_v4,1.74384,HB176rsv4 Spot,Virtual Machines HBrsv4 series
+DZH318Z0BQ4R/03C5,Standard_E48s_v3,0.605,E48s v3 Low Priority,Virtual Machines ESv3 Series
+DZH318Z08W0R/0039,Standard_D64as_v5,5.696,D64as v5,Dasv5 Series Cloud Services
+DZH318Z09LR5/003D,Standard_E64bs_v5,4.768,E64bs v5,Virtual Machines Ebsv5 Series
+DZH318Z0M7Z0/00BP,Standard_DC2es_v6,0.035666,DC2esv6 Spot,Virtual Machines DCesv6 Series Windows
+DZH318Z0M7Z0/00BP,Standard_DC2es_v6,0.018665,DC2esv6 Spot,Virtual Machines DCesv6 Series Windows
+DZH318Z092R4/00B4,Standard_E8-4ads_v5,0.357,E8-4ads v5 Low Priority,Eadsv5 Series CloudServices
+DZH318Z0FG7D/000P,Standard_DC96as_v6,1.757432,DC96asv6 Spot,Virtual Machines DCasv6 series Windows
+DZH318Z0FG7D/000P,Standard_DC96as_v6,0.872907,DC96asv6 Spot,Virtual Machines DCasv6 series Windows
+DZH318Z0TBH5/0034,Standard_D32als_v7,1.286,D32als v7,Virtual Machines Dalsv7 Series
+DZH318Z0FD26/01H0,Standard_M624s-312_12_v3,110.6028,Standard_M624-312s_12_v3,Virtual Machines Msv3 High Memory Series Linux
+DZH318Z08KCJ/0037,Standard_HB120-96rs_v3,0.72,HB120-96rs_v3 Low Priority,Virtual Machines HBrsv3 Series
+DZH318Z096SL/04K4,Standard_E8-4ds_v5,0.378,E8-4ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/04K4,Standard_E8-4ds_v5,0.115,E8-4ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z0GNH7/00N5,Standard_E16-4s_v6,1.794,E16-4s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0GNH7/00N5,Standard_E16-4s_v6,1.058,E16-4s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0TBJV/0065,Standard_D16alds_v7,0.762,D16alds v7,Virtual Machines Daldsv7 Series
+DZH318Z0M2SH/005K,Standard_L80as_v4,10.56,L80as v4,Virtual Machines Lasv4 Series Windows
+DZH318Z0M2SH/005K,Standard_L80as_v4,6.88,L80as v4,Virtual Machines Lasv4 Series Windows
+DZH318Z0CM95/002N,Standard_E4a_v4,0.436,E4a v4/E4as v4,Virtual Machines Eav4 Series Windows
+DZH318Z0CM95/002N,Standard_E4a_v4,0.252,E4a v4/E4as v4,Virtual Machines Eav4 Series Windows
+DZH318Z0CGPN/002M,Standard_HB120-32rs_v2,2.596464,HB120-32rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z0CGPN/002M,Standard_HB120-32rs_v2,2.856384,HB120-32rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z0CGPN/002M,Standard_HB120-32rs_v2,1.02348,HB120-32rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z0CGPN/002M,Standard_HB120-32rs_v2,1.12572,HB120-32rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z08M9J/0038,Standard_E16_v5,1.008,E16 v5,Virtual Machines Ev5 Series
+DZH318Z096SL/07TF,Standard_E16-8ds_v5,0.441981,E16-8ds v5 Spot,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/07TF,Standard_E16-8ds_v5,0.258394,E16-8ds v5 Spot,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/07TF,Standard_E16-8ds_v5,0.254016,E16-8ds v5 Spot,Virtual Machines Edsv5 Series Windows
+DZH318Z08M9Q/0012,Standard_E20d_v5,2.36,E20d v5,Virtual Machines Edv5 Series Windows
+DZH318Z08M9Q/0012,Standard_E20d_v5,1.44,E20d v5,Virtual Machines Edv5 Series Windows
+DZH318Z0F5DX/008W,Standard_E64ads_v6,4.646,E64ads v6,Virtual Machines Eadsv6 Series
+DZH318Z0FD2D/01FQ,Standard_M416ds-208_8_v3,17.397992,Standard_M416-208ds_8_v3 Spot,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z0FD2D/01FQ,Standard_M416ds-208_8_v3,15.484392,Standard_M416-208ds_8_v3 Spot,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z08LV1/007X,Standard_M32dms_v2,6.146,M32dms_v2,Virtual Machines MdSv2 Series
+DZH318Z0TBJ3/0063,Standard_F48als_v7,0.536659,F48als v7 Spot,Virtual Machines Falsv7 Series
+DZH318Z0DWTF/0026,Standard_D32as_v6,1.17,D32as v6 Low Priority,Virtual Machines Dasv6 Series Windows
+DZH318Z0DWTF/0026,Standard_D32as_v6,0.291,D32as v6 Low Priority,Virtual Machines Dasv6 Series Windows
+DZH318Z08MC5/00H9,Standard_D2ds_v5,0.046966,D2ds v5 Spot,Virtual Machines Ddsv5 Series Windows
+DZH318Z08MC5/00H9,Standard_D2ds_v5,0.025018,D2ds v5 Spot,Virtual Machines Ddsv5 Series Windows
+DZH318Z0BQ4W/046T,Standard_M64-32ms,1.910278,M64-32ms Spot,Virtual Machines MS Series
+DZH318Z0BDL6/001V,Standard_DC4as_cc_v5,0.0344,DC4ascc v5 Low Priority,Virtual Machines DCasccv5 Series
+DZH318Z0K9KD/01KX,Standard_B4s_v2,0.0739,B4s v2 Low Priority,Virtual Machines Bsv2 Series Windows
+DZH318Z0K9KD/01KX,Standard_B4s_v2,0.0333,B4s v2 Low Priority,Virtual Machines Bsv2 Series Windows
+DZH318Z0K1N4/002Z,Standard_HB176-24rs_v4,7.2,HB176-24rsv4,Virtual Machines HBrsv4 series
+DZH318Z0TBJ8/000B,Standard_F48as_v7,5.486,F48as v7,Virtual Machines Fasv7 Series Windows
+DZH318Z0TBJ8/000B,Standard_F48as_v7,3.278,F48as v7,Virtual Machines Fasv7 Series Windows
+DZH318Z0FD2W/01HG,Standard_M832ds-208_12_v3,116.506017,Standard_M832-208ds_12_v3,Virtual Machines Mdsv3 High Memory Series Linux
+DZH318Z0F5F1/0068,Standard_E48as_v6,0.572,E48as v6 Low Priority,Virtual Machines Easv6 Series
+DZH318Z0GNHZ/0065,Standard_D2ds_v6,0.048586,D2ds v6 Spot,Virtual Machines Ddsv6 Series Windows
+DZH318Z0GNHZ/0065,Standard_D2ds_v6,0.027988,D2ds v6 Spot,Virtual Machines Ddsv6 Series Windows
+DZH318Z0LDRD/005B,Standard_D4nds_v6,0.517,D4nds v6,Virtual Machines Dndv6 Series Windows
+DZH318Z0LDRD/005B,Standard_D4nds_v6,0.333,D4nds v6,Virtual Machines Dndv6 Series Windows
+DZH318Z0TBKC/0068,Standard_F80ams_v7,10.84,F80ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0TBKC/0068,Standard_F80ams_v7,7.16,F80ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0DB0X/001W,Dsv4_Type1,4.224,Dsv4 Type1,DSv4 Series Dedicated Host
+DZH318Z0D1L4/007S,Standard_D32_v4,0.307,D32 v4 Low Priority,Virtual Machines Dv4 Series
+DZH318Z0TBKX/00GJ,Standard_F4-2amds_v7,0.62,F4-2amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z0TBKX/00GJ,Standard_F4-2amds_v7,0.436,F4-2amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z0CSHM/002R,Standard_D32ds_v4,0.388358,D32ds v4 Spot,Virtual Machines Ddsv4 Series
+DZH318Z0LDR1/007X,Standard_D48nlds_v6,5.676,D48nlds v6,Virtual Machines Dnldv6 Series Windows
+DZH318Z0LDR1/007X,Standard_D48nlds_v6,3.468,D48nlds v6,Virtual Machines Dnldv6 Series Windows
+DZH318Z0C620/00HF,Esv3_Type3,4.297,Esv3 Type3,ESv3 Series Dedicated Host
+DZH318Z0TBL1/00G8,Standard_E16-4ads_v7,0.35075,E16-4ads v7 Spot,Virtual Machines Eadsv7 Series Windows
+DZH318Z0TBL1/00G8,Standard_E16-4ads_v7,0.214738,E16-4ads v7 Spot,Virtual Machines Eadsv7 Series Windows
+DZH318Z08M9F/00H9,Standard_D32d_v5,3.28,D32d v5,Virtual Machines Ddv5 Series Windows
+DZH318Z08M9F/00H9,Standard_D32d_v5,1.808,D32d v5,Virtual Machines Ddv5 Series Windows
+DZH318Z08Q74/002C,Standard_FX24mds,3.336,FX24mds,Virtual Machines FX Series Windows
+DZH318Z08Q74/002C,Standard_FX24mds,2.232,FX24mds,Virtual Machines FX Series Windows
+DZH318Z0BQ4C/03QM,Standard_DS3_v2,0.055201,DS3 v2 Spot,Virtual Machines DSv2 Series
+DZH318Z08LV1/00BM,Standard_M64ds_v2,6.669,M64ds_v2,Virtual Machines MdSv2 Series
+DZH318Z0D1LH/00HF,Standard_E20d_v4,0.539968,E20d v4 Spot,Virtual Machines Edv4 Series Windows
+DZH318Z0D1LH/00HF,Standard_E20d_v4,0.311184,E20d v4 Spot,Virtual Machines Edv4 Series Windows
+DZH318Z08M9V/00G7,Standard_D96_v5,3.61,D96 v5 Low Priority,Virtual Machines Dv5 Series Windows
+DZH318Z08M9V/00G7,Standard_D96_v5,0.922,D96 v5 Low Priority,Virtual Machines Dv5 Series Windows
+DZH318Z09B5X/000H,Standard_DC32ads_v5,3.12,DC32ads v5,DCadsv5-series Windows
+DZH318Z09B5X/000H,Standard_DC32ads_v5,1.648,DC32ads v5,DCadsv5-series Windows
+DZH318Z0TBKW/00PV,Standard_F32-8amds_v7,3.489,F32-8amds v7,Virtual Machines Famdsv7 Series
+DZH318Z08M9T/0056,Standard_D64s_v5,1.218842,D64s v5 Spot,Virtual Machines Dsv5 Series Windows
+DZH318Z08M9T/0056,Standard_D64s_v5,1.277197,D64s v5 Spot,Virtual Machines Dsv5 Series Windows
+DZH318Z08M9T/0056,Standard_D64s_v5,0.622387,D64s v5 Spot,Virtual Machines Dsv5 Series Windows
+DZH318Z08M9T/0056,Standard_D64s_v5,0.651571,D64s v5 Spot,Virtual Machines Dsv5 Series Windows
+DZH318Z0K9JH/01HH,Standard_B8als_v2,0.0533,B8als v2 Low Priority,Virtual Machines Basv2 Series
+DZH318Z0BXNZ/00D0,Standard_HB60-15rs,0.421344,HB60-15rs Spot,Virtual Machines HBS Series
+DZH318Z0TBJG/0080,Standard_E64-32as_v7,3.814,E64-32as v7,Virtual Machines Easv7 Series
+DZH318Z08KCH/001R,Standard_HB120-96rs_v3,1.685376,HB120-96rs_v3 Spot,Virtual Machines HBrsv3 Series Windows
+DZH318Z08KCH/001R,Standard_HB120-96rs_v3,1.76928,HB120-96rs_v3 Spot,Virtual Machines HBrsv3 Series Windows
+DZH318Z08KCH/001R,Standard_HB120-96rs_v3,0.66528,HB120-96rs_v3 Spot,Virtual Machines HBrsv3 Series Windows
+DZH318Z096SN/00T3,Standard_E8ds_v5,0.576,E8ds v5,Virtual Machines Edsv5 Series
+DZH318Z0F5DX/008C,Standard_E8ads_v6,0.581,E8ads v6,Virtual Machines Eadsv6 Series
+DZH318Z0BPVW/003X,Standard_D12,0.211,D12/DS12 Low Priority,Virtual Machines D Series Windows
+DZH318Z0BPVW/003X,Standard_D12,0.077,D12/DS12 Low Priority,Virtual Machines D Series Windows
+DZH318Z0F5F9/0085,Standard_D32ads_v6,3.296,D32ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0F5F9/0085,Standard_D32ads_v6,1.824,D32ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0K7B2/0252,Standard_M176s-88_4_v3,4.982,Standard_M176-88s_4_v3 Spot,Virtual Machines Msv3 Medium Memory Series Linux
+DZH318Z0F6ZS/0021,Standard_EC4ads_v6,0.29,EC4adsv6,Virtual Machines ECadsv6 series Linux
+DZH318Z08NRF/00GV,Standard_DC24ds_v3,0.549994,DC24ds_v3 Spot,DCdsv3 Series Linux
+DZH318Z0CSHC/008D,Standard_E16s_v4,0.403213,E16s v4 Spot,Virtual Machines Esv4 Series Windows
+DZH318Z0CSHC/008D,Standard_E16s_v4,0.219442,E16s v4 Spot,Virtual Machines Esv4 Series Windows
+DZH318Z0F5DZ/07KW,Standard_E8-4ads_v6,0.190749,E8-4ads v6 Spot,Virtual Machines Eadsv6 Series Windows
+DZH318Z0F5DZ/07KW,Standard_E8-4ads_v6,0.116781,E8-4ads v6 Spot,Virtual Machines Eadsv6 Series Windows
+DZH318Z0H7F3/00TD,Standard_FX32-16ms_v2,3.541,FX32-16ms v2,Virtual Machines FXmsv2 Series
+DZH318Z096SR/014D,Standard_E48s_v5,3.024,E48s v5,Virtual Machines Esv5 Series
+DZH318Z0BDCG/000W,Standard_EC48ads_cc_v5,1.072006,EC48adscc v5 Spot,Virtual Machines ECadsccv5 Series Windows
+DZH318Z0BDCG/000W,Standard_EC48ads_cc_v5,0.629743,EC48adscc v5 Spot,Virtual Machines ECadsccv5 Series Windows
+DZH318Z0GNH6/002N,Standard_E16-8s_v6,1.058,E16-8s v6,Virtual Machines Esv6 Series
+DZH318Z0GNHB/000B,Standard_D128s_v6,6.451,D128s v6,Virtual Machines Dsv6 Series
+DZH318Z0GNH2/000K,Standard_D48lds_v6,2.648,D48lds v6,Virtual Machines Dldsv6 Series
+DZH318Z096SL/04K3,Standard_E4-2ds_v5,0.189,E4-2ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/04K3,Standard_E4-2ds_v5,0.0576,E4-2ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z0FD2W/01J8,Standard_M832ds-416_12_v3,23.301203,Standard_M832-416ds_12_v3 Spot,Virtual Machines Mdsv3 High Memory Series Linux
+DZH318Z0TBH4/0063,Standard_D128als_v7,11.034,D128als v7,Virtual Machines Dalsv7 Series Windows
+DZH318Z0TBH4/0063,Standard_D128als_v7,5.146,D128als v7,Virtual Machines Dalsv7 Series Windows
+DZH318Z0FZ08/000M,Standard_F32als_v6,3.408,F32als v6,Virtual Machines Falsv6 Series Windows
+DZH318Z0FZ08/000M,Standard_F32als_v6,1.936,F32als v6,Virtual Machines Falsv6 Series Windows
+DZH318Z0LDR1/0079,Standard_D64nlds_v6,3.027,D64nlds v6 Low Priority,Virtual Machines Dnldv6 Series Windows
+DZH318Z0LDR1/0079,Standard_D64nlds_v6,0.925,D64nlds v6 Low Priority,Virtual Machines Dnldv6 Series Windows
+DZH318Z0CGPN/008M,Standard_HB120-64rs_v2,2.596464,HB120-64rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z0CGPN/008M,Standard_HB120-64rs_v2,2.856384,HB120-64rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z0CGPN/008M,Standard_HB120-64rs_v2,1.02348,HB120-64rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z0CGPN/008M,Standard_HB120-64rs_v2,1.12572,HB120-64rs v2 Spot,Virtual Machines HBSv2 Series Windows
+DZH318Z0BQPW/00DZ,Standard_DS13_v2,0.422,DS13 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/00DZ,Standard_DS13_v2,0.148,DS13 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z08NRD/009N,Standard_DC32ds_v3,0.940262,DC32ds_v3 Spot,DCdsv3 Series Windows
+DZH318Z08NRD/009N,Standard_DC32ds_v3,1.031846,DC32ds_v3 Spot,DCdsv3 Series Windows
+DZH318Z08NRD/009N,Standard_DC32ds_v3,0.668237,DC32ds_v3 Spot,DCdsv3 Series Windows
+DZH318Z08NRD/009N,Standard_DC32ds_v3,0.733325,DC32ds_v3 Spot,DCdsv3 Series Windows
+DZH318Z0BQ4J/005D,Standard_H8,0.181,H8 Low Priority,Virtual Machines H Series
+DZH318Z093WX/00KS,Standard_E8ads_v5,0.181076,E8ads v5 Spot,Virtual Machines Eadsv5 Series Windows
+DZH318Z093WX/00KS,Standard_E8ads_v5,0.106372,E8ads v5 Spot,Virtual Machines Eadsv5 Series Windows
+DZH318Z0TBHD/002P,Standard_D16ads_v7,0.177566,D16ads v7 Spot,Virtual Machines Dadsv7 Series
+DZH318Z0CM95/002M,Standard_E8a_v4,0.349,E8a v4/E8as v4 Low Priority,Virtual Machines Eav4 Series Windows
+DZH318Z0CM95/002M,Standard_E8a_v4,0.101,E8a v4/E8as v4 Low Priority,Virtual Machines Eav4 Series Windows
+DZH318Z0K9JF/0252,Standard_B32as_v2,1.215,B32as v2 Spot,Virtual Machines Basv2 Series Windows
+DZH318Z0K9JF/0252,Standard_B32as_v2,1.0827,B32as v2 Spot,Virtual Machines Basv2 Series Windows
+DZH318Z0CM29/002Q,Standard_E16a_v4,1.008,E16a v4/E16as v4,Virtual Machines Eav4 Series
+DZH318Z0CM2B/001M,Standard_D32a_v4,1.536,D32a v4/D32as v4,Virtual Machines Dav4 Series
+DZH318Z0BPVN/000W,Standard_E64s_v3,6.573,E64s v3,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/000W,Standard_E64s_v3,3.629,E64s v3,Virtual Machines ESv3 Series Windows
+DZH318Z0S1W2/00B2,Standard_E16bs_v6,0.4262,Standard_E16bs_v6 Spot,Virtual Machines Ebsv6-Series Windows
+DZH318Z0M7Z3/000D,Standard_DC2es_v6,0.101,DC2esv6,Virtual Machines DCesv6 Series
+DZH318Z0K9K9/01FH,Standard_B32s_v2,1.331,B32s v2,Virtual Machines Bsv2 Series
+DZH318Z096T1/07PV,Standard_E32-8s_v5,0.860141,E32-8s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/07PV,Standard_E32-8s_v5,0.845491,E32-8s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/07PV,Standard_E32-8s_v5,0.496944,E32-8s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/07PV,Standard_E32-8s_v5,0.460051,E32-8s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z0K1LF/0037,Standard_HX176rs,1.756512,HX176rs Spot,Virtual Machines HXrs Series
+DZH318Z0F5DN/002G,Standard_D4als_v6,0.138,D4als v6 Low Priority,Virtual Machines Dalsv6 Series Windows
+DZH318Z0F5DN/002G,Standard_D4als_v6,0.0322,D4als v6 Low Priority,Virtual Machines Dalsv6 Series Windows
+DZH318Z0BXNZ/00FH,Standard_HB60-45rs,0.456,HB60-45rs Low Priority,Virtual Machines HBS Series
+DZH318Z0BPRB/0068,Basic_A1,0.023,A1,Virtual Machines A Series Basic
+DZH318Z0TBJG/0017,Standard_E8-2as_v7,0.477,E8-2as v7,Virtual Machines Easv7 Series
+DZH318Z0H7F3/00T9,Standard_FX64-32ms_v2,1.416,FX64-32ms v2 Low Priority,Virtual Machines FXmsv2 Series
+DZH318Z0FG7C/006L,Standard_DC64ads_v6,3.648,DC64adsv6,Virtual Machines DCadsv6 series
+DZH318Z0K9JM/009P,Standard_B16ps_v2,0.244,B16ps v2 Low Priority,Bpsv2 Series Cloud Services
+DZH318Z0K9JH/01J4,Standard_B4als_v2,0.1197,B4als v2 Spot,Virtual Machines Basv2 Series
+DZH318Z0LDQN/0094,Standard_D64nls_v6,2.674,D64nls v6 Low Priority,Virtual Machines Dnlv6 Series Windows
+DZH318Z0LDQN/0094,Standard_D64nls_v6,0.748,D64nls v6 Low Priority,Virtual Machines Dnlv6 Series Windows
+DZH318Z0BQ35/00GB,Standard_B8ms,0.333,B8ms,Virtual Machines BS Series
+DZH318Z0CM2D/01K3,Standard_E8-2as_v4,0.102463,E8-2as_v4 Spot,Virtual Machines Easv4 Series
+DZH318Z0BPRB/006J,Basic_A1,0.0046,A1 Low Priority,Virtual Machines A Series Basic
+DZH318Z0BQPW/01BV,Standard_DS14-8_v2,1.904,DS14-8 v2,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/01BV,Standard_DS14-8_v2,1.482,DS14-8 v2,Virtual Machines DSv2 Series Windows
+DZH318Z0F6ZF/007C,Standard_EC48as_v6,0.573058,EC48asv6 Spot,Virtual Machines ECasv6 series
+DZH318Z0TBL2/00LV,Standard_E16ads_v7,1.162,E16ads v7,Virtual Machines Eadsv7 Series
+DZH318Z096SL/07SV,Standard_E96-24ds_v5,2.651885,E96-24ds v5 Spot,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/07SV,Standard_E96-24ds_v5,1.550362,E96-24ds v5 Spot,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/07SV,Standard_E96-24ds_v5,1.524096,E96-24ds v5 Spot,Virtual Machines Edsv5 Series Windows
+DZH318Z093XK/00LS,Standard_E16-4as_v5,0.656,E16-4as v5 Low Priority,Virtual Machines Easv5 Series Windows
+DZH318Z093XK/00LS,Standard_E16-4as_v5,0.181,E16-4as v5 Low Priority,Virtual Machines Easv5 Series Windows
+DZH318Z0GNHP/002D,Standard_E16-8ds_v6,0.415545,E16-8ds v6 Spot,Virtual Machines Edsv6 Series Windows
+DZH318Z0GNHP/002D,Standard_E16-8ds_v6,0.265916,E16-8ds v6 Spot,Virtual Machines Edsv6 Series Windows
+DZH318Z0BQNL/00CK,Standard_G1,0.112728,G1/GS1 Spot,Virtual Machines G Series Windows
+DZH318Z0BQNL/00CK,Standard_G1,0.10164,G1/GS1 Spot,Virtual Machines G Series Windows
+DZH318Z0BPVN/01MZ,Standard_E16-8s_v3,0.698,E16-8s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/01MZ,Standard_E16-8s_v3,0.202,E16-8s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z08W2Q/004Q,Standard_D4ads_v5,0.156,D4ads v5 Low Priority,Dadsv5 Series Cloud Services
+DZH318Z0CSHM/003G,Standard_D8ds_v4,0.452,D8ds v4,Virtual Machines Ddsv4 Series
+DZH318Z09LQP/0047,Standard_E8bds_v5,0.134,E8bds v5 Low Priority,Virtual Machines Ebdsv5 Series
+DZH318Z0DWTF/005C,Standard_D8as_v6,0.292,D8as v6 Low Priority,Virtual Machines Dasv6 Series Windows
+DZH318Z0DWTF/005C,Standard_D8as_v6,0.0726,D8as v6 Low Priority,Virtual Machines Dasv6 Series Windows
+DZH318Z0CM2B/003N,Standard_D48a_v4,0.456192,D48a v4/D48as v4 Spot,Virtual Machines Dav4 Series
+DZH318Z0BX5L/03DD,Standard_M128s_v2,12.919,M128s_v2,Virtual Machines MSv2 Series
+DZH318Z0BX5L/01XM,Standard_M416-104s_v2,9.162384,M416-104s_v2 Spot,Virtual Machines MSv2 Series
+DZH318Z0H7DN/011R,Standard_FX16-4mds_v2,1.17,FX16-4mds v2 Low Priority,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/011R,Standard_FX16-4mds_v2,0.438,FX16-4mds v2 Low Priority,Virtual Machines FXmdsv2 Series Windows
+DZH318Z09B5X/0008,Standard_DC2ads_v5,0.195,DC2ads v5,DCadsv5-series Windows
+DZH318Z09B5X/0008,Standard_DC2ads_v5,0.103,DC2ads v5,DCadsv5-series Windows
+DZH318Z08NRP/004W,Standard_L80s_v3,4.256,L80s v3 Low Priority,Virtual Machines Lsv3 Series Windows
+DZH318Z08NRP/004W,Standard_L80s_v3,1.392,L80s v3 Low Priority,Virtual Machines Lsv3 Series Windows
+DZH318Z0CSHM/003F,Standard_D4ds_v4,0.0452,D4ds v4 Low Priority,Virtual Machines Ddsv4 Series
+DZH318Z0BQ4C/01C1,Standard_DS2_v2,0.029,DS2 v2 Low Priority,Virtual Machines DSv2 Series
+DZH318Z0K9K9/01GR,Standard_B8ls_v2,0.2655,B8ls v2 Spot,Virtual Machines Bsv2 Series
+DZH318Z096T1/04HM,Standard_E96s_v5,10.464,E96s v5,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/04HM,Standard_E96s_v5,6.048,E96s v5,Virtual Machines Esv5 Series Windows
+DZH318Z0BQ4W/00P5,Standard_M32ls,0.5746,M32ls Low Priority,Virtual Machines MS Series
+DZH318Z0K9JD/01NF,Standard_B32als_v2,0.485,B32als v2 Low Priority,Basv2 Series Cloud Services
+DZH318Z0D1LH/00HT,Standard_E2d_v4,0.053997,E2d v4 Spot,Virtual Machines Edv4 Series Windows
+DZH318Z0D1LH/00HT,Standard_E2d_v4,0.031118,E2d v4 Spot,Virtual Machines Edv4 Series Windows
+DZH318Z09B66/0007,Standard_EC96ias_v5,10.382,EC96ias_v5,ECasv5-series Windows
+DZH318Z09B66/0007,Standard_EC96ias_v5,5.966,EC96ias_v5,ECasv5-series Windows
+DZH318Z0BXDW/001N,Standard_H16mr_Promo,1.599,H16mr,Virtual Machines H Promo Series
+DZH318Z0CXSZ/00DX,Easv4_Type2,6.653,Easv4 Type2,Easv4 Series Dedicated Host
+DZH318Z0BQNL/00CQ,Standard_G1,0.61,G1/GS1,Virtual Machines G Series Windows
+DZH318Z0BQNL/00CQ,Standard_G1,0.55,G1/GS1,Virtual Machines G Series Windows
+DZH318Z096SN/02TB,Standard_E64-16ds_v5,1.016064,E64-16ds v5 Spot,Virtual Machines Edsv5 Series
+DZH318Z0K9K9/01FK,Standard_B2ls_v2,0.03744,B2ls v2 Spot,Virtual Machines Bsv2 Series
+DZH318Z0TBJJ/000T,Standard_D8as_v7,0.363,D8as v7,Virtual Machines Dasv7 Series
+DZH318Z0CM92/00Z5,Standard_E64-32as_v4,1.289165,E64-32as_v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/00Z5,Standard_E64-32as_v4,1.418221,E64-32as_v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/00Z5,Standard_E64-32as_v4,0.745114,E64-32as_v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/00Z5,Standard_E64-32as_v4,0.819706,E64-32as_v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM29/004X,Standard_E96a_v4,6.048,E96a v4/E96as v4,Virtual Machines Eav4 Series
+DZH318Z0BPW4/001Z,Standard_DS14,0.844,DS14 Low Priority,Virtual Machines DS Series Windows
+DZH318Z0BPW4/001Z,Standard_DS14,0.308,DS14 Low Priority,Virtual Machines DS Series Windows
+DZH318Z0CM94/004Q,Standard_D8a_v4,0.148896,D8a v4/D8as v4 Spot,Virtual Machines Dav4 Series Windows
+DZH318Z0CM94/004Q,Standard_D8a_v4,0.076032,D8a v4/D8as v4 Spot,Virtual Machines Dav4 Series Windows
+DZH318Z0BPWH/004D,Standard_E32_v3,1.395,E32 v3/E32s v3 Low Priority,Virtual Machines Ev3 Series Windows
+DZH318Z0BPWH/004D,Standard_E32_v3,0.403,E32 v3/E32s v3 Low Priority,Virtual Machines Ev3 Series Windows
+DZH318Z093WX/00JW,Standard_E48ads_v5,1.086456,E48ads v5 Spot,Virtual Machines Eadsv5 Series Windows
+DZH318Z093WX/00JW,Standard_E48ads_v5,0.638232,E48ads v5 Spot,Virtual Machines Eadsv5 Series Windows
+DZH318Z0K9KD/01LM,Standard_B32ls_v2,1.1934,B32ls v2 Spot,Virtual Machines Bsv2 Series Windows
+DZH318Z0K9KD/01LM,Standard_B32ls_v2,1.0611,B32ls v2 Spot,Virtual Machines Bsv2 Series Windows
+DZH318Z0K9JM/0096,Standard_B2pls_v2,0.0428,B2pls v2,Bpsv2 Series Cloud Services
+DZH318Z0BQ4P/00LZ,Standard_F4s,0.0398,F4s Low Priority,Virtual Machines FS Series
+DZH318Z0K7D1/020J,Standard_M96ds-24_2_v3,2.8668,Standard_M96-24ds_2_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/020J,Standard_M96ds-24_2_v3,2.646,Standard_M96-24ds_2_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0BQ34/0294,Standard_D5_v2,0.220428,D5 v2/DS5 v2 Spot,Virtual Machines Dv2 Series
+DZH318Z0TBKC/008W,Standard_F1ams_v7,0.136,F1ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0TBKC/008W,Standard_F1ams_v7,0.0895,F1ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0K7B2/024W,Standard_M96s-48_2_v3,12.45,Standard_M96-48s_2_v3,Virtual Machines Msv3 Medium Memory Series Linux
+DZH318Z0TBKX/00G4,Standard_F16-8amds_v7,2.48,F16-8amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z0TBKX/00G4,Standard_F16-8amds_v7,1.744,F16-8amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z08M9F/00H3,Standard_D96d_v5,3.936,D96d v5 Low Priority,Virtual Machines Ddv5 Series Windows
+DZH318Z08M9F/00H3,Standard_D96d_v5,1.085,D96d v5 Low Priority,Virtual Machines Ddv5 Series Windows
+DZH318Z0BXNS/000H,Standard_DC2s,0.03659,DC2s Spot,Virtual Machines DCS Series
+DZH318Z0GNH4/0067,Standard_D16lds_v6,1.619,D16lds v6,Virtual Machines Dldsv6 Series Windows
+DZH318Z0GNH4/0067,Standard_D16lds_v6,0.883,D16lds v6,Virtual Machines Dldsv6 Series Windows
+DZH318Z08M9F/00H2,Standard_D4d_v5,0.093931,D4d v5 Spot,Virtual Machines Ddv5 Series Windows
+DZH318Z08M9F/00H2,Standard_D4d_v5,0.050036,D4d v5 Spot,Virtual Machines Ddv5 Series Windows
+DZH318Z0BP44/000K,Standard_L64s_v2,7.936,L64s v2,Virtual Machines LSv2 Series Windows
+DZH318Z0BP44/000K,Standard_L64s_v2,4.992,L64s v2,Virtual Machines LSv2 Series Windows
+DZH318Z08LV0/000K,Standard_M192ids_v2,9.946,M192ids_v2 Low Priority,Virtual Machines MdSv2 Series Windows
+DZH318Z08LV0/000K,Standard_M192ids_v2,3.206,M192ids_v2 Low Priority,Virtual Machines MdSv2 Series Windows
+DZH318Z0CSHB/00DT,Standard_E4ds_v4,0.189,E4ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00DT,Standard_E4ds_v4,0.0576,E4ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CM92/0045,Standard_E20as_v4,0.402864,E20as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/0045,Standard_E20as_v4,0.443194,E20as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/0045,Standard_E20as_v4,0.232848,E20as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/0045,Standard_E20as_v4,0.256158,E20as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0GNH7/00PW,Standard_E96s_v6,10.766,E96s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0GNH7/00PW,Standard_E96s_v6,6.35,E96s v6,Virtual Machines Esv6 Series Windows
+DZH318Z09LR5/005F,Standard_E8bs_v5,0.136007,E8bs v5 Spot,Virtual Machines Ebsv5 Series
+DZH318Z0K7CZ/022T,Standard_M96ds-24_2_v3,13.23,Standard_M96-24ds_2_v3,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0M4ZS/0015,Standard_D64ns_v6,1.038762,D64ns v6 Spot,Virtual Machines Dnv6 Series Linux
+DZH318Z0BDL4/003S,Standard_DC48as_cc_v5,4.272,DC48ascc v5,Virtual Machines DCasccv5 Series Windows
+DZH318Z0BDL4/003S,Standard_DC48as_cc_v5,2.064,DC48ascc v5,Virtual Machines DCasccv5 Series Windows
+DZH318Z0LDQX/001W,Standard_D64nlds_v6,4.625,D64nlds v6,Virtual Machines Dnldv6 Series Linux
+DZH318Z0K7B3/01XS,Standard_M12s-6_v32,1.816,Standard_M12-6s_v3,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K7B3/01XS,Standard_M12s-6_v32,1.54,Standard_M12-6s_v3,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0LDR3/0068,Standard_E96nds_v6,5.879,E96nds v6 Low Priority,Virtual Machines Endv6 Series Windows
+DZH318Z0LDR3/0068,Standard_E96nds_v6,2.056,E96nds v6 Low Priority,Virtual Machines Endv6 Series Windows
+DZH318Z09B68/000D,Standard_EC64as_v5,0.724285,EC64as_v5 Spot,ECasv5-series Linux
+DZH318Z0GNHM/00QK,Standard_E64-32ds_v6,0.967058,E64-32ds v6 Spot,Virtual Machines Edsv6 Series
+DZH318Z0GNHM/00QK,Standard_E64-32ds_v6,1.063869,E64-32ds v6 Spot,Virtual Machines Edsv6 Series
+DZH318Z0TBL1/008F,Standard_E32-8ads_v7,3.795,E32-8ads v7,Virtual Machines Eadsv7 Series Windows
+DZH318Z0TBL1/008F,Standard_E32-8ads_v7,2.323,E32-8ads v7,Virtual Machines Eadsv7 Series Windows
+DZH318Z0LDRF/009J,Standard_D8nds_v6,0.145,D8nds v6 Low Priority,Virtual Machines Dndv6 Series Linux
+DZH318Z09LR4/001W,Standard_E4bs_v5,0.482,E4bs v5,Virtual Machines Ebsv5 Series Windows
+DZH318Z09LR4/001W,Standard_E4bs_v5,0.298,E4bs v5,Virtual Machines Ebsv5 Series Windows
+DZH318Z0GNH4/005R,Standard_D4lds_v6,0.09068,D4lds v6 Spot,Virtual Machines Dldsv6 Series Windows
+DZH318Z0GNH4/005R,Standard_D4lds_v6,0.049482,D4lds v6 Spot,Virtual Machines Dldsv6 Series Windows
+DZH318Z0K7CZ/021J,Standard_M176ds-44_4_v3,26.47,Standard_M176-44ds_4_v3,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0BQ4C/0201,Standard_DS12-1_v2,0.371,DS12 v2,Virtual Machines DSv2 Series
+DZH318Z0CM2C/002K,Standard_D16as_v4,0.768,D16as v4,Virtual Machines Dasv4 Series
+DZH318Z0K9KD/01LJ,Standard_B4ls_v2,0.166,B4ls v2,Virtual Machines Bsv2 Series Windows
+DZH318Z0K9KD/01LJ,Standard_B4ls_v2,0.147,B4ls v2,Virtual Machines Bsv2 Series Windows
+DZH318Z0BDL4/003N,Standard_DC4as_cc_v5,0.065789,DC4ascc v5 Spot,Virtual Machines DCasccv5 Series Windows
+DZH318Z0BDL4/003N,Standard_DC4as_cc_v5,0.071307,DC4ascc v5 Spot,Virtual Machines DCasccv5 Series Windows
+DZH318Z0BDL4/003N,Standard_DC4as_cc_v5,0.031786,DC4ascc v5 Spot,Virtual Machines DCasccv5 Series Windows
+DZH318Z0BDL4/003N,Standard_DC4as_cc_v5,0.034452000000000003,DC4ascc v5 Spot,Virtual Machines DCasccv5 Series Windows
+DZH318Z0R682/002C,Standard_NC16lds_xl_RTXPRO6000BSE_v6,0.4254,NC16ldsxlRTX6Kv6 Spot,Virtual Machines NCldsxlRTX6kv6 Windows
+DZH318Z0R682/002C,Standard_NC16lds_xl_RTXPRO6000BSE_v6,0.2782,NC16ldsxlRTX6Kv6 Spot,Virtual Machines NCldsxlRTX6kv6 Windows
+DZH318Z09LR4/0010,Standard_E16bs_v5,0.467347,E16bs v5 Spot,Virtual Machines Ebsv5 Series Windows
+DZH318Z09LR4/0010,Standard_E16bs_v5,0.272014,E16bs v5 Spot,Virtual Machines Ebsv5 Series Windows
+DZH318Z08LV0/001S,Standard_M64dms_v2,2.454883,M64dms_v2 Spot,Virtual Machines MdSv2 Series Windows
+DZH318Z08LV0/001S,Standard_M64dms_v2,1.910832,M64dms_v2 Spot,Virtual Machines MdSv2 Series Windows
+DZH318Z0GNH6/0042,Standard_E4-2s_v6,0.265,E4-2s v6,Virtual Machines Esv6 Series
+DZH318Z0FD25/01FT,Standard_M416s-104_8_v3,15.70384,Standard_M416-104s_8_v3 Spot,Virtual Machines Msv3 High Memory Series Windows
+DZH318Z0FD25/01FT,Standard_M416s-104_8_v3,14.74704,Standard_M416-104s_8_v3 Spot,Virtual Machines Msv3 High Memory Series Windows
+DZH318Z0BPVJ/0172,Standard_A1,0.081,A1 Spot,Virtual Machines A Series Windows
+DZH318Z0BPVJ/0172,Standard_A1,0.054,A1 Spot,Virtual Machines A Series Windows
+DZH318Z0BQPW/00C8,Standard_DS14_v2,0.844,DS14 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/00C8,Standard_DS14_v2,0.296,DS14 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0F5F4/000P,Standard_D48als_v6,0.386,D48als v6 Low Priority,Virtual Machines Dalsv6 Series
+DZH318Z0BPVM/01CX,Standard_D4_v2,0.179547,D4 v2/DS4 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/01CX,Standard_D4_v2,0.110214,D4 v2/DS4 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0LDPG/0084,Standard_E32ns_v6,2.773,E32ns v6,Virtual Machines Env6 Series Linux
+DZH318Z0TBKR/005N,Standard_F48alds_v7,0.634603,F48alds v7 Spot,Virtual Machines Faldsv7 Series
+DZH318Z0LM94/0029,Standard_NV12ads_V710_v5,0.1848,NV12adsV710v5 Spot,Virtual Machines NVadsV710v5 Series
+DZH318Z09B62/000V,Standard_EC96ads_v5,1.258,EC96ads_v5 Low Priority,ECadsv5-series Linux
+DZH318Z0DF49/0018,Standard_NC16as_T4_v3,1.204,NC16asT4 v3,Virtual Machines NCasT4 v3 Series
+DZH318Z0GNHM/00PK,Standard_E8-2ds_v6,0.654,E8-2ds v6,Virtual Machines Edsv6 Series
+DZH318Z09B5Z/000H,Standard_DC48ads_v5,0.494,DC48ads v5 Low Priority,DCadsv5-series Linux
+DZH318Z0CSHB/004J,Standard_E32-8ds_v4,1.51,E32-8ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/004J,Standard_E32-8ds_v4,0.461,E32-8ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0K7D1/00XK,Standard_M12ds_v3,0.402864,Standard_M12ds_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/00XK,Standard_M12ds_v3,0.301224,Standard_M12ds_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z093X0/00KV,Standard_E96-24ads_v5,1.162022,E96-24ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z093X0/00KV,Standard_E96-24ads_v5,1.276464,E96-24ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z0M7XV/002L,Standard_EC128es_v6,1.6934,EC128esv6 Spot,Virtual Machines ECesv6 Series
+DZH318Z0GNH7/00LV,Standard_E96-24s_v6,10.766,E96-24s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0GNH7/00LV,Standard_E96-24s_v6,6.35,E96-24s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0K7B3/00N7,Standard_M48s_1_v3,8.44,Standard_M48s_1_v3,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K7B3/00N7,Standard_M48s_1_v3,6.23,Standard_M48s_1_v3,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0F5DQ/000D,Standard_D96alds_v6,4.57,D96alds v6,Virtual Machines Daldsv6 Series
+DZH318Z08MC2/00J2,Standard_D16d_v5,0.181,D16d v5 Low Priority,Virtual Machines Ddv5 Series
+DZH318Z0C621/006R,Fsv2 Type3,3.927,Fsv2 Type3,FSv2 Series Dedicated Host
+DZH318Z08LV1/004G,Standard_M128dms_v2,4.932312,M128dms_v2 Spot,Virtual Machines MdSv2 Series
+DZH318Z0BQ4W/048T,Standard_M64ms,1.910278,M64ms Spot,Virtual Machines MS Series
+DZH318Z0BPVM/01CP,Standard_D5_v2,0.359094,D5 v2/DS5 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/01CP,Standard_D5_v2,0.220428,D5 v2/DS5 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0K7B3/00N8,Standard_M96s_1_v3,2.542848,Standard_M96s_1_v3 Spot,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K7B3/00N8,Standard_M96s_1_v3,1.726032,Standard_M96s_1_v3 Spot,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0S1XJ/008G,Standard_E8bds_v6,0.782,Standard_E8bds_v6,Virtual Machines Ebdsv6-Series Linux
+DZH318Z0FZ0B/003L,Standard_F48als_v6,2.904,F48als v6,Virtual Machines Falsv6 Series
+DZH318Z092SF/00LL,Standard_D32pds_v5,0.293972,D32pds v5 Spot,Virtual Machines Dpdsv5 Series
+DZH318Z0BPW1/0080,Standard_A2m_v2,0.18,A2m v2,Virtual Machines Av2 Series Windows
+DZH318Z0BPW1/0080,Standard_A2m_v2,0.119,A2m v2,Virtual Machines Av2 Series Windows
+DZH318Z08NR8/0028,Standard_L32as_v3,0.805504,L32as v3 Spot,Lasv3 Series Windows
+DZH318Z08NR8/0028,Standard_L32as_v3,0.506688,L32as v3 Spot,Lasv3 Series Windows
+DZH318Z0K9KD/01LC,Standard_B16s_v2,0.739,B16s v2,Virtual Machines Bsv2 Series Windows
+DZH318Z0K9KD/01LC,Standard_B16s_v2,0.666,B16s v2,Virtual Machines Bsv2 Series Windows
+DZH318Z0CSHJ/000M,Standard_D32s_v4,0.307,D32s v4 Low Priority,Virtual Machines Dsv4 Series
+DZH318Z0BPSN/00P9,Standard_GS2,1.1,GS2,Virtual Machines GS Series
+DZH318Z0LDPG/008D,Standard_E8ns_v6,0.128066,E8ns v6 Spot,Virtual Machines Env6 Series Linux
+DZH318Z08M9Q/0015,Standard_E104id_v5,3.048216,E104id v5 Spot,Virtual Machines Edv5 Series Windows
+DZH318Z08M9Q/0015,Standard_E104id_v5,1.816258,E104id v5 Spot,Virtual Machines Edv5 Series Windows
+DZH318Z0BQ4C/00RN,Standard_DS12_v2,0.074,DS12 v2 Low Priority,Virtual Machines DSv2 Series
+DZH318Z08W0T/006Q,Standard_D8as_v5,0.344,D8as v5,Virtual Machines Dasv5 Series
+DZH318Z093WZ/00JZ,Standard_E96-48as_v5,1.101072,E96-48as v5 Spot,Virtual Machines Easv5 Series
+DZH318Z09B62/0009,Standard_EC32ads_v5,0.419829,EC32ads_v5 Spot,ECadsv5-series Linux
+DZH318Z0F5F1/04CJ,Standard_E32-16as_v6,0.373772,E32-16as v6 Spot,Virtual Machines Easv6 Series
+DZH318Z0BPW4/0055,Standard_DS4,0.448,DS4 Low Priority,Virtual Machines DS Series Windows
+DZH318Z0BPW4/0055,Standard_DS4,0.123,DS4 Low Priority,Virtual Machines DS Series Windows
+DZH318Z093XK/02V7,Standard_E112ias_v5,2.458939,E112ias v5 Spot,Virtual Machines Easv5 Series Windows
+DZH318Z093XK/02V7,Standard_E112ias_v5,1.413083,E112ias v5 Spot,Virtual Machines Easv5 Series Windows
+DZH318Z0F6ZT/000K,Standard_EC64ads_v6,1.520277,EC64adsv6 Spot,Virtual Machines ECadsv6 series Windows
+DZH318Z0F6ZT/000K,Standard_EC64ads_v6,0.930594,EC64adsv6 Spot,Virtual Machines ECadsv6 series Windows
+DZH318Z0H7F2/005M,Standard_FX32ms_v2,2.005,FX32ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/005M,Standard_FX32ms_v2,0.708,FX32ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z09LQP/0038,Standard_E32bds_v5,2.672,E32bds v5,Virtual Machines Ebdsv5 Series
+DZH318Z08NR7/004N,Standard_L80s_v3,1.392,L80s v3 Low Priority,Virtual Machines Lsv3 Series
+DZH318Z0GNHB/006J,Standard_D48s_v6,2.419,D48s v6,Virtual Machines Dsv6 Series
+DZH318Z0BPRJ/0107,Standard_A4_v2,0.035984,A4 v2 Spot,Virtual Machines Av2 Series
+DZH318Z0GNHP/002P,Standard_E16-4ds_v6,0.415545,E16-4ds v6 Spot,Virtual Machines Edsv6 Series Windows
+DZH318Z0GNHP/002P,Standard_E16-4ds_v6,0.265916,E16-4ds v6 Spot,Virtual Machines Edsv6 Series Windows
+DZH318Z0K9JH/01JC,Standard_B2as_v2,0.0752,B2as v2,Virtual Machines Basv2 Series
+DZH318Z0BDL9/006Z,Standard_DC48ads_cc_v5,2.472,DC48adscc v5,Virtual Machines DCadsccv5 Series
+DZH318Z0LDR4/006J,Standard_E64nds_v6,1.371,E64nds v6 Low Priority,Virtual Machines Endv6 Series Linux
+DZH318Z0LM93/004F,Standard_NV12ads_V710_v5,0.28681,NV12adsV710v5 Spot,Virtual Machines NVadsV710v5 Series Windows
+DZH318Z0LM93/004F,Standard_NV12ads_V710_v5,0.1848,NV12adsV710v5 Spot,Virtual Machines NVadsV710v5 Series Windows
+DZH318Z0K7B3/01XZ,Standard_M176s-88_4_v3,28.958,Standard_M176-88s_4_v3,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K7B3/01XZ,Standard_M176s-88_4_v3,24.91,Standard_M176-88s_4_v3,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0BQ34/015M,Standard_D2_v2,0.029,D2 v2/DS2 v2 Low Priority,Virtual Machines Dv2 Series
+DZH318Z08M9X/008L,Standard_D2_v5,0.01945,D2 v5 Spot,Virtual Machines Dv5 Series
+DZH318Z08M9X/008L,Standard_D2_v5,0.020362,D2 v5 Spot,Virtual Machines Dv5 Series
+DZH318Z0F5F9/0004,Standard_D2ads_v6,0.043569,D2ads v6 Spot,Virtual Machines Dadsv6 Series Windows
+DZH318Z0F5F9/0004,Standard_D2ads_v6,0.024111,D2ads v6 Spot,Virtual Machines Dadsv6 Series Windows
+DZH318Z0FXXQ/007D,Standard_F8ams_v6,0.231326,F8ams v6 Spot,Virtual Machines Famsv6 Series Windows
+DZH318Z0FXXQ/007D,Standard_F8ams_v6,0.152794,F8ams v6 Spot,Virtual Machines Famsv6 Series Windows
+DZH318Z0FZ0B/0032,Standard_F64als_v6,0.826285,F64als v6 Spot,Virtual Machines Falsv6 Series
+DZH318Z0FD2W/01GT,Standard_M832ds-208_12_v3,23.301203,Standard_M832-208ds_12_v3 Spot,Virtual Machines Mdsv3 High Memory Series Linux
+DZH318Z0BPSN/00PB,Standard_GS1,0.10164,GS1 Spot,Virtual Machines GS Series
+DZH318Z0BQ4C/03QV,Standard_DS2_v2,0.027506,DS2 v2 Spot,Virtual Machines DSv2 Series
+DZH318Z0BPW5/00DD,Standard_M8ms,0.843,M8ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0BPW5/00DD,Standard_M8ms,0.3073,M8ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0K9JH/01GN,Standard_B8as_v2,0.301,B8as v2,Virtual Machines Basv2 Series
+DZH318Z09B60/0006,Standard_EC2ads_v5,0.04121,EC2ads_v5 Spot,ECadsv5-series Windows
+DZH318Z09B60/0006,Standard_EC2ads_v5,0.044667,EC2ads_v5 Spot,ECadsv5-series Windows
+DZH318Z09B60/0006,Standard_EC2ads_v5,0.024209,EC2ads_v5 Spot,ECadsv5-series Windows
+DZH318Z09B60/0006,Standard_EC2ads_v5,0.026239,EC2ads_v5 Spot,ECadsv5-series Windows
+DZH318Z0BPVN/01LZ,Standard_E4-2s_v3,0.174,E4-2s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/01LZ,Standard_E4-2s_v3,0.0504,E4-2s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z093WZ/00L1,Standard_E32-16as_v5,1.808,E32-16as v5,Virtual Machines Easv5 Series
+DZH318Z0BXNG/00DW,Standard_HB60-45rs,5.04,HB60-45rs,Virtual Machines HBS Series Windows
+DZH318Z0BXNG/00DW,Standard_HB60-45rs,2.28,HB60-45rs,Virtual Machines HBS Series Windows
+DZH318Z0H7F3/00CV,Standard_FX2ms_v2,0.221,FX2ms v2,Virtual Machines FXmsv2 Series
+DZH318Z0D1L4/008B,Standard_D48_v4,0.461,D48 v4 Low Priority,Virtual Machines Dv4 Series
+DZH318Z096SR/013P,Standard_E96-24s_v5,6.048,E96-24s v5,Virtual Machines Esv5 Series
+DZH318Z08LV0/005P,Standard_M128ds_v2,7.691,M128ds_v2 Low Priority,Virtual Machines MdSv2 Series Windows
+DZH318Z08LV0/005P,Standard_M128ds_v2,2.668,M128ds_v2 Low Priority,Virtual Machines MdSv2 Series Windows
+DZH318Z0LDQR/007F,Standard_D128nls_v6,7.484,D128nls v6,Virtual Machines Dnlv6 Series Linux
+DZH318Z0BQNM/0096,Basic_A2,0.133,A2,Virtual Machines A Series Basic Windows
+DZH318Z0BQNM/0096,Basic_A2,0.079,A2,Virtual Machines A Series Basic Windows
+DZH318Z0D1L3/00LL,Standard_E4_v4,0.174,E4 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z0D1L3/00LL,Standard_E4_v4,0.0504,E4 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z0LDQR/0078,Standard_D64nls_v6,0.748,D64nls v6 Low Priority,Virtual Machines Dnlv6 Series Linux
+DZH318Z0BQPW/029V,Standard_DS13-2_v2,0.177834,DS13-2 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/029V,Standard_DS13-2_v2,0.179547,DS13-2 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/029V,Standard_DS13-2_v2,0.136937,DS13-2 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/029V,Standard_DS13-2_v2,0.139604,DS13-2 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0S1XJ/006G,Standard_E2bds_v6,0.039,Standard_E2bds_v6 Spot,Virtual Machines Ebdsv6-Series Linux
+DZH318Z08MC2/00JC,Standard_D16d_v5,0.904,D16d v5,Virtual Machines Ddv5 Series
+DZH318Z0R685/0024,Standard_NC16lds_xl_RTXPRO6000BSE_v6,1.391,NC16ldsxlRTX6Kv6,Virtual Machines NCldsxlRTX6kv6
+DZH318Z0K7CZ/00SS,Standard_M96ds_1_v3,1.835064,Standard_M96ds_1_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0BPW8/0020,Standard_H16m,1.88,H16m Low Priority,Virtual Machines H Series Windows
+DZH318Z0BPW8/0020,Standard_H16m,0.484,H16m Low Priority,Virtual Machines H Series Windows
+DZH318Z0CSHJ/0044,Standard_D4s_v4,0.038035,D4s v4 Spot,Virtual Machines Dsv4 Series
+DZH318Z08M9K/00DC,Standard_D2ls_v5,0.03586,D2ls v5 Spot,Virtual Machines Dlsv5 Series Windows
+DZH318Z08M9K/00DC,Standard_D2ls_v5,0.037577,D2ls v5 Spot,Virtual Machines Dlsv5 Series Windows
+DZH318Z08M9K/00DC,Standard_D2ls_v5,0.017221,D2ls v5 Spot,Virtual Machines Dlsv5 Series Windows
+DZH318Z08M9K/00DC,Standard_D2ls_v5,0.018028,D2ls v5 Spot,Virtual Machines Dlsv5 Series Windows
+DZH318Z0F5DN/002D,Standard_D4als_v6,0.345,D4als v6,Virtual Machines Dalsv6 Series Windows
+DZH318Z0F5DN/002D,Standard_D4als_v6,0.161,D4als v6,Virtual Machines Dalsv6 Series Windows
+DZH318Z0K7CZ/021T,Standard_M96ds-48_2_v3,13.23,Standard_M96-48ds_2_v3,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0GNH2/0012,Standard_D32lds_v6,1.765,D32lds v6,Virtual Machines Dldsv6 Series
+DZH318Z08M9W/0051,Standard_D96s_v5,0.922,D96s v5 Low Priority,Virtual Machines Dsv5 Series
+DZH318Z093XK/00M2,Standard_E4-2as_v5,0.08323,E4-2as v5 Spot,Virtual Machines Easv5 Series Windows
+DZH318Z093XK/00M2,Standard_E4-2as_v5,0.045878,E4-2as v5 Spot,Virtual Machines Easv5 Series Windows
+DZH318Z08M9K/00DS,Standard_D2ls_v5,0.177,D2ls v5,Virtual Machines Dlsv5 Series Windows
+DZH318Z08M9K/00DS,Standard_D2ls_v5,0.085,D2ls v5,Virtual Machines Dlsv5 Series Windows
+DZH318Z0TBKD/009B,Standard_F80ams_v7,1.323168,F80ams v7 Spot,Virtual Machines Famsv7 Series
+DZH318Z0TBJ4/0054,Standard_F48als_v7,5.112,F48als v7,Virtual Machines Falsv7 Series Windows
+DZH318Z0TBJ4/0054,Standard_F48als_v7,2.904,F48als v7,Virtual Machines Falsv7 Series Windows
+DZH318Z0TBJH/002J,Standard_E32-8as_v7,0.624439,E32-8as v7 Spot,Virtual Machines Easv7 Series Windows
+DZH318Z0TBJH/002J,Standard_E32-8as_v7,0.352414,E32-8as v7 Spot,Virtual Machines Easv7 Series Windows
+DZH318Z0D1L6/00CM,Standard_D8d_v4,0.328,D8d v4 Low Priority,Virtual Machines Ddv4 Series Windows
+DZH318Z0D1L6/00CM,Standard_D8d_v4,0.0904,D8d v4 Low Priority,Virtual Machines Ddv4 Series Windows
+DZH318Z0FG7C/0075,Standard_DC32ads_v6,0.365347,DC32adsv6 Spot,Virtual Machines DCadsv6 series
+DZH318Z0BP44/003T,Standard_L8s_v2,0.201674,L8s v2 Spot,Virtual Machines LSv2 Series Windows
+DZH318Z0BP44/003T,Standard_L8s_v2,0.126859,L8s v2 Spot,Virtual Machines LSv2 Series Windows
+DZH318Z0CSHL/001Z,Standard_E32s_v4,0.438883,E32s v4 Spot,Virtual Machines Esv4 Series
+DZH318Z08M99/00K6,Standard_D64lds_v5,6.016,D64lds v5,Virtual Machines Dldsv5 Series Windows
+DZH318Z08M99/00K6,Standard_D64lds_v5,3.072,D64lds v5,Virtual Machines Dldsv5 Series Windows
+DZH318Z092QW/0034,Standard_E16-4as_v5,0.656,E16-4as v5 Low Priority,Easv5 Series CloudServices
+DZH318Z0LDQN/009W,Standard_D96nls_v6,4.011,D96nls v6 Low Priority,Virtual Machines Dnlv6 Series Windows
+DZH318Z0LDQN/009W,Standard_D96nls_v6,1.123,D96nls v6 Low Priority,Virtual Machines Dnlv6 Series Windows
+DZH318Z09B5Z/000D,Standard_DC64ads_v5,3.296,DC64ads v5,DCadsv5-series Linux
+DZH318Z0F5F1/0078,Standard_E16as_v6,0.954,E16as v6,Virtual Machines Easv6 Series
+DZH318Z0M7XV/002S,Standard_EC32es_v6,0.391222,EC32esv6 Spot,Virtual Machines ECesv6 Series
+DZH318Z0BXNS/0004,Standard_DC4s,0.0791,DC4s Low Priority,Virtual Machines DCS Series
+DZH318Z0BQ4J/00D9,Standard_H16,0.333934,H16 Spot,Virtual Machines H Series
+DZH318Z0DF49/001Z,Standard_NC64as_T4_v3,1.60937,NC64asT4 v3 Spot,Virtual Machines NCasT4 v3 Series
+DZH318Z0CSHB/0034,Standard_E64-16ds_v4,3.021,E64-16ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/0034,Standard_E64-16ds_v4,0.922,E64-16ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CM2D/0021,Standard_E32as_v4,2.016,E32as v4,Virtual Machines Easv4 Series
+DZH318Z0BDLC/0030,Standard_EC8as_cc_v5,0.452,EC8ascc v5,Virtual Machines ECasccv5 Series
+DZH318Z0CHCB/0007,Standard_NP10s,0.30492,NP10s Spot,Virtual Machines NP Series
+DZH318Z0D1L3/00KZ,Standard_E20_v4,0.872,E20 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z0D1L3/00KZ,Standard_E20_v4,0.252,E20 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z0F6ZF/006Z,Standard_EC8as_v6,0.095543,EC8asv6 Spot,Virtual Machines ECasv6 series
+DZH318Z0TBH5/002S,Standard_D160als_v7,6.432,D160als v7,Virtual Machines Dalsv7 Series
+DZH318Z093X0/00KG,Standard_E16-4ads_v5,0.21,E16-4ads v5 Low Priority,Virtual Machines Eadsv5 Series
+DZH318Z0BQ4X/005B,Standard_F64s_v2,0.541,F64s v2 Low Priority,Virtual Machines FSv2 Series
+DZH318Z0TBJV/000D,Standard_D32alds_v7,1.523,D32alds v7,Virtual Machines Daldsv7 Series
+DZH318Z0TBJG/00Q6,Standard_E16as_v7,0.176299,E16as v7 Spot,Virtual Machines Easv7 Series
+DZH318Z0D1L7/00F7,Standard_E32_v4,0.438883,E32 v4 Spot,Virtual Machines Ev4 Series
+DZH318Z0CSHH/001M,Standard_D32ds_v4,3.28,D32ds v4,Virtual Machines Ddsv4 Series Windows
+DZH318Z0CSHH/001M,Standard_D32ds_v4,1.808,D32ds v4,Virtual Machines Ddsv4 Series Windows
+DZH318Z0CSHL/0018,Standard_E48s_v4,3.024,E48s v4,Virtual Machines Esv4 Series
+DZH318Z096SL/04G8,Standard_E96ds_v5,4.531,E96ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/04G8,Standard_E96ds_v5,1.382,E96ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z0FXXJ/001D,Standard_F64as_v6,4.371,F64as v6,Virtual Machines Fasv6 Series
+DZH318Z0GNH6/000W,Standard_E96-48s_v6,6.35,E96-48s v6,Virtual Machines Esv6 Series
+DZH318Z08M9L/00D2,Standard_D64ls_v5,0.544,D64ls v5 Low Priority,Virtual Machines Dlsv5 Series
+DZH318Z0TBKW/009N,Standard_F48amds_v7,0.967058,F48amds v7 Spot,Virtual Machines Famdsv7 Series
+DZH318Z0K1N4/003F,Standard_HB176-48rs_v4,1.44,HB176-48rsv4 Low Priority,Virtual Machines HBrsv4 series
+DZH318Z0F5DX/090G,Standard_E32-8ads_v6,2.323,E32-8ads v6,Virtual Machines Eadsv6 Series
+DZH318Z0K7CZ/021Q,Standard_M176ds-44_4_v3,5.294,Standard_M176-44ds_4_v3 Spot,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0TBKX/00GM,Standard_F32-16amds_v7,4.961,F32-16amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z0TBKX/00GM,Standard_F32-16amds_v7,3.489,F32-16amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z0BQ35/01CJ,Standard_B20ms,0.832,B20ms,Virtual Machines BS Series
+DZH318Z0M80M/0023,Standard_EC128eds_v6,10.465,EC128edsv6,Virtual Machines ECedsv6 Series
+DZH318Z0CSHH/0047,Standard_D8ds_v4,0.328,D8ds v4 Low Priority,Virtual Machines Ddsv4 Series Windows
+DZH318Z0CSHH/0047,Standard_D8ds_v4,0.0904,D8ds v4 Low Priority,Virtual Machines Ddsv4 Series Windows
+DZH318Z0D1L4/007P,Standard_D64_v4,0.614,D64 v4 Low Priority,Virtual Machines Dv4 Series
+DZH318Z0FG7C/006P,Standard_DC2ads_v6,0.0228,DC2adsv6 Low Priority,Virtual Machines DCadsv6 series
+DZH318Z0TBKX/001K,Standard_F16amds_v7,2.48,F16amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z0TBKX/001K,Standard_F16amds_v7,1.744,F16amds v7,Virtual Machines Famdsv7 Series Windows
+DZH318Z08NR7/006N,Standard_L16s_v3,0.36373,L16s v3 Spot,Virtual Machines Lsv3 Series
+DZH318Z08M9X/008Q,Standard_D64_v5,0.614,D64 v5 Low Priority,Virtual Machines Dv5 Series
+DZH318Z0BPRT/00NV,Standard_A11,1.56,A11,Virtual Machines A Series
+DZH318Z08M9F/00HG,Standard_D4d_v5,0.164,D4d v5 Low Priority,Virtual Machines Ddv5 Series Windows
+DZH318Z08M9F/00HG,Standard_D4d_v5,0.0452,D4d v5 Low Priority,Virtual Machines Ddv5 Series Windows
+DZH318Z0F5F1/0073,Standard_E16as_v6,0.191,E16as v6 Low Priority,Virtual Machines Easv6 Series
+DZH318Z0K1LG/000P,Standard_HX176-96rs,3.402429,HX176-96rs Spot,Virtual Machines HXrs Windows
+DZH318Z0K1LG/000P,Standard_HX176-96rs,1.756512,HX176-96rs Spot,Virtual Machines HXrs Windows
+DZH318Z0BQM3/00KJ,Standard_L88is_v2,1.395451,L88is v2 Spot,Virtual Machines LSv2 Series
+DZH318Z0BQ4V/00FD,Standard_L4s,0.343,L4s,Virtual Machines LS Series
+DZH318Z0BQ34/02DK,Standard_D15i_v2,0.349105,D15i v2/DS15i v2 Spot,Virtual Machines Dv2 Series
+DZH318Z0BX63/01ZZ,Standard_M192is_v2,4.517251,M192is_v2 Spot,Virtual Machines MSv2 Series Windows
+DZH318Z0BX63/01ZZ,Standard_M192is_v2,2.884913,M192is_v2 Spot,Virtual Machines MSv2 Series Windows
+DZH318Z09LQP/002W,Standard_E48bds_v5,0.898994,E48bds v5 Spot,Virtual Machines Ebdsv5 Series
+DZH318Z09LQP/002W,Standard_E48bds_v5,0.883764,E48bds v5 Spot,Virtual Machines Ebdsv5 Series
+DZH318Z08NRD/00B6,Standard_DC2ds_v3,0.318,DC2ds_v3,DCdsv3 Series Windows
+DZH318Z08NRD/00B6,Standard_DC2ds_v3,0.226,DC2ds_v3,DCdsv3 Series Windows
+DZH318Z09B66/0001,Standard_EC96ias_v5,1.918594,EC96ias_v5 Spot,ECasv5-series Windows
+DZH318Z09B66/0001,Standard_EC96ias_v5,2.079515,EC96ias_v5 Spot,ECasv5-series Windows
+DZH318Z09B66/0001,Standard_EC96ias_v5,1.102517,EC96ias_v5 Spot,ECasv5-series Windows
+DZH318Z09B66/0001,Standard_EC96ias_v5,1.19499,EC96ias_v5 Spot,ECasv5-series Windows
+DZH318Z0TBKD/00P4,Standard_F32-8ams_v7,0.529267,F32-8ams v7 Spot,Virtual Machines Famsv7 Series
+DZH318Z08KCJ/001G,Standard_HB120-64rs_v3,0.66528,HB120-64rs_v3 Spot,Virtual Machines HBrsv3 Series
+DZH318Z0CF0K/001V,Standard_DC1s_v2,0.096,DC1s v2,Virtual Machines DCSv2 Series
+DZH318Z0TBKC/00M4,Standard_F8-4ams_v7,0.200323,F8-4ams v7 Spot,Virtual Machines Famsv7 Series Windows
+DZH318Z0TBKC/00M4,Standard_F8-4ams_v7,0.132317,F8-4ams v7 Spot,Virtual Machines Famsv7 Series Windows
+DZH318Z0LDR3/006M,Standard_E32nds_v6,0.995967,E32nds v6 Spot,Virtual Machines Endv6 Series Windows
+DZH318Z0LDR3/006M,Standard_E32nds_v6,0.696709,E32nds v6 Spot,Virtual Machines Endv6 Series Windows
+DZH318Z0BPW4/007X,Standard_DS2,0.112,DS2 Low Priority,Virtual Machines DS Series Windows
+DZH318Z0BPW4/007X,Standard_DS2,0.0308,DS2 Low Priority,Virtual Machines DS Series Windows
+DZH318Z0BQ4S/009C,Standard_DS11,0.0386,DS11 Low Priority,Virtual Machines DS Series
+DZH318Z0BQ4B/00CZ,Standard_D11,0.0386,D11/DS11 Low Priority,Virtual Machines D Series
+DZH318Z092SH/00FX,Standard_E16pds_v5,0.170386,E16pds v5 Spot,Virtual Machines Epdsv5 Series
+DZH318Z092SH/00FX,Standard_E16pds_v5,0.187443,E16pds v5 Spot,Virtual Machines Epdsv5 Series
+DZH318Z0D1L4/0087,Standard_D16_v4,0.768,D16 v4,Virtual Machines Dv4 Series
+DZH318Z0M7Z3/000H,Standard_DC16es_v6,0.806,DC16esv6,Virtual Machines DCesv6 Series
+DZH318Z08M9B/00FC,Standard_D16lds_v5,0.170035,D16lds v5 Spot,Virtual Machines Dldsv5 Series
+DZH318Z0M7Z0/00BJ,Standard_DC48es_v6,4.627,DC48esv6,Virtual Machines DCesv6 Series Windows
+DZH318Z0M7Z0/00BJ,Standard_DC48es_v6,2.419,DC48esv6,Virtual Machines DCesv6 Series Windows
+DZH318Z0K9JK/0044,Standard_B16ps_v2,0.4842,B16ps v2 Spot,Virtual Machines Bpsv2 Series
+DZH318Z0K9K9/01GZ,Standard_B4ls_v2,0.147,B4ls v2,Virtual Machines Bsv2 Series
+DZH318Z08M9W/0068,Standard_D8s_v5,0.0768,D8s v5 Low Priority,Virtual Machines Dsv5 Series
+DZH318Z0FG7D/003K,Standard_DC8as_v6,0.731,DC8asv6,Virtual Machines DCasv6 series Windows
+DZH318Z0FG7D/003K,Standard_DC8as_v6,0.363,DC8asv6,Virtual Machines DCasv6 series Windows
+DZH318Z09B62/0001,Standard_EC2ads_v5,0.131,EC2ads_v5,ECadsv5-series Linux
+DZH318Z093XK/00LQ,Standard_E16-8as_v5,1.64,E16-8as v5,Virtual Machines Easv5 Series Windows
+DZH318Z093XK/00LQ,Standard_E16-8as_v5,0.904,E16-8as v5,Virtual Machines Easv5 Series Windows
+DZH318Z0TBKD/00PC,Standard_F16-8ams_v7,1.432,F16-8ams v7,Virtual Machines Famsv7 Series
+DZH318Z0H7DR/011Z,Standard_FX4-2mds_v2,0.111205,FX4-2mds v2 Spot,Virtual Machines FXmdsv2 Series
+DZH318Z096T1/04P3,Standard_E4s_v5,0.436,E4s v5,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/04P3,Standard_E4s_v5,0.252,E4s v5,Virtual Machines Esv5 Series Windows
+DZH318Z092S9/00DT,Standard_E20ps_v5,0.202,E20ps v5 Low Priority,Virtual Machines Epsv5 Series
+DZH318Z0LDRF/008Z,Standard_D48nds_v6,0.970606,D48nds v6 Spot,Virtual Machines Dndv6 Series Linux
+DZH318Z0BDL7/005G,Standard_DC8ads_cc_v5,0.312,DC8adscc v5 Low Priority,Virtual Machines DCadsccv5 Series Windows
+DZH318Z0BDL7/005G,Standard_DC8ads_cc_v5,0.0824,DC8adscc v5 Low Priority,Virtual Machines DCadsccv5 Series Windows
+DZH318Z093X0/00LV,Standard_E96iads_v5,6.917,E96iads v5,Virtual Machines Eadsv5 Series
+DZH318Z0CM2D/01JF,Standard_E64-32as_v4,4.032,E64-32as_v4,Virtual Machines Easv4 Series
+DZH318Z0LDQR/007Q,Standard_D8nls_v6,0.468,D8nls v6,Virtual Machines Dnlv6 Series Linux
+DZH318Z0G1GP/005V,Standard_D4pls_v6,0.124,D4pls v6,Virtual Machines Dplsv6 Series
+DZH318Z0CGPP/0007,Standard_ND40rs_v2,4.411546,ND40rs v2 Spot,Virtual Machines NDrSv2 Series Windows
+DZH318Z0CGPP/0007,Standard_ND40rs_v2,4.071514,ND40rs v2 Spot,Virtual Machines NDrSv2 Series Windows
+DZH318Z0BQM2/000B,Standard_NC12s_v3,6.12,NC12s v3,Virtual Machines NCSv3 Series
+DZH318Z0BPWH/015P,Standard_E20_v3,0.410712,E20 v3/E20s v3 Spot,Virtual Machines Ev3 Series Windows
+DZH318Z0BPWH/015P,Standard_E20_v3,0.237384,E20 v3/E20s v3 Spot,Virtual Machines Ev3 Series Windows
+DZH318Z08M9F/00HZ,Standard_D96d_v5,2.254344,D96d v5 Spot,Virtual Machines Ddv5 Series Windows
+DZH318Z08M9F/00HZ,Standard_D96d_v5,1.200874,D96d v5 Spot,Virtual Machines Ddv5 Series Windows
+DZH318Z0K7CZ/022D,Standard_M24ds-6_v3,0.652,Standard_M24-6ds_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Linux
+DZH318Z0BPVJ/007P,Standard_A7,0.528,A7 Low Priority,Virtual Machines A Series Windows
+DZH318Z0BPVJ/007P,Standard_A7,0.2,A7 Low Priority,Virtual Machines A Series Windows
+DZH318Z0CSHJ/0050,Standard_D2s_v4,0.019018,D2s v4 Spot,Virtual Machines Dsv4 Series
+DZH318Z0CM92/004M,Standard_E2as_v4,0.040286,E2as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004M,Standard_E2as_v4,0.044319,E2as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004M,Standard_E2as_v4,0.023285,E2as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004M,Standard_E2as_v4,0.025616,E2as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0TBJT/005R,Standard_D2alds_v7,0.036409,D2alds v7 Spot,Virtual Machines Daldsv7 Series Windows
+DZH318Z0TBJT/005R,Standard_D2alds_v7,0.018535,D2alds v7 Spot,Virtual Machines Daldsv7 Series Windows
+DZH318Z0BPVN/01L2,Standard_E64s_v3,1.21469,E64s v3 Spot,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/01L2,Standard_E64s_v3,1.238353,E64s v3 Spot,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/01L2,Standard_E64s_v3,0.670639,E64s v3 Spot,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/01L2,Standard_E64s_v3,0.683704,E64s v3 Spot,Virtual Machines ESv3 Series Windows
+DZH318Z0TBJG/00Q3,Standard_E48as_v7,0.528713,E48as v7 Spot,Virtual Machines Easv7 Series
+DZH318Z0M2S0/006B,Standard_L80s_v4,10.64,L80s v4,Virtual Machines Lsv4 Series Windows
+DZH318Z0M2S0/006B,Standard_L80s_v4,6.96,L80s v4,Virtual Machines Lsv4 Series Windows
+DZH318Z0BQ4W/04M8,Standard_M16-4ms,0.56789,M16-4ms Spot,Virtual Machines MS Series
+DZH318Z0BPWH/00HX,Standard_E64i_v3,2.629,E64i v3/E64is v3 Low Priority,Virtual Machines Ev3 Series Windows
+DZH318Z0BPWH/00HX,Standard_E64i_v3,0.726,E64i v3/E64is v3 Low Priority,Virtual Machines Ev3 Series Windows
+DZH318Z0BQ34/0129,Standard_D5_v2,1.17,D5 v2/DS5 v2,Virtual Machines Dv2 Series
+DZH318Z0H7F3/00D6,Standard_FX96ms_v2,10.623,FX96ms v2,Virtual Machines FXmsv2 Series
+DZH318Z0S1W2/009V,Standard_E64bs_v6,1.705,Standard_E64bs_v6 Spot,Virtual Machines Ebsv6-Series Windows
+DZH318Z0LDRF/009Q,Standard_D96nds_v6,1.734,D96nds v6 Low Priority,Virtual Machines Dndv6 Series Linux
+DZH318Z09B66/000F,Standard_EC4as_v5,0.164,EC4as_v5 Low Priority,ECasv5-series Windows
+DZH318Z09B66/000F,Standard_EC4as_v5,0.0452,EC4as_v5 Low Priority,ECasv5-series Windows
+DZH318Z0BPW5/02C6,Standard_M16-4ms,4.2138,M16-4ms,Virtual Machines MS Series Windows
+DZH318Z0BPW5/02C6,Standard_M16-4ms,3.073,M16-4ms,Virtual Machines MS Series Windows
+DZH318Z0K9K9/01G4,Standard_B16ls_v2,0.5301,B16ls v2 Spot,Virtual Machines Bsv2 Series
+DZH318Z0FG79/00BD,Standard_DC2ads_v6,0.0824,DC2adsv6 Low Priority,Virtual Machines DCadsv6 series Windows
+DZH318Z0FG79/00BD,Standard_DC2ads_v6,0.0228,DC2adsv6 Low Priority,Virtual Machines DCadsv6 series Windows
+DZH318Z0K9JL/003W,Standard_B2ps_v2,0.06876,B2ps v2 Spot,Virtual Machines Bpsv2 Series Windows
+DZH318Z0K9JL/003W,Standard_B2ps_v2,0.06048,B2ps v2 Spot,Virtual Machines Bpsv2 Series Windows
+DZH318Z0F5F3/033M,Standard_E16-4as_v6,1.69,E16-4as v6,Virtual Machines Easv6 Series Windows
+DZH318Z0F5F3/033M,Standard_E16-4as_v6,0.954,E16-4as v6,Virtual Machines Easv6 Series Windows
+DZH318Z0LDR1/008P,Standard_D32nlds_v6,3.784,D32nlds v6,Virtual Machines Dnldv6 Series Windows
+DZH318Z0LDR1/008P,Standard_D32nlds_v6,2.312,D32nlds v6,Virtual Machines Dnldv6 Series Windows
+DZH318Z0D1L6/00CJ,Standard_D4d_v4,0.41,D4d v4,Virtual Machines Ddv4 Series Windows
+DZH318Z0D1L6/00CJ,Standard_D4d_v4,0.226,D4d v4,Virtual Machines Ddv4 Series Windows
+DZH318Z0CGPM/0015,Standard_NV32as_v4,3.336,NV32as v4,Virtual Machines NVasv4 Series Windows
+DZH318Z0CGPM/0015,Standard_NV32as_v4,1.864,NV32as v4,Virtual Machines NVasv4 Series Windows
+DZH318Z0BPW5/000K,Standard_M64ms,5.856,M64ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0BPW5/000K,Standard_M64ms,2.067,M64ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z08W2Q/0038,Standard_D32ads_v5,3.12,D32ads v5,Dadsv5 Series Cloud Services
+DZH318Z092S2/00F3,Standard_D48pls_v5,0.331786,D48pls v5 Spot,Virtual Machines Dplsv5 Series
+DZH318Z0F5F9/001C,Standard_D96ads_v6,9.888,D96ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0F5F9/001C,Standard_D96ads_v6,5.472,D96ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0BPVJ/003D,Standard_A9,1.173,A9 Low Priority,Virtual Machines A Series Windows
+DZH318Z0BPVJ/003D,Standard_A9,0.39,A9 Low Priority,Virtual Machines A Series Windows
+DZH318Z0BPWH/0169,Standard_E64i_v3,1.238353,E64i v3/E64is v3 Spot,Virtual Machines Ev3 Series Windows
+DZH318Z0BPWH/0169,Standard_E64i_v3,0.683704,E64i v3/E64is v3 Spot,Virtual Machines Ev3 Series Windows
+DZH318Z0M2SH/005B,Standard_L96as_v4,12.672,L96as v4,Virtual Machines Lasv4 Series Windows
+DZH318Z0M2SH/005B,Standard_L96as_v4,8.256,L96as v4,Virtual Machines Lasv4 Series Windows
+DZH318Z092QW/009D,Standard_E4as_v5,0.41,E4as v5,Easv5 Series CloudServices
+DZH318Z0BQPW/028M,Standard_DS12-1_v2,0.211,DS12-1 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/028M,Standard_DS12-1_v2,0.074,DS12-1 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0FD26/01GP,Standard_M832is-416_16_v3,32.7712,Standard_M832-416is_16_v3 Spot,Virtual Machines Msv3 High Memory Series Linux
+DZH318Z0GNH1/008P,Standard_D8ls_v6,0.07929,D8ls v6 Spot,Virtual Machines Dlsv6 Series
+DZH318Z0BQ4S/00B5,Standard_DS4,0.616,DS4,Virtual Machines DS Series
+DZH318Z0BQPS/005S,Standard_F8s,0.306,F8s Low Priority,Virtual Machines FS Series Windows
+DZH318Z0BQPS/005S,Standard_F8s,0.0796,F8s Low Priority,Virtual Machines FS Series Windows
+DZH318Z0FG7D/0039,Standard_DC16as_v6,1.462,DC16asv6,Virtual Machines DCasv6 series Windows
+DZH318Z0FG7D/0039,Standard_DC16as_v6,0.726,DC16asv6,Virtual Machines DCasv6 series Windows
+DZH318Z0H7F2/00WT,Standard_FX64-16ms_v2,4.01,FX64-16ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/00WT,Standard_FX64-16ms_v2,1.416,FX64-16ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z0BPRT/01BR,Standard_A11,1.404,A11 Spot,Virtual Machines A Series
+DZH318Z0TBHD/002W,Standard_D4ads_v7,0.044392,D4ads v7 Spot,Virtual Machines Dadsv7 Series
+DZH318Z0BPRJ/010B,Standard_A1_v2,0.008101,A1 v2 Spot,Virtual Machines Av2 Series
+DZH318Z0G1GK/00N2,Standard_D96plds_v6,0.79897,D96plds v6 Spot,Virtual Machines Dpldsv6 Series
+DZH318Z0G1GK/00N2,Standard_D96plds_v6,0.878717,D96plds v6 Spot,Virtual Machines Dpldsv6 Series
+DZH318Z0G1GS/00KL,Standard_E96pds_v6,5.616,E96pds v6,Virtual Machines Epdsv6 Series
+DZH318Z0F5F8/0086,Standard_D4ads_v6,0.048222,D4ads v6 Spot,Virtual Machines Dadsv6 Series
+DZH318Z0F5F8/008Q,Standard_D16ads_v6,0.912,D16ads v6,Virtual Machines Dadsv6 Series
+DZH318Z0K9KC/00BV,Standard_B8ls_v2,0.133,B8ls v2 Low Priority,Bsv2 Series Cloud Services
+DZH318Z08M9R/00C8,Standard_E4d_v5,0.288,E4d v5,Virtual Machines Edv5 Series
+DZH318Z0CSHC/009S,Standard_E8s_v4,0.872,E8s v4,Virtual Machines Esv4 Series Windows
+DZH318Z0CSHC/009S,Standard_E8s_v4,0.504,E8s v4,Virtual Machines Esv4 Series Windows
+DZH318Z0LDQR/007J,Standard_D4nls_v6,0.234,D4nls v6,Virtual Machines Dnlv6 Series Linux
+DZH318Z096SR/014N,Standard_E8-2s_v5,0.504,E8-2s v5,Virtual Machines Esv5 Series
+DZH318Z08M99/0044,Standard_D96lds_v5,2.067398,D96lds v5 Spot,Virtual Machines Dldsv5 Series Windows
+DZH318Z08M99/0044,Standard_D96lds_v5,1.041408,D96lds v5 Spot,Virtual Machines Dldsv5 Series Windows
+DZH318Z08M99/0044,Standard_D96lds_v5,1.020211,D96lds v5 Spot,Virtual Machines Dldsv5 Series Windows
+DZH318Z093WX/00JJ,Standard_E16-8ads_v5,0.362152,E16-8ads v5 Spot,Virtual Machines Eadsv5 Series Windows
+DZH318Z093WX/00JJ,Standard_E16-8ads_v5,0.212744,E16-8ads v5 Spot,Virtual Machines Eadsv5 Series Windows
+DZH318Z0BX5L/000C,Standard_M208ms_v2,8.924,M208ms v2 Low Priority,Virtual Machines MSv2 Series
+DZH318Z092SH/00G1,Standard_E20pds_v5,0.21289,E20pds v5 Spot,Virtual Machines Epdsv5 Series
+DZH318Z092SH/00G1,Standard_E20pds_v5,0.234202,E20pds v5 Spot,Virtual Machines Epdsv5 Series
+DZH318Z0CSHL/0047,Standard_E8s_v4,0.504,E8s v4,Virtual Machines Esv4 Series
+DZH318Z093WX/00J7,Standard_E32-16ads_v5,3.568,E32-16ads v5,Virtual Machines Eadsv5 Series Windows
+DZH318Z093WX/00J7,Standard_E32-16ads_v5,2.096,E32-16ads v5,Virtual Machines Eadsv5 Series Windows
+DZH318Z0BXND/0005,Standard_DC4s,0.195,DC4s Low Priority,Virtual Machines DCS Series Windows
+DZH318Z0BXND/0005,Standard_DC4s,0.0791,DC4s Low Priority,Virtual Machines DCS Series Windows
+DZH318Z0M2SH/005H,Standard_L96as_v4,2.547072,L96as v4 Spot,Virtual Machines Lasv4 Series Windows
+DZH318Z0M2SH/005H,Standard_L96as_v4,1.659456,L96as v4 Spot,Virtual Machines Lasv4 Series Windows
+DZH318Z0BQ4W/008Q,Standard_M16ms,3.073,M16ms,Virtual Machines MS Series
+DZH318Z09B6C/0004,Standard_DC96as_v5,0.826838,DC96as v5 Spot,DCasv5-series Linux
+DZH318Z0BPWJ/00VQ,Standard_F72s_v2,1.849416,F72s v2 Spot,Virtual Machines FSv2 Series Windows
+DZH318Z0BPWJ/00VQ,Standard_F72s_v2,0.960393,F72s v2 Spot,Virtual Machines FSv2 Series Windows
+DZH318Z08KCH/000P,Standard_HB120-16rs_v3,3.648,HB120-16rs_v3 Low Priority,Virtual Machines HBrsv3 Series Windows
+DZH318Z08KCH/000P,Standard_HB120-16rs_v3,0.72,HB120-16rs_v3 Low Priority,Virtual Machines HBrsv3 Series Windows
+DZH318Z0CM92/00ZN,Standard_E4-2as_v4,0.174,E4-2as_v4 Low Priority,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/00ZN,Standard_E4-2as_v4,0.0504,E4-2as_v4 Low Priority,Virtual Machines Easv4 Series Windows
+DZH318Z08M9T/0055,Standard_D64s_v5,2.406,D64s v5 Low Priority,Virtual Machines Dsv5 Series Windows
+DZH318Z08M9T/0055,Standard_D64s_v5,0.614,D64s v5 Low Priority,Virtual Machines Dsv5 Series Windows
+DZH318Z0BQPW/0051,Standard_DS11_v2,0.106,DS11 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/0051,Standard_DS11_v2,0.037,DS11 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0F5DZ/07KC,Standard_E96-48ads_v6,2.288586,E96-48ads v6 Spot,Virtual Machines Eadsv6 Series Windows
+DZH318Z0F5DZ/07KC,Standard_E96-48ads_v6,1.40097,E96-48ads v6 Spot,Virtual Machines Eadsv6 Series Windows
+DZH318Z0CSHL/001R,Standard_E32-16s_v4,0.403,E32-16s v4 Low Priority,Virtual Machines Esv4 Series
+DZH318Z0BQ4L/00H9,Standard_E16_v3,0.202,E16 v3/E16s v3 Low Priority,Virtual Machines Ev3 Series
+DZH318Z09LQP/001G,Standard_E96bds_v5,8.016,E96bds v5,Virtual Machines Ebdsv5 Series
+DZH318Z0CGPN/0088,Standard_HB120-16rs_v2,3.648,HB120-16rs v2 Low Priority,Virtual Machines HBSv2 Series Windows
+DZH318Z0CGPN/0088,Standard_HB120-16rs_v2,0.72,HB120-16rs v2 Low Priority,Virtual Machines HBSv2 Series Windows
+DZH318Z0CM2D/001S,Standard_E48as_v4,3.024,E48as v4,Virtual Machines Easv4 Series
+DZH318Z08MC6/0001,Standard_D2ds_v5,0.025018,D2ds v5 Spot,Virtual Machines Ddsv5 Series
+DZH318Z096SN/00S0,Standard_E96ds_v5,1.382,E96ds v5 Low Priority,Virtual Machines Edsv5 Series
+DZH318Z0FRG9/005K,Standard_M176bs_v3,15.34,Standard_M176bs_v3,Virtual Machines Mbsv3 Series
+DZH318Z0CSHB/008M,Standard_E16-4ds_v4,1.888,E16-4ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/008M,Standard_E16-4ds_v4,1.152,E16-4ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0GNHP/0019,Standard_E96-24ds_v6,12.265,E96-24ds v6,Virtual Machines Edsv6 Series Windows
+DZH318Z0GNHP/0019,Standard_E96-24ds_v6,7.849,E96-24ds v6,Virtual Machines Edsv6 Series Windows
+DZH318Z0BQ34/015L,Standard_D2_v2,0.146,D2 v2/DS2 v2,Virtual Machines Dv2 Series
+DZH318Z08NR8/003J,Standard_L16as_v3,1.984,L16as v3,Lasv3 Series Windows
+DZH318Z08NR8/003J,Standard_L16as_v3,1.248,L16as v3,Lasv3 Series Windows
+DZH318Z0K7D1/020M,Standard_M96ds-48_1_v3,12.138,Standard_M96-48ds_1_v3,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/020M,Standard_M96ds-48_1_v3,9.93,Standard_M96-48ds_1_v3,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z08W2R/004H,Standard_D4ads_v5,0.04188,D4ads v5 Spot,Virtual Machines Dadsv5 Series
+DZH318Z09B5Z/000F,Standard_DC48ads_v5,2.472,DC48ads v5,DCadsv5-series Linux
+DZH318Z0LDRD/004V,Standard_D96nds_v6,2.930179,D96nds v6 Spot,Virtual Machines Dndv6 Series Windows
+DZH318Z0LDRD/004V,Standard_D96nds_v6,1.941437,D96nds v6 Spot,Virtual Machines Dndv6 Series Windows
+DZH318Z096SR/0145,Standard_E64-16s_v5,0.920102,E64-16s v5 Spot,Virtual Machines Esv5 Series
+DZH318Z08M9B/00F1,Standard_D2lds_v5,0.0192,D2lds v5 Low Priority,Virtual Machines Dldsv5 Series
+DZH318Z09B6B/0003,Standard_DC8as_v5,0.142614,DC8as v5 Spot,DCasv5-series Windows
+DZH318Z09B6B/0003,Standard_DC8as_v5,0.068903,DC8as v5 Spot,DCasv5-series Windows
+DZH318Z0FXXQ/0089,Standard_F8ams_v6,1.084,F8ams v6,Virtual Machines Famsv6 Series Windows
+DZH318Z0FXXQ/0089,Standard_F8ams_v6,0.716,F8ams v6,Virtual Machines Famsv6 Series Windows
+DZH318Z0BPVM/01CJ,Standard_D1_v2,0.022443,D1 v2/DS1 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/01CJ,Standard_D1_v2,0.013753,D1 v2/DS1 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0BQ4P/00MB,Standard_F4s,0.199,F4s,Virtual Machines FS Series
+DZH318Z0GNH7/00MM,Standard_E96-48s_v6,10.766,E96-48s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0GNH7/00MM,Standard_E96-48s_v6,6.35,E96-48s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0BXN8/000Z,Standard_PB24s,4.424,PB24s,Virtual Machines PB Series Windows
+DZH318Z0BXN8/000Z,Standard_PB24s,3.32,PB24s,Virtual Machines PB Series Windows
+DZH318Z0F6ZD/0073,Standard_EC2as_v6,0.0845,EC2asv6 Low Priority,Virtual Machines ECasv6 series Windows
+DZH318Z0F6ZD/0073,Standard_EC2as_v6,0.0238,EC2asv6 Low Priority,Virtual Machines ECasv6 series Windows
+DZH318Z0TBKD/007W,Standard_F2ams_v7,0.179,F2ams v7,Virtual Machines Famsv7 Series
+DZH318Z0K9JK/00MT,Standard_B4pls_v2,0.1071,B4pls v2 Spot,Virtual Machines Bpsv2 Series
+DZH318Z0BQ4B/00FV,Standard_D1,0.077,D1/DS1,Virtual Machines D Series
+DZH318Z0TBJ3/0061,Standard_F16als_v7,0.178886,F16als v7 Spot,Virtual Machines Falsv7 Series
+DZH318Z0CSHH/003G,Standard_D16ds_v4,0.656,D16ds v4 Low Priority,Virtual Machines Ddsv4 Series Windows
+DZH318Z0CSHH/003G,Standard_D16ds_v4,0.181,D16ds v4 Low Priority,Virtual Machines Ddsv4 Series Windows
+DZH318Z0TBJN/0033,Standard_F2ads_v7,0.172,F2ads v7,Virtual Machines Fadsv7 Series
+DZH318Z0BPRT/004B,Standard_A7,0.2,A7 Low Priority,Virtual Machines A Series
+DZH318Z0BXFR/001T,Standard_H16r_Promo,1.93,H16r,Virtual Machines H Promo Series Windows
+DZH318Z0K7B3/01X8,Standard_M24s-12_v3,1.4488,Standard_M24-12s_v3 Low Priority,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K7B3/01X8,Standard_M24s-12_v3,0.614,Standard_M24-12s_v3 Low Priority,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0BPW5/000J,Standard_M64ms,14.641,M64ms,Virtual Machines MS Series Windows
+DZH318Z0BPW5/000J,Standard_M64ms,10.337,M64ms,Virtual Machines MS Series Windows
+DZH318Z0BPVM/0036,Standard_D15_v2,1.056,D15 v2/DS15 v2 Low Priority,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/0036,Standard_D15_v2,0.371,D15 v2/DS15 v2 Low Priority,Virtual Machines Dv2 Series Windows
+DZH318Z0GNH2/000T,Standard_D96lds_v6,1.18555,D96lds v6 Spot,Virtual Machines Dldsv6 Series
+DZH318Z0TBKC/00LX,Standard_F64-32ams_v7,8.672,F64-32ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0TBKC/00LX,Standard_F64-32ams_v7,5.728,F64-32ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0GNHB/004J,Standard_D64s_v6,3.226,D64s v6,Virtual Machines Dsv6 Series
+DZH318Z0CM2D/000S,Standard_E64as_v4,0.806,E64as v4 Low Priority,Virtual Machines Easv4 Series
+DZH318Z08MBM/000D,Standard_ND96amsr_A100_v4,6.554,ND96amsr A100 v4 Low Priority,Virtual Machines NDamsr A100 v4 Series Linux
+DZH318Z0FXXQ/009M,Standard_F2ams_v6,0.271,F2ams v6,Virtual Machines Famsv6 Series Windows
+DZH318Z0FXXQ/009M,Standard_F2ams_v6,0.179,F2ams v6,Virtual Machines Famsv6 Series Windows
+DZH318Z093WX/00JG,Standard_E16-4ads_v5,0.714,E16-4ads v5 Low Priority,Virtual Machines Eadsv5 Series Windows
+DZH318Z093WX/00JG,Standard_E16-4ads_v5,0.21,E16-4ads v5 Low Priority,Virtual Machines Eadsv5 Series Windows
+DZH318Z0K9KD/01L4,Standard_B8ls_v2,0.133,B8ls v2 Low Priority,Virtual Machines Bsv2 Series Windows
+DZH318Z0K9KD/01L4,Standard_B8ls_v2,0.0589,B8ls v2 Low Priority,Virtual Machines Bsv2 Series Windows
+DZH318Z0BDL6/0019,Standard_DC32as_cc_v5,1.376,DC32ascc v5,Virtual Machines DCasccv5 Series
+DZH318Z0LM94/001P,Standard_NV24ads_V710_v5,2,NV24adsV710v5,Virtual Machines NVadsV710v5 Series
+DZH318Z0FRGB/00G3,Standard_M128bds_v3,17.6,Standard_M128bds_v3,Virtual Machines Mbdsv3 Series Windows
+DZH318Z0FRGB/00G3,Standard_M128bds_v3,11.71,Standard_M128bds_v3,Virtual Machines Mbdsv3 Series Windows
+DZH318Z0TBH5/0036,Standard_D128als_v7,1.001926,D128als v7 Spot,Virtual Machines Dalsv7 Series
+DZH318Z0BQ4W/01H4,Standard_M64-32ms,2.067,M64-32ms Low Priority,Virtual Machines MS Series
+DZH318Z0LDR4/0030,Standard_E16nds_v6,0.343,E16nds v6 Low Priority,Virtual Machines Endv6 Series Linux
+DZH318Z0BQ4W/04ND,Standard_M8-4ms,0.283945,M8-4ms Spot,Virtual Machines MS Series
+DZH318Z0F5F3/0330,Standard_E32-16as_v6,0.679179,E32-16as v6 Spot,Virtual Machines Easv6 Series Windows
+DZH318Z0F5F3/0330,Standard_E32-16as_v6,0.383307,E32-16as v6 Spot,Virtual Machines Easv6 Series Windows
+DZH318Z0DS6T/0008,Standard_ND96asr_v4,5.98334,ND96asr_A100_v4 Spot,Virtual Machines NDasr A100 v4 Series
+DZH318Z0H7DR/011P,Standard_FX12-6mds_v2,1.641,FX12-6mds v2,Virtual Machines FXmdsv2 Series
+DZH318Z0LDR4/0017,Standard_E32nds_v6,0.685,E32nds v6 Low Priority,Virtual Machines Endv6 Series Linux
+DZH318Z0BQ4R/01GG,Standard_E32-16s_v3,2.016,E32-16s v3,Virtual Machines ESv3 Series
+DZH318Z096SR/016N,Standard_E32-16s_v5,0.460051,E32-16s v5 Spot,Virtual Machines Esv5 Series
+DZH318Z0M80M/008R,Standard_EC2eds_v6,0.030307,EC2edsv6 Spot,Virtual Machines ECedsv6 Series
+DZH318Z092SD/00F4,Standard_D4ps_v5,0.0308,D4ps v5 Low Priority,Virtual Machines Dpsv5 Series
+DZH318Z08NRF/00GZ,Standard_DC2ds_v3,0.0452,DC2ds_v3 Low Priority,DCdsv3 Series Linux
+DZH318Z09B6C/0006,Standard_DC4as_v5,0.172,DC4as v5,DCasv5-series Linux
+DZH318Z0D1L2/00TQ,Standard_D64d_v4,0.723,D64d v4 Low Priority,Virtual Machines Ddv4 Series
+DZH318Z08NR7/006S,Standard_L8s_v3,0.181865,L8s v3 Spot,Virtual Machines Lsv3 Series
+DZH318Z0K7B3/00WK,Standard_M176s_3_v3,4.801104,Standard_M176s_3_v3 Spot,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z0K7B3/00WK,Standard_M176s_3_v3,3.304224,Standard_M176s_3_v3 Spot,Virtual Machines Msv3 Medium Memory Series Windows
+DZH318Z08MC5/00HJ,Standard_D96ds_v5,3.936,D96ds v5 Low Priority,Virtual Machines Ddsv5 Series Windows
+DZH318Z08MC5/00HJ,Standard_D96ds_v5,1.085,D96ds v5 Low Priority,Virtual Machines Ddsv5 Series Windows
+DZH318Z0BPW8/001Z,Standard_H16m,4.699,H16m,Virtual Machines H Series Windows
+DZH318Z0BPW8/001Z,Standard_H16m,2.422,H16m,Virtual Machines H Series Windows
+DZH318Z0K9JH/01KN,Standard_B2ats_v2,0.00188,B2ats v2 Low Priority,Virtual Machines Basv2 Series
+DZH318Z092QW/0024,Standard_E32-8as_v5,3.28,E32-8as v5,Easv5 Series CloudServices
+DZH318Z0TBKX/001M,Standard_F4amds_v7,0.114576,F4amds v7 Spot,Virtual Machines Famdsv7 Series Windows
+DZH318Z0TBKX/001M,Standard_F4amds_v7,0.080573,F4amds v7 Spot,Virtual Machines Famdsv7 Series Windows
+DZH318Z0F5DS/002C,Standard_D96alds_v6,3.594,D96alds v6 Low Priority,Virtual Machines Daldsv6 Series Windows
+DZH318Z0F5DS/002C,Standard_D96alds_v6,0.914,D96alds v6 Low Priority,Virtual Machines Daldsv6 Series Windows
+DZH318Z093WX/00K6,Standard_E4-2ads_v5,0.178,E4-2ads v5 Low Priority,Virtual Machines Eadsv5 Series Windows
+DZH318Z093WX/00K6,Standard_E4-2ads_v5,0.0524,E4-2ads v5 Low Priority,Virtual Machines Eadsv5 Series Windows
+DZH318Z0G1GS/0069,Standard_E8pds_v6,0.134597,E8pds v6 Spot,Virtual Machines Epdsv6 Series
+DZH318Z0BDLC/001V,Standard_EC48as_cc_v5,0.543214,EC48ascc v5 Spot,Virtual Machines ECasccv5 Series
+DZH318Z0GNH6/001Q,Standard_E64-16s_v6,0.782443,E64-16s v6 Spot,Virtual Machines Esv6 Series
+DZH318Z08M9J/002N,Standard_E20_v5,0.252,E20 v5 Low Priority,Virtual Machines Ev5 Series
+DZH318Z0LDR3/006J,Standard_E8nds_v6,0.49,E8nds v6 Low Priority,Virtual Machines Endv6 Series Windows
+DZH318Z0LDR3/006J,Standard_E8nds_v6,0.171,E8nds v6 Low Priority,Virtual Machines Endv6 Series Windows
+DZH318Z0BPVM/01Q4,Standard_D14_v2,0.359094,D14 v2/DS14 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/01Q4,Standard_D14_v2,0.279209,D14 v2/DS14 v2 Spot,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVW/0075,Standard_D2,0.112,D2/DS2 Low Priority,Virtual Machines D Series Windows
+DZH318Z0BPVW/0075,Standard_D2,0.0308,D2/DS2 Low Priority,Virtual Machines D Series Windows
+DZH318Z0FG6X/0001,DCasv6_Type1,7.191,Type 1,DCasv6 Series Dedicated Host
+DZH318Z0LDR4/001D,Standard_E48nds_v6,1.028,E48nds v6 Low Priority,Virtual Machines Endv6 Series Linux
+DZH318Z0GNHF/0065,Standard_D2s_v6,0.042923,D2s v6 Spot,Virtual Machines Dsv6 Series Windows
+DZH318Z0GNHF/0065,Standard_D2s_v6,0.022432,D2s v6 Spot,Virtual Machines Dsv6 Series Windows
+DZH318Z0CSHB/00F6,Standard_E2ds_v4,0.0944,E2ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00F6,Standard_E2ds_v4,0.0288,E2ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0DF4B/000W,Standard_NC16as_T4_v3,0.776,NC16asT4 v3 Low Priority,Virtual Machines NCasT4 v3 Series Windows
+DZH318Z0DF4B/000W,Standard_NC16as_T4_v3,0.241,NC16asT4 v3 Low Priority,Virtual Machines NCasT4 v3 Series Windows
+DZH318Z092R4/00D7,Standard_E16ads_v5,1.784,E16ads v5,Eadsv5 Series CloudServices
+DZH318Z0LDR4/006Q,Standard_E64nds_v6,1.393622,E64nds v6 Spot,Virtual Machines Endv6 Series Linux
+DZH318Z0GNH6/00BQ,Standard_E32s_v6,2.117,E32s v6,Virtual Machines Esv6 Series
+DZH318Z0BQ4R/0472,Standard_E48s_v3,0.569722,E48s v3 Spot,Virtual Machines ESv3 Series
+DZH318Z09LR5/005W,Standard_E4bs_v5,0.068004,E4bs v5 Spot,Virtual Machines Ebsv5 Series
+DZH318Z0F5F1/0075,Standard_E8as_v6,0.477,E8as v6,Virtual Machines Easv6 Series
+DZH318Z0H7F3/00T7,Standard_FX48-12ms_v2,1.062,FX48-12ms v2 Low Priority,Virtual Machines FXmsv2 Series
+DZH318Z0TBKX/00G8,Standard_F16-8amds_v7,0.458304,F16-8amds v7 Spot,Virtual Machines Famdsv7 Series Windows
+DZH318Z0TBKX/00G8,Standard_F16-8amds_v7,0.322291,F16-8amds v7 Spot,Virtual Machines Famdsv7 Series Windows
+DZH318Z0G1GK/003L,Standard_D32plds_v6,0.266323,D32plds v6 Spot,Virtual Machines Dpldsv6 Series
+DZH318Z0G1GK/003L,Standard_D32plds_v6,0.292906,D32plds v6 Spot,Virtual Machines Dpldsv6 Series
+DZH318Z0FD2D/01H6,Standard_M416ds-104_8_v3,16.441192,Standard_M416-104ds_8_v3 Spot,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z0FD2D/01H6,Standard_M416ds-104_8_v3,15.484392,Standard_M416-104ds_8_v3 Spot,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z096SR/012Z,Standard_E16s_v5,0.230026,E16s v5 Spot,Virtual Machines Esv5 Series
+DZH318Z0CM94/0012,Standard_D64a_v4,2.406,D64a v4/D64as v4 Low Priority,Virtual Machines Dav4 Series Windows
+DZH318Z0CM94/0012,Standard_D64a_v4,0.614,D64a v4/D64as v4 Low Priority,Virtual Machines Dav4 Series Windows
+DZH318Z08M9W/006F,Standard_D8s_v5,0.384,D8s v5,Virtual Machines Dsv5 Series
+DZH318Z09LR4/00KS,Standard_E112ibs_v5,3.473592,E112ibs v5 Spot,Virtual Machines Ebsv5 Series Windows
+DZH318Z09LR4/00KS,Standard_E112ibs_v5,2.09442,E112ibs v5 Spot,Virtual Machines Ebsv5 Series Windows
+DZH318Z0M2S0/0064,Standard_L64s_v4,1.573018,L64s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z0M2S0/0064,Standard_L64s_v4,1.73049,L64s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z0M2S0/0064,Standard_L64s_v4,1.028966,L64s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z0M2S0/0064,Standard_L64s_v4,1.131418,L64s v4 Spot,Virtual Machines Lsv4 Series Windows
+DZH318Z08M99/00F5,Standard_D96lds_v5,9.024,D96lds v5,Virtual Machines Dldsv5 Series Windows
+DZH318Z08M99/00F5,Standard_D96lds_v5,4.608,D96lds v5,Virtual Machines Dldsv5 Series Windows
+DZH318Z0TBH4/005N,Standard_D160als_v7,13.792,D160als v7,Virtual Machines Dalsv7 Series Windows
+DZH318Z0TBH4/005N,Standard_D160als_v7,6.432,D160als v7,Virtual Machines Dalsv7 Series Windows
+DZH318Z0LDRF/009R,Standard_D128nds_v6,2.588508,D128nds v6 Spot,Virtual Machines Dndv6 Series Linux
+DZH318Z0BPW5/0116,Standard_M64ls,1.544743,M64ls Spot,Virtual Machines MS Series Windows
+DZH318Z0BPW5/0116,Standard_M64ls,1.000692,M64ls Spot,Virtual Machines MS Series Windows
+DZH318Z09B68/0003,Standard_EC32as_v5,0.362142,EC32as_v5 Spot,ECasv5-series Linux
+DZH318Z0CM2B/003R,Standard_D32a_v4,0.304128,D32a v4/D32as v4 Spot,Virtual Machines Dav4 Series
+DZH318Z09B6B/0005,Standard_DC16as_v5,0.285227,DC16as v5 Spot,DCasv5-series Windows
+DZH318Z09B6B/0005,Standard_DC16as_v5,0.137806,DC16as v5 Spot,DCasv5-series Windows
+DZH318Z092SH/00G5,Standard_E4pds_v5,0.0461,E4pds v5 Low Priority,Virtual Machines Epdsv5 Series
+DZH318Z0DWTB/002X,Standard_D48as_v6,2.179,D48as v6,Virtual Machines Dasv6 Series
+DZH318Z0BDCG/000H,Standard_EC96ads_cc_v5,10.704,EC96adscc v5,Virtual Machines ECadsccv5 Series Windows
+DZH318Z0BDCG/000H,Standard_EC96ads_cc_v5,6.288,EC96adscc v5,Virtual Machines ECadsccv5 Series Windows
+DZH318Z0M7ZD/003D,Standard_DC96eds_v6,1.105104,DC96edsv6 Spot,Virtual Machines DCedsv6 Series
+DZH318Z096T1/04K8,Standard_E64-16s_v5,2.79,E64-16s v5 Low Priority,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/04K8,Standard_E64-16s_v5,0.806,E64-16s v5 Low Priority,Virtual Machines Esv5 Series Windows
+DZH318Z0TBL1/008G,Standard_E32-8ads_v7,0.701316,E32-8ads v7 Spot,Virtual Machines Eadsv7 Series Windows
+DZH318Z0TBL1/008G,Standard_E32-8ads_v7,0.42929,E32-8ads v7 Spot,Virtual Machines Eadsv7 Series Windows
+DZH318Z0BQ4W/0568,Standard_M64,1.232431,M64 Spot,Virtual Machines MS Series
+DZH318Z0K7D1/020C,Standard_M176ds-88_4_v3,12.2072,Standard_M176-88ds_4_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/020C,Standard_M176ds-88_4_v3,5.294,Standard_M176-88ds_4_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0BQ4W/056G,Standard_M128,2.668,M128 Low Priority,Virtual Machines MS Series
+DZH318Z0H7DR/0116,Standard_FX64-32mds_v2,1.751,FX64-32mds v2 Low Priority,Virtual Machines FXmdsv2 Series
+DZH318Z0LTLX/000L,Standard_NM16ads_MA35D  ,1.95,NM16adsMA35D,Virtual Machines NMadsMA35D Series
+DZH318Z0BPVW/005G,Standard_D3,0.224,D3/DS3 Low Priority,Virtual Machines D Series Windows
+DZH318Z0BPVW/005G,Standard_D3,0.0616,D3/DS3 Low Priority,Virtual Machines D Series Windows
+DZH318Z0CSHK/009Z,Standard_E16ds_v4,0.23,E16ds v4 Low Priority,Virtual Machines Edsv4 Series
+DZH318Z0K7D1/00XL,Standard_M12ds_v3,0.872,Standard_M12ds_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/00XL,Standard_M12ds_v3,0.326,Standard_M12ds_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z093WZ/00LZ,Standard_E8as_v5,0.452,E8as v5,Virtual Machines Easv5 Series
+DZH318Z0FG7C/0064,Standard_DC2ads_v6,0.022834,DC2adsv6 Spot,Virtual Machines DCadsv6 series
+DZH318Z0F5F3/0058,Standard_E20as_v6,0.845,E20as v6 Low Priority,Virtual Machines Easv6 Series Windows
+DZH318Z0F5F3/0058,Standard_E20as_v6,0.238,E20as v6 Low Priority,Virtual Machines Easv6 Series Windows
+DZH318Z09LR5/002S,Standard_E64bs_v5,1.088058,E64bs v5 Spot,Virtual Machines Ebsv5 Series
+DZH318Z0TBH5/0039,Standard_D8als_v7,0.322,D8als v7,Virtual Machines Dalsv7 Series
+DZH318Z0BQPW/02M1,Standard_DS11-1_v2,0.044458,DS11-1 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/02M1,Standard_DS11-1_v2,0.044887,DS11-1 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/02M1,Standard_DS11-1_v2,0.034188,DS11-1 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/02M1,Standard_DS11-1_v2,0.034854,DS11-1 v2 Spot,Virtual Machines DSv2 Series Windows
+DZH318Z0CP07/0037,Standard_D64s_v4,6.016,D64s v4,Virtual Machines Dsv4 Series Windows
+DZH318Z0CP07/0037,Standard_D64s_v4,3.072,D64s v4,Virtual Machines Dsv4 Series Windows
+DZH318Z0F5DX/090Q,Standard_E16-8ads_v6,0.233562,E16-8ads v6 Spot,Virtual Machines Eadsv6 Series
+DZH318Z0BPWD/00CR,Standard_D4s_v3,0.376,D4s v3,Virtual Machines DSv3 Series Windows
+DZH318Z0BPWD/00CR,Standard_D4s_v3,0.192,D4s v3,Virtual Machines DSv3 Series Windows
+DZH318Z093WZ/00K6,Standard_E32-8as_v5,0.367024,E32-8as v5 Spot,Virtual Machines Easv5 Series
+DZH318Z08M9H/00VL,Standard_E2_v5,0.0872,E2 v5 Low Priority,Virtual Machines Ev5 Series Windows
+DZH318Z08M9H/00VL,Standard_E2_v5,0.0252,E2 v5 Low Priority,Virtual Machines Ev5 Series Windows
+DZH318Z0S1XH/0090,Standard_E48bds_v6,1.3796,Standard_E48bds_v6 Spot,Virtual Machines Ebdsv6-Series Windows
+DZH318Z0LDQX/003C,Standard_D4nlds_v6,0.064707,D4nlds v6 Spot,Virtual Machines Dnldv6 Series Linux
+DZH318Z09B6C/000J,Standard_DC32as_v5,0.275,DC32as v5 Low Priority,DCasv5-series Linux
+DZH318Z0BPW5/012X,Standard_M8-4ms,2.1069,M8-4ms,Virtual Machines MS Series Windows
+DZH318Z0BPW5/012X,Standard_M8-4ms,1.5365,M8-4ms,Virtual Machines MS Series Windows
+DZH318Z09TGJ/002P,Standard_NC24ads_A100_v4,0.67877,NC24ads_A100_v4 Spot,NCads A100 v4 Series Linux
+DZH318Z0M80J/0066,Standard_EC8es_v6,0.897,EC8esv6,Virtual Machines ECesv6 Series Windows
+DZH318Z0M80J/0066,Standard_EC8es_v6,0.529,EC8esv6,Virtual Machines ECesv6 Series Windows
+DZH318Z0TBKR/005W,Standard_F8alds_v7,0.572,F8alds v7,Virtual Machines Faldsv7 Series
+DZH318Z0F5F3/006S,Standard_E2as_v6,0.0845,E2as v6 Low Priority,Virtual Machines Easv6 Series Windows
+DZH318Z0F5F3/006S,Standard_E2as_v6,0.0238,E2as v6 Low Priority,Virtual Machines Easv6 Series Windows
+DZH318Z0BQ4W/0163,Standard_M8-2ms,1.5365,M8-2ms,Virtual Machines MS Series
+DZH318Z08M9V/00HD,Standard_D48_v5,1.805,D48 v5 Low Priority,Virtual Machines Dv5 Series Windows
+DZH318Z08M9V/00HD,Standard_D48_v5,0.461,D48 v5 Low Priority,Virtual Machines Dv5 Series Windows
+DZH318Z09B68/000B,Standard_EC64as_v5,3.616,EC64as_v5,ECasv5-series Linux
+DZH318Z08M9Q/0016,Standard_E104id_v5,13.021,E104id v5,Virtual Machines Edv5 Series Windows
+DZH318Z08M9Q/0016,Standard_E104id_v5,8.237,E104id v5,Virtual Machines Edv5 Series Windows
+DZH318Z0S1XH/009V,Standard_E128bds_v6,18.394,Standard_E128bds_v6,Virtual Machines Ebdsv6-Series Windows
+DZH318Z0D1L3/00LH,Standard_E2_v4,0.0872,E2 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z0D1L3/00LH,Standard_E2_v4,0.0252,E2 v4 Low Priority,Virtual Machines Ev4 Series Windows
+DZH318Z0FRGC/005W,Standard_M96bds_2_v3,34.47,Standard_M96bds_2_v3,Virtual Machines Mbdsv3 Series
+DZH318Z0DFVZ/00MM,Edsv4_Type2,6.019,Edsv4 Type 2,Edsv4 Series Dedicated Host
+DZH318Z0LDPG/007K,Standard_E128ns_v6,11.092,E128ns v6,Virtual Machines Env6 Series Linux
+DZH318Z0H7F2/00Z2,Standard_FX16-4ms_v2,1.003,FX16-4ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/00Z2,Standard_FX16-4ms_v2,0.354,FX16-4ms v2 Low Priority,Virtual Machines FXmsv2 Series Windows
+DZH318Z08MC2/00JN,Standard_D64d_v5,0.723,D64d v5 Low Priority,Virtual Machines Ddv5 Series
+DZH318Z0K9JH/01FR,Standard_B32als_v2,1.065,B32als v2,Virtual Machines Basv2 Series
+DZH318Z093X0/00LD,Standard_E8-2ads_v5,0.096835,E8-2ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z093X0/00LD,Standard_E8-2ads_v5,0.106372,E8-2ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z0CGR8/007L,Standard_HB120-16rs_v2,0.72,HB120-16rs v2 Low Priority,Virtual Machines HBSv2 Series
+DZH318Z0CSHL/0051,Standard_E8-4s_v4,0.504,E8-4s v4,Virtual Machines Esv4 Series
+DZH318Z0S1WK/008F,Standard_E2bs_v6,0.032155,Standard_E2bs_v6 Spot,Virtual Machines Ebsv6-Series Linux
+DZH318Z08W0T/0066,Standard_D2as_v5,0.0172,D2as v5 Low Priority,Virtual Machines Dasv5 Series
+DZH318Z0BPRJ/0016,Standard_A8m_v2,0.0949,A8m v2 Low Priority,Virtual Machines Av2 Series
+DZH318Z0K7D1/019K,Standard_M176ds_4_v3,34.56,Standard_M176ds_4_v3,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/019K,Standard_M176ds_4_v3,26.47,Standard_M176ds_4_v3,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0BDCH/0081,Standard_EC32ads_cc_v5,0.419,EC32adscc v5 Low Priority,Virtual Machines ECadsccv5 Series
+DZH318Z0R67S/006S,Standard_NC320ds_xl_RTXPRO6000BSE_v6,14.75,NC320dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006S,Standard_NC320ds_xl_RTXPRO6000BSE_v6,35.138,NC320dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006S,Standard_NC320ds_xl_RTXPRO6000BSE_v6,0.0302,NC320dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z0R67S/006S,Standard_NC320ds_xl_RTXPRO6000BSE_v6,20.418,NC320dsxlRTX6Kv6,Virtual Machines NCdsxlRTX6kv6 Windows
+DZH318Z096SR/0131,Standard_E64s_v5,0.806,E64s v5 Low Priority,Virtual Machines Esv5 Series
+DZH318Z092R4/00BH,Standard_E64-32ads_v5,7.136,E64-32ads v5,Eadsv5 Series CloudServices
+DZH318Z09B60/000Z,Standard_EC20ads_v5,0.892,EC20ads_v5 Low Priority,ECadsv5-series Windows
+DZH318Z09B60/000Z,Standard_EC20ads_v5,0.262,EC20ads_v5 Low Priority,ECadsv5-series Windows
+DZH318Z0F5DZ/0074,Standard_E16ads_v6,1.898,E16ads v6,Virtual Machines Eadsv6 Series Windows
+DZH318Z0F5DZ/0074,Standard_E16ads_v6,1.162,E16ads v6,Virtual Machines Eadsv6 Series Windows
+DZH318Z0CP07/005G,Standard_D16s_v4,0.297942,D16s v4 Spot,Virtual Machines Dsv4 Series Windows
+DZH318Z0CP07/005G,Standard_D16s_v4,0.152141,D16s v4 Spot,Virtual Machines Dsv4 Series Windows
+DZH318Z0FD2D/01HH,Standard_M832ds-416_12_v3,27.128403,Standard_M832-416ds_12_v3 Spot,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z0FD2D/01HH,Standard_M832ds-416_12_v3,23.301203,Standard_M832-416ds_12_v3 Spot,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z0BPW8/0075,Standard_H8,0.324139,H8 Spot,Virtual Machines H Series Windows
+DZH318Z0BPW8/0075,Standard_H8,0.167059,H8 Spot,Virtual Machines H Series Windows
+DZH318Z0LDRD/0057,Standard_D8nds_v6,0.244275,D8nds v6 Spot,Virtual Machines Dndv6 Series Windows
+DZH318Z0LDRD/0057,Standard_D8nds_v6,0.16188,D8nds v6 Spot,Virtual Machines Dndv6 Series Windows
+DZH318Z0K9KD/01LT,Standard_B8s_v2,0.333,B8s v2 Spot,Virtual Machines Bsv2 Series Windows
+DZH318Z0K9KD/01LT,Standard_B8s_v2,0.2997,B8s v2 Spot,Virtual Machines Bsv2 Series Windows
+DZH318Z0BX5L/000N,Standard_M416s_v2,9.916,M416s v2 Low Priority,Virtual Machines MSv2 Series
+DZH318Z0TBKR/0067,Standard_F16alds_v7,1.145,F16alds v7,Virtual Machines Faldsv7 Series
+DZH318Z0CSHL/005P,Standard_E4-2s_v4,0.0504,E4-2s v4 Low Priority,Virtual Machines Esv4 Series
+DZH318Z08M9J/002C,Standard_E104i_v5,1.441,E104i v5 Low Priority,Virtual Machines Ev5 Series
+DZH318Z0BZ0N/000L,Standard_ND40s_v2,2.431968,NDmr40s v2 Spot,Virtual Machines NDSv2 Series Windows
+DZH318Z0BZ0N/000L,Standard_ND40s_v2,2.431968,NDmr40s v2 Spot,Virtual Machines NDSv2 Series Windows
+DZH318Z092SD/00DQ,Standard_D16ps_v5,0.125233,D16ps v5 Spot,Virtual Machines Dpsv5 Series
+DZH318Z09B6B/000S,Standard_DC32as_v5,2.848,DC32as v5,DCasv5-series Windows
+DZH318Z09B6B/000S,Standard_DC32as_v5,1.376,DC32as v5,DCasv5-series Windows
+DZH318Z0TBJH/00SK,Standard_E8as_v7,0.156156,E8as v7 Spot,Virtual Machines Easv7 Series Windows
+DZH318Z0TBJH/00SK,Standard_E8as_v7,0.08815,E8as v7 Spot,Virtual Machines Easv7 Series Windows
+DZH318Z0BDL7/004Z,Standard_DC96ads_cc_v5,3.744,DC96adscc v5 Low Priority,Virtual Machines DCadsccv5 Series Windows
+DZH318Z0BDL7/004Z,Standard_DC96ads_cc_v5,0.989,DC96adscc v5 Low Priority,Virtual Machines DCadsccv5 Series Windows
+DZH318Z0KN53/0052,Standard_ND96is_H100_v5,88.488,ND96isH100v5,Virtual Machines NDsr H100 v5 Series
+DZH318Z096SR/0146,Standard_E32s_v5,2.016,E32s v5,Virtual Machines Esv5 Series
+DZH318Z096SL/04G2,Standard_E16-4ds_v5,0.755,E16-4ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/04G2,Standard_E16-4ds_v5,0.23,E16-4ds v5 Low Priority,Virtual Machines Edsv5 Series Windows
+DZH318Z093X0/00MC,Standard_E2ads_v5,0.024209,E2ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z093X0/00MC,Standard_E2ads_v5,0.026593,E2ads v5 Spot,Virtual Machines Eadsv5 Series
+DZH318Z08M9X/007R,Standard_D32_v5,1.536,D32 v5,Virtual Machines Dv5 Series
+DZH318Z0TBL2/00LB,Standard_E48ads_v7,3.485,E48ads v7,Virtual Machines Eadsv7 Series
+DZH318Z09B68/0009,Standard_EC32as_v5,0.362,EC32as_v5 Low Priority,ECasv5-series Linux
+DZH318Z08NR7/005Z,Standard_L16s_v3,1.392,L16s v3,Virtual Machines Lsv3 Series
+DZH318Z09B60/000P,Standard_EC64ads_v5,1.318733,EC64ads_v5 Spot,ECadsv5-series Windows
+DZH318Z09B60/000P,Standard_EC64ads_v5,1.429341,EC64ads_v5 Spot,ECadsv5-series Windows
+DZH318Z09B60/000P,Standard_EC64ads_v5,0.774682,EC64ads_v5 Spot,ECadsv5-series Windows
+DZH318Z09B60/000P,Standard_EC64ads_v5,0.839658,EC64ads_v5 Spot,ECadsv5-series Windows
+DZH318Z0DS6T/002J,Standard_ND96asr_A100_v4,5.439,ND96asrA100v4_NU Low Priority,Virtual Machines NDasr A100 v4 Series
+DZH318Z0F5DX/0098,Standard_E32ads_v6,0.466923,E32ads v6 Spot,Virtual Machines Eadsv6 Series
+DZH318Z0BXNH/0015,Standard_HC44rs,1.474528,HC44rs Spot,Virtual Machines HCS Series Windows
+DZH318Z0BXNH/0015,Standard_HC44rs,0.857261,HC44rs Spot,Virtual Machines HCS Series Windows
+DZH318Z0K9K9/01FJ,Standard_B32ls_v2,0.236,B32ls v2 Low Priority,Virtual Machines Bsv2 Series
+DZH318Z0BQ4B/00DG,Standard_D4,0.123,D4/DS4 Low Priority,Virtual Machines D Series
+DZH318Z08KCH/000T,Standard_HB120-32rs_v3,3.648,HB120-32rs_v3 Low Priority,Virtual Machines HBrsv3 Series Windows
+DZH318Z08KCH/000T,Standard_HB120-32rs_v3,0.72,HB120-32rs_v3 Low Priority,Virtual Machines HBrsv3 Series Windows
+DZH318Z0GNHF/005Q,Standard_D16s_v6,0.342941,D16s v6 Spot,Virtual Machines Dsv6 Series Windows
+DZH318Z0GNHF/005Q,Standard_D16s_v6,0.179013,D16s v6 Spot,Virtual Machines Dsv6 Series Windows
+DZH318Z0GNHJ/0019,Standard_D128ds_v6,7.973,D128ds v6,Virtual Machines Ddsv6 Series
+DZH318Z0BDL7/0057,Standard_DC32ads_cc_v5,3.12,DC32adscc v5,Virtual Machines DCadsccv5 Series Windows
+DZH318Z0BDL7/0057,Standard_DC32ads_cc_v5,1.648,DC32adscc v5,Virtual Machines DCadsccv5 Series Windows
+DZH318Z0K9JF/025N,Standard_B4as_v2,0.0675,B4as v2 Low Priority,Virtual Machines Basv2 Series Windows
+DZH318Z0K9JF/025N,Standard_B4as_v2,0.0301,B4as v2 Low Priority,Virtual Machines Basv2 Series Windows
+DZH318Z0K9KC/00CV,Standard_B2ts_v2,0.00784,B2ts v2 Low Priority,Bsv2 Series Cloud Services
+DZH318Z0BQ4W/050Z,Standard_M64m,2.067,M64m Low Priority,Virtual Machines MS Series
+DZH318Z0TBKR/007Q,Standard_F4alds_v7,0.052853,F4alds v7 Spot,Virtual Machines Faldsv7 Series
+DZH318Z0CM93/000C,Standard_D8as_v4,0.752,D8as v4,Virtual Machines Dasv4 Series Windows
+DZH318Z0CM93/000C,Standard_D8as_v4,0.384,D8as v4,Virtual Machines Dasv4 Series Windows
+DZH318Z0DWTB/002R,Standard_D48as_v6,0.427084,D48as v6 Spot,Virtual Machines Dasv6 Series
+DZH318Z0DWTB/002R,Standard_D48as_v6,0.437979,D48as v6 Spot,Virtual Machines Dasv6 Series
+DZH318Z093X0/00LT,Standard_E8-4ads_v5,0.524,E8-4ads v5,Virtual Machines Eadsv5 Series
+DZH318Z08W0T/0069,Standard_D2as_v5,0.086,D2as v5,Virtual Machines Dasv5 Series
+DZH318Z0H7DN/009K,Standard_FX2mds_v2,0.067637,FX2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/009K,Standard_FX2mds_v2,0.074408,FX2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/009K,Standard_FX2mds_v2,0.050635,FX2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/009K,Standard_FX2mds_v2,0.055704,FX2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0BPRT/019G,Standard_A9,1.755,A9 Spot,Virtual Machines A Series
+DZH318Z0BPRT/0068,Standard_A6,0.5,A6,Virtual Machines A Series
+DZH318Z0BQ4P/00FR,Standard_F16s,0.159,F16s Low Priority,Virtual Machines FS Series
+DZH318Z0BXNZ/0007,Standard_HB60rs,2.28,HB60rs,Virtual Machines HBS Series
+DZH318Z093XK/00LK,Standard_E32-16as_v5,0.66584,E32-16as v5 Spot,Virtual Machines Easv5 Series Windows
+DZH318Z093XK/00LK,Standard_E32-16as_v5,0.367024,E32-16as v5 Spot,Virtual Machines Easv5 Series Windows
+DZH318Z0FRGC/0064,Standard_M128-64bds_3_v3,8.493408,Standard_M128-64bds_3_v3 Spot,Virtual Machines Mbdsv3 Series
+DZH318Z0CSHB/0059,Standard_E20ds_v4,2.36,E20ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/0059,Standard_E20ds_v4,1.44,E20ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0BPVJ/00S4,Standard_A1,0.036,A1 Low Priority,Virtual Machines A Series Windows
+DZH318Z0BPVJ/00S4,Standard_A1,0.012,A1 Low Priority,Virtual Machines A Series Windows
+DZH318Z09B5X/0006,Standard_DC4ads_v5,0.39,DC4ads v5,DCadsv5-series Windows
+DZH318Z09B5X/0006,Standard_DC4ads_v5,0.206,DC4ads v5,DCadsv5-series Windows
+DZH318Z0BPW5/005R,Standard_M64ls,2.2606,M64ls Low Priority,Virtual Machines MS Series Windows
+DZH318Z0BPW5/005R,Standard_M64ls,1.083,M64ls Low Priority,Virtual Machines MS Series Windows
+DZH318Z0H7DR/012H,Standard_FX32-16mds_v2,0.889844,FX32-16mds v2 Spot,Virtual Machines FXmdsv2 Series
+DZH318Z0BDCH/0086,Standard_EC32ads_cc_v5,0.419829,EC32adscc v5 Spot,Virtual Machines ECadsccv5 Series
+DZH318Z08NR7/005X,Standard_L32s_v3,0.557,L32s v3 Low Priority,Virtual Machines Lsv3 Series
+DZH318Z0H7DN/011L,Standard_FX8-2mds_v2,0.270178,FX8-2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/011L,Standard_FX8-2mds_v2,0.297225,FX8-2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/011L,Standard_FX8-2mds_v2,0.202171,FX8-2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0H7DN/011L,Standard_FX8-2mds_v2,0.22241,FX8-2mds v2 Spot,Virtual Machines FXmdsv2 Series Windows
+DZH318Z0BPVM/0056,Standard_D5_v2,0.806,D5 v2/DS5 v2 Low Priority,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/0056,Standard_D5_v2,0.234,D5 v2/DS5 v2 Low Priority,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/00RC,Standard_D3_v2,0.202,D3 v2/DS3 v2 Low Priority,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/00RC,Standard_D3_v2,0.0585,D3 v2/DS3 v2 Low Priority,Virtual Machines Dv2 Series Windows
+DZH318Z0M7ZD/003P,Standard_DC8eds_v6,0.09203,DC8edsv6 Spot,Virtual Machines DCedsv6 Series
+DZH318Z0GNHZ/02KC,Standard_D192ds_v6,4.655329,D192ds_v6 Spot,Virtual Machines Ddsv6 Series Windows
+DZH318Z0GNHZ/02KC,Standard_D192ds_v6,2.677844,D192ds_v6 Spot,Virtual Machines Ddsv6 Series Windows
+DZH318Z0BPW5/02C3,Standard_M16-4ms,1.686,M16-4ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0BPW5/02C3,Standard_M16-4ms,0.6146,M16-4ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0LM93/003G,Standard_NV28adms_V710_v5,0.681542,NV28admsV710v5 Spot,Virtual Machines NVadsV710v5 Series Windows
+DZH318Z0LM93/003G,Standard_NV28adms_V710_v5,0.44352,NV28admsV710v5 Spot,Virtual Machines NVadsV710v5 Series Windows
+DZH318Z0H7DR/0120,Standard_FX16-4mds_v2,2.188,FX16-4mds v2,Virtual Machines FXmdsv2 Series
+DZH318Z0BPWJ/001X,Standard_F4s_v2,0.354,F4s v2,Virtual Machines FSv2 Series Windows
+DZH318Z0BPWJ/001X,Standard_F4s_v2,0.169,F4s v2,Virtual Machines FSv2 Series Windows
+DZH318Z0TBKW/00PH,Standard_F32-16amds_v7,0.644767,F32-16amds v7 Spot,Virtual Machines Famdsv7 Series
+DZH318Z092SD/00F0,Standard_D32ps_v5,0.246,D32ps v5 Low Priority,Virtual Machines Dpsv5 Series
+DZH318Z0LDR4/007W,Standard_E2nds_v6,0.0428,E2nds v6 Low Priority,Virtual Machines Endv6 Series Linux
+DZH318Z0DWTF/0006,Standard_D2as_v6,0.183,D2as v6,Virtual Machines Dasv6 Series Windows
+DZH318Z0DWTF/0006,Standard_D2as_v6,0.0908,D2as v6,Virtual Machines Dasv6 Series Windows
+DZH318Z0BDCH/008J,Standard_EC20ads_cc_v5,0.262393,EC20adscc v5 Spot,Virtual Machines ECadsccv5 Series
+DZH318Z0BQPS/005M,Standard_F8s,0.766,F8s,Virtual Machines FS Series Windows
+DZH318Z0BQPS/005M,Standard_F8s,0.398,F8s,Virtual Machines FS Series Windows
+DZH318Z0BPWD/014G,Standard_D64-32s_v3,6.016,D64-32s v3,Virtual Machines DSv3 Series Windows
+DZH318Z0BPWD/014G,Standard_D64-32s_v3,3.072,D64-32s v3,Virtual Machines DSv3 Series Windows
+DZH318Z096T1/04LF,Standard_E32s_v5,1.395,E32s v5 Low Priority,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/04LF,Standard_E32s_v5,0.403,E32s v5 Low Priority,Virtual Machines Esv5 Series Windows
+DZH318Z0CSHB/0037,Standard_E64-16ds_v4,7.552,E64-16ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/0037,Standard_E64-16ds_v4,4.608,E64-16ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z092S2/00FS,Standard_D4pls_v5,0.027649,D4pls v5 Spot,Virtual Machines Dplsv5 Series
+DZH318Z0TBJM/004S,Standard_F48ads_v7,1.168675,F48ads v7 Spot,Virtual Machines Fadsv7 Series Windows
+DZH318Z0TBJM/004S,Standard_F48ads_v7,0.760637,F48ads v7 Spot,Virtual Machines Fadsv7 Series Windows
+DZH318Z0GNH6/0017,Standard_E96-24s_v6,1.17348,E96-24s v6 Spot,Virtual Machines Esv6 Series
+DZH318Z0GNH2/0014,Standard_D2lds_v6,0.11,D2lds v6,Virtual Machines Dldsv6 Series
+DZH318Z0TBKT/006L,Standard_F16alds_v7,0.347609,F16alds v7 Spot,Virtual Machines Faldsv7 Series Windows
+DZH318Z0TBKT/006L,Standard_F16alds_v7,0.211596,F16alds v7 Spot,Virtual Machines Faldsv7 Series Windows
+DZH318Z0FG7D/0009,Standard_DC2as_v6,0.183,DC2asv6,Virtual Machines DCasv6 series Windows
+DZH318Z0FG7D/0009,Standard_DC2as_v6,0.0908,DC2asv6,Virtual Machines DCasv6 series Windows
+DZH318Z092QW/0036,Standard_E16-8as_v5,0.656,E16-8as v5 Low Priority,Easv5 Series CloudServices
+DZH318Z0BQM3/00KL,Standard_L88is_v2,1.373,L88is v2 Low Priority,Virtual Machines LSv2 Series
+DZH318Z0CSHC/000G,Standard_E64-32s_v4,2.79,E64-32s v4 Low Priority,Virtual Machines Esv4 Series Windows
+DZH318Z0CSHC/000G,Standard_E64-32s_v4,0.806,E64-32s v4 Low Priority,Virtual Machines Esv4 Series Windows
+DZH318Z08M9W/004X,Standard_D96s_v5,0.977357,D96s v5 Spot,Virtual Machines Dsv5 Series
+DZH318Z0FD2W/01HZ,Standard_M416ds-208_6_v3,11.613294,Standard_M416-208ds_6_v3 Spot,Virtual Machines Mdsv3 High Memory Series Linux
+DZH318Z0BX5L/0017,Standard_M416ms_v2,99.15,M416ms v2,Virtual Machines MSv2 Series
+DZH318Z0BQ4W/013P,Standard_M32-16ms,6.146,M32-16ms,Virtual Machines MS Series
+DZH318Z092S2/00FM,Standard_D64pls_v5,0.435,D64pls v5 Low Priority,Virtual Machines Dplsv5 Series
+DZH318Z0F5DZ/07L1,Standard_E16-8ads_v6,1.898,E16-8ads v6,Virtual Machines Eadsv6 Series Windows
+DZH318Z0F5DZ/07L1,Standard_E16-8ads_v6,1.162,E16-8ads v6,Virtual Machines Eadsv6 Series Windows
+DZH318Z093WZ/00K5,Standard_E32-8as_v5,0.362,E32-8as v5 Low Priority,Virtual Machines Easv5 Series
+DZH318Z0D1L5/00QF,Standard_E4d_v4,0.288,E4d v4,Virtual Machines Edv4 Series
+DZH318Z096SR/0132,Standard_E64s_v5,0.920102,E64s v5 Spot,Virtual Machines Esv5 Series
+DZH318Z09LQN/004S,Standard_E16bds_v5,0.485055,E16bds v5 Spot,Virtual Machines Ebdsv5 Series Windows
+DZH318Z09LQN/004S,Standard_E16bds_v5,0.294588,E16bds v5 Spot,Virtual Machines Ebdsv5 Series Windows
+DZH318Z0K1LF/0003,Standard_HX176-24rs,1.756512,HX176-24rs Spot,Virtual Machines HXrs Series
+DZH318Z0CM2D/01KG,Standard_E16-4as_v4,0.202,E16-4as_v4 Low Priority,Virtual Machines Easv4 Series
+DZH318Z0CSHB/003V,Standard_E32ds_v4,3.776,E32ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/003V,Standard_E32ds_v4,2.304,E32ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0BPVW/004Q,Standard_D4,0.448,D4/DS4 Low Priority,Virtual Machines D Series Windows
+DZH318Z0BPVW/004Q,Standard_D4,0.123,D4/DS4 Low Priority,Virtual Machines D Series Windows
+DZH318Z0H7DR/011K,Standard_FX24-12mds_v2,3.282,FX24-12mds v2,Virtual Machines FXmdsv2 Series
+DZH318Z0H7F2/00WX,Standard_FX64-16ms_v2,2.038286,FX64-16ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/00WX,Standard_FX64-16ms_v2,1.439771,FX64-16ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0F5F3/005R,Standard_E64as_v6,1.358358,E64as v6 Spot,Virtual Machines Easv6 Series Windows
+DZH318Z0F5F3/005R,Standard_E64as_v6,0.766614,E64as v6 Spot,Virtual Machines Easv6 Series Windows
+DZH318Z09B62/000J,Standard_EC64ads_v5,0.839658,EC64ads_v5 Spot,ECadsv5-series Linux
+DZH318Z0H7F2/007P,Standard_FX24ms_v2,0.694848,FX24ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/007P,Standard_FX24ms_v2,0.764408,FX24ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/007P,Standard_FX24ms_v2,0.490829,FX24ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0H7F2/007P,Standard_FX24ms_v2,0.539965,FX24ms v2 Spot,Virtual Machines FXmsv2 Series Windows
+DZH318Z0BPW8/0047,Standard_H16,3.508,H16,Virtual Machines H Series Windows
+DZH318Z0BPW8/0047,Standard_H16,1.807,H16,Virtual Machines H Series Windows
+DZH318Z0D1L4/0085,Standard_D48_v4,0.456422,D48 v4 Spot,Virtual Machines Dv4 Series
+DZH318Z0F5F1/006K,Standard_E96as_v6,5.722,E96as v6,Virtual Machines Easv6 Series
+DZH318Z0BXNX/0007,Standard_HC44rs,3.168,HC44rs,Virtual Machines HCS Series
+DZH318Z0LDRD/004Q,Standard_D2nds_v6,0.273,D2nds v6,Virtual Machines Dndv6 Series Windows
+DZH318Z0LDRD/004Q,Standard_D2nds_v6,0.181,D2nds v6,Virtual Machines Dndv6 Series Windows
+DZH318Z09B5X/0009,Standard_DC2ads_v5,0.078,DC2ads v5 Low Priority,DCadsv5-series Windows
+DZH318Z09B5X/0009,Standard_DC2ads_v5,0.0206,DC2ads v5 Low Priority,DCadsv5-series Windows
+DZH318Z0CSHC/003Z,Standard_E32s_v4,3.488,E32s v4,Virtual Machines Esv4 Series Windows
+DZH318Z0CSHC/003Z,Standard_E32s_v4,2.016,E32s v4,Virtual Machines Esv4 Series Windows
+DZH318Z0BPVN/00V5,Standard_E48s_v3,2.093,E48s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/00V5,Standard_E48s_v3,0.605,E48s v3 Low Priority,Virtual Machines ESv3 Series Windows
+DZH318Z0BQ4J/00C5,Standard_H8m,0.223793,H8m Spot,Virtual Machines H Series
+DZH318Z0BQ4S/009B,Standard_DS11,0.193,DS11,Virtual Machines DS Series
+DZH318Z0K7D1/00S9,Standard_M48ds_1_v3,3.532,Standard_M48ds_1_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/00S9,Standard_M48ds_1_v3,1.324,Standard_M48ds_1_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0BQ4S/00VT,Standard_DS1,0.014507,DS1 Spot,Virtual Machines DS Series
+DZH318Z0BQ4P/00CP,Standard_F2s,0.099,F2s,Virtual Machines FS Series
+DZH318Z0CSHC/004H,Standard_E20s_v4,2.18,E20s v4,Virtual Machines Esv4 Series Windows
+DZH318Z0CSHC/004H,Standard_E20s_v4,1.26,E20s v4,Virtual Machines Esv4 Series Windows
+DZH318Z0BPVM/014Q,Standard_D15i_v2,2.38,D15i v2/DS15i v2,Virtual Machines Dv2 Series Windows
+DZH318Z0BPVM/014Q,Standard_D15i_v2,1.853,D15i v2/DS15i v2,Virtual Machines Dv2 Series Windows
+DZH318Z0LDQN/008J,Standard_D128nls_v6,13.372,D128nls v6,Virtual Machines Dnlv6 Series Windows
+DZH318Z0LDQN/008J,Standard_D128nls_v6,7.484,D128nls v6,Virtual Machines Dnlv6 Series Windows
+DZH318Z0BQ35/018Q,Standard_B1ls,0.0052,B1ls,Virtual Machines BS Series
+DZH318Z0F5D3/00K7,Standard_M896ixds_24_v3,57.599942,M896ixds_24_v3 Spot,Virtual Machines Mdsv3 Very High Memory Series Linux
+DZH318Z0F5F1/04CR,Standard_E96-24as_v6,1.121512,E96-24as v6 Spot,Virtual Machines Easv6 Series
+DZH318Z0FRGC/0069,Standard_M128bds_3_v3,45.96,Standard_M128bds_3_v3,Virtual Machines Mbdsv3 Series
+DZH318Z0CSHB/00DB,Standard_E4-2ds_v4,0.472,E4-2ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/00DB,Standard_E4-2ds_v4,0.288,E4-2ds v4,Virtual Machines Edsv4 Series Windows
+DZH318Z0FXZ1/009H,Standard_F4as_v6,0.457,F4as v6,Virtual Machines Fasv6 Series Windows
+DZH318Z0FXZ1/009H,Standard_F4as_v6,0.273,F4as v6,Virtual Machines Fasv6 Series Windows
+DZH318Z0BX63/024D,Standard_M128s_v2,18.807,M128s_v2,Virtual Machines MSv2 Series Windows
+DZH318Z0BX63/024D,Standard_M128s_v2,12.919,M128s_v2,Virtual Machines MSv2 Series Windows
+DZH318Z0BPWH/00C9,Standard_E4_v3,0.436,E4 v3/E4s v3,Virtual Machines Ev3 Series Windows
+DZH318Z0BPWH/00C9,Standard_E4_v3,0.252,E4 v3/E4s v3,Virtual Machines Ev3 Series Windows
+DZH318Z093XK/00L3,Standard_E96-24as_v5,3.936,E96-24as v5 Low Priority,Virtual Machines Easv5 Series Windows
+DZH318Z093XK/00L3,Standard_E96-24as_v5,1.085,E96-24as v5 Low Priority,Virtual Machines Easv5 Series Windows
+DZH318Z08W0T/006R,Standard_D4as_v5,0.034968,D4as v5 Spot,Virtual Machines Dasv5 Series
+DZH318Z0CM93/0024,Standard_D2as_v4,0.0752,D2as v4 Low Priority,Virtual Machines Dasv4 Series Windows
+DZH318Z0CM93/0024,Standard_D2as_v4,0.0192,D2as v4 Low Priority,Virtual Machines Dasv4 Series Windows
+DZH318Z0LDR3/006F,Standard_E8nds_v6,1.225,E8nds v6,Virtual Machines Endv6 Series Windows
+DZH318Z0LDR3/006F,Standard_E8nds_v6,0.857,E8nds v6,Virtual Machines Endv6 Series Windows
+DZH318Z08M9H/007K,Standard_E64_v5,6.976,E64 v5,Virtual Machines Ev5 Series Windows
+DZH318Z08M9H/007K,Standard_E64_v5,4.032,E64 v5,Virtual Machines Ev5 Series Windows
+DZH318Z0LDPG/0083,Standard_E2ns_v6,0.0347,E2ns v6 Low Priority,Virtual Machines Env6 Series Linux
+DZH318Z0G1H0/0069,Standard_E8ps_v6,0.106161,E8ps v6 Spot,Virtual Machines Epsv6 Series
+DZH318Z0F5F3/0348,Standard_E32-8as_v6,3.379,E32-8as v6,Virtual Machines Easv6 Series Windows
+DZH318Z0F5F3/0348,Standard_E32-8as_v6,1.907,E32-8as v6,Virtual Machines Easv6 Series Windows
+DZH318Z0LDRF/009B,Standard_D48nds_v6,4.335,D48nds v6,Virtual Machines Dndv6 Series Linux
+DZH318Z0F5F3/006L,Standard_E4as_v6,0.422,E4as v6,Virtual Machines Easv6 Series Windows
+DZH318Z0F5F3/006L,Standard_E4as_v6,0.238,E4as v6,Virtual Machines Easv6 Series Windows
+DZH318Z0FXBW/0020,Standard_L32aos_v4,5.088,L32aos v4,Virtual Machines Laosv4 Series Windows
+DZH318Z0FXBW/0020,Standard_L32aos_v4,3.616,L32aos v4,Virtual Machines Laosv4 Series Windows
+DZH318Z0F5F9/008H,Standard_D16ads_v6,1.648,D16ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0F5F9/008H,Standard_D16ads_v6,0.912,D16ads v6,Virtual Machines Dadsv6 Series Windows
+DZH318Z0FD26/01GK,Standard_M832is-208_16_v3,163.856,Standard_M832-208is_16_v3,Virtual Machines Msv3 High Memory Series Linux
+DZH318Z0F6ZD/0076,Standard_EC4as_v6,0.169,EC4asv6 Low Priority,Virtual Machines ECasv6 series Windows
+DZH318Z0F6ZD/0076,Standard_EC4as_v6,0.0477,EC4asv6 Low Priority,Virtual Machines ECasv6 series Windows
+DZH318Z0M7Z3/0012,Standard_DC96es_v6,0.894062,DC96esv6 Spot,Virtual Machines DCesv6 Series
+DZH318Z0K7D1/020S,Standard_M96ds-24_1_v3,4.4136,Standard_M96-24ds_1_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0K7D1/020S,Standard_M96ds-24_1_v3,1.986,Standard_M96-24ds_1_v3 Low Priority,Virtual Machines Mdsv3 Medium Memory Series Windows
+DZH318Z0FRGB/00GP,Standard_M176bds_4_v3,13.107864,Standard_M176bds_4_v3 Spot,Virtual Machines Mbdsv3 Series Windows
+DZH318Z0FRGB/00GP,Standard_M176bds_4_v3,11.610984,Standard_M176bds_4_v3 Spot,Virtual Machines Mbdsv3 Series Windows
+DZH318Z09B68/000F,Standard_EC32as_v5,1.808,EC32as_v5,ECasv5-series Linux
+DZH318Z0F5F8/007Z,Standard_D96ads_v6,1.094,D96ads v6 Low Priority,Virtual Machines Dadsv6 Series
+DZH318Z08M9V/00HJ,Standard_D8_v5,0.301,D8 v5 Low Priority,Virtual Machines Dv5 Series Windows
+DZH318Z08M9V/00HJ,Standard_D8_v5,0.0768,D8 v5 Low Priority,Virtual Machines Dv5 Series Windows
+DZH318Z0TBL1/000D,Standard_E64-16ads_v7,1.402632,E64-16ads v7 Spot,Virtual Machines Eadsv7 Series Windows
+DZH318Z0TBL1/000D,Standard_E64-16ads_v7,0.858581,E64-16ads v7 Spot,Virtual Machines Eadsv7 Series Windows
+DZH318Z0G1GS/0064,Standard_E4pds_v6,0.067298,E4pds v6 Spot,Virtual Machines Epdsv6 Series
+DZH318Z0TBJG/00PB,Standard_E4as_v7,0.238,E4as v7,Virtual Machines Easv7 Series
+DZH318Z092QW/0071,Standard_E16as_v5,0.656,E16as v5 Low Priority,Easv5 Series CloudServices
+DZH318Z0TBJM/0028,Standard_F16ads_v7,0.389558,F16ads v7 Spot,Virtual Machines Fadsv7 Series Windows
+DZH318Z0TBJM/0028,Standard_F16ads_v7,0.253546,F16ads v7 Spot,Virtual Machines Fadsv7 Series Windows
+DZH318Z0F5F9/000B,Standard_D8ads_v6,0.33,D8ads v6 Low Priority,Virtual Machines Dadsv6 Series Windows
+DZH318Z0F5F9/000B,Standard_D8ads_v6,0.0912,D8ads v6 Low Priority,Virtual Machines Dadsv6 Series Windows
+DZH318Z0BX5L/03HX,Standard_M64ms_v2,2.026,M64ms_v2 Low Priority,Virtual Machines MSv2 Series
+DZH318Z0F5DZ/009H,Standard_E4ads_v6,0.095274,E4ads v6 Spot,Virtual Machines Eadsv6 Series Windows
+DZH318Z0F5DZ/009H,Standard_E4ads_v6,0.05829,E4ads v6 Spot,Virtual Machines Eadsv6 Series Windows
+DZH318Z0BDCH/0082,Standard_EC32ads_cc_v5,2.096,EC32adscc v5,Virtual Machines ECadsccv5 Series
+DZH318Z0D1L4/008S,Standard_D2_v4,0.019018,D2 v4 Spot,Virtual Machines Dv4 Series
+DZH318Z0F5F4/0003,Standard_D96als_v6,0.772,D96als v6 Low Priority,Virtual Machines Dalsv6 Series
+DZH318Z0G1GB/0046,Standard_D48ps_v6,0.39547,D48ps v6 Spot,Virtual Machines Dpsv6 Series
+DZH318Z0M7Z3/0013,Standard_DC128es_v6,6.451,DC128esv6,Virtual Machines DCesv6 Series
+DZH318Z08W0T/006K,Standard_D64as_v5,2.752,D64as v5,Virtual Machines Dasv5 Series
+DZH318Z0FRGB/00FX,Standard_M128bds_v3,3.25248,Standard_M128bds_v3 Spot,Virtual Machines Mbdsv3 Series Windows
+DZH318Z0FRGB/00FX,Standard_M128bds_v3,2.164008,Standard_M128bds_v3 Spot,Virtual Machines Mbdsv3 Series Windows
+DZH318Z0CM92/004G,Standard_E4as_v4,0.080573,E4as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004G,Standard_E4as_v4,0.088639,E4as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004G,Standard_E4as_v4,0.04657,E4as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z0CM92/004G,Standard_E4as_v4,0.051232,E4as v4 Spot,Virtual Machines Easv4 Series Windows
+DZH318Z08Q74/002K,Standard_FX48mds,6.672,FX48mds,Virtual Machines FX Series Windows
+DZH318Z08Q74/002K,Standard_FX48mds,4.464,FX48mds,Virtual Machines FX Series Windows
+DZH318Z0BPW1/0013,Standard_A8m_v2,0.72,A8m v2,Virtual Machines Av2 Series Windows
+DZH318Z0BPW1/0013,Standard_A8m_v2,0.475,A8m v2,Virtual Machines Av2 Series Windows
+DZH318Z0BQ4W/04VD,Standard_M16ms,0.56789,M16ms Spot,Virtual Machines MS Series
+DZH318Z096T1/07Q9,Standard_E4-2s_v5,0.107518,E4-2s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/07Q9,Standard_E4-2s_v5,0.105686,E4-2s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/07Q9,Standard_E4-2s_v5,0.062118,E4-2s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/07Q9,Standard_E4-2s_v5,0.057506,E4-2s v5 Spot,Virtual Machines Esv5 Series Windows
+DZH318Z0TBL2/00BJ,Standard_E128-64ads_v7,9.293,E128-64ads v7,Virtual Machines Eadsv7 Series
+DZH318Z0TBKC/006H,Standard_F4ams_v7,0.542,F4ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0TBKC/006H,Standard_F4ams_v7,0.358,F4ams v7,Virtual Machines Famsv7 Series Windows
+DZH318Z0G1GS/006J,Standard_E48pds_v6,2.808,E48pds v6,Virtual Machines Epdsv6 Series
+DZH318Z0BPVW/00H1,Standard_D13,0.199162,D13/DS13 Spot,Virtual Machines D Series Windows
+DZH318Z0BPVW/00H1,Standard_D13,0.145256,D13/DS13 Spot,Virtual Machines D Series Windows
+DZH318Z0K9KC/00BP,Standard_B2s_v2,0.037,B2s v2 Low Priority,Bsv2 Series Cloud Services
+DZH318Z0BPVN/005B,Standard_E16s_v3,1.744,E16s v3,Virtual Machines ESv3 Series Windows
+DZH318Z0BPVN/005B,Standard_E16s_v3,1.008,E16s v3,Virtual Machines ESv3 Series Windows
+DZH318Z0FRG8/0059,Standard_M128bs_v3,14.11,Standard_M128bs_v3,Virtual Machines Mbsv3 Series Windows
+DZH318Z0FRG8/0059,Standard_M128bs_v3,11.16,Standard_M128bs_v3,Virtual Machines Mbsv3 Series Windows
+DZH318Z0BPWJ/000B,Standard_F72s_v2,2.344,F72s v2 Low Priority,Virtual Machines FSv2 Series Windows
+DZH318Z0BPWJ/000B,Standard_F72s_v2,0.609,F72s v2 Low Priority,Virtual Machines FSv2 Series Windows
+DZH318Z0BX5L/039J,Standard_M128ms_v2,5.254,M128ms_v2 Low Priority,Virtual Machines MSv2 Series
+DZH318Z0FD2W/01J2,Standard_M416ds-104_8_v3,77.42196,Standard_M416-104ds_8_v3,Virtual Machines Mdsv3 High Memory Series Linux
+DZH318Z0CF0K/0018,Standard_DC4s_v2,0.384,DC4s v2,Virtual Machines DCSv2 Series
+DZH318Z0H7F3/00SJ,Standard_FX48-24ms_v2,5.312,FX48-24ms v2,Virtual Machines FXmsv2 Series
+DZH318Z08M9X/008N,Standard_D48_v5,2.304,D48 v5,Virtual Machines Dv5 Series
+DZH318Z0FD25/002F,Standard_M832is_16_v3,202.128,Standard_M832is_16_v3,Virtual Machines Msv3 High Memory Series Windows
+DZH318Z0FD25/002F,Standard_M832is_16_v3,163.856,Standard_M832is_16_v3,Virtual Machines Msv3 High Memory Series Windows
+DZH318Z08M9R/00CJ,Standard_E8d_v5,0.127008,E8d v5 Spot,Virtual Machines Edv5 Series
+DZH318Z0BPW5/0265,Standard_M16-8ms,1.686,M16-8ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0BPW5/0265,Standard_M16-8ms,0.6146,M16-8ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z08W0R/000L,Standard_D96as_v5,8.544,D96as v5,Dasv5 Series Cloud Services
+DZH318Z0M7Z0/00BQ,Standard_DC8es_v6,0.142481,DC8esv6 Spot,Virtual Machines DCesv6 Series Windows
+DZH318Z0M7Z0/00BQ,Standard_DC8es_v6,0.074474,DC8esv6 Spot,Virtual Machines DCesv6 Series Windows
+DZH318Z08LV1/00BQ,Standard_M64ds_v2,1.334,M64ds_v2 Low Priority,Virtual Machines MdSv2 Series
+DZH318Z0BPT4/00D6,Standard_G1,0.55,G1/GS1,Virtual Machines G Series
+DZH318Z096T1/04J7,Standard_E96-24s_v5,10.464,E96-24s v5,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/04J7,Standard_E96-24s_v5,6.048,E96-24s v5,Virtual Machines Esv5 Series Windows
+DZH318Z0BQ4R/047L,Standard_E32s_v3,0.379814,E32s v3 Spot,Virtual Machines ESv3 Series
+DZH318Z0FRG9/0054,Standard_M64bs_v3,1.031184,Standard_M64bs_v3 Spot,Virtual Machines Mbsv3 Series
+DZH318Z0BPW5/0024,Standard_M128ms,14.326,M128ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0BPW5/0024,Standard_M128ms,5.338,M128ms Low Priority,Virtual Machines MS Series Windows
+DZH318Z0GNHB/03TD,Standard_D192s_v6,9.677,D192s v6,Virtual Machines Dsv6 Series
+DZH318Z093XK/00LR,Standard_E32-16as_v5,1.312,E32-16as v5 Low Priority,Virtual Machines Easv5 Series Windows
+DZH318Z093XK/00LR,Standard_E32-16as_v5,0.362,E32-16as v5 Low Priority,Virtual Machines Easv5 Series Windows
+DZH318Z0GNH7/00MJ,Standard_E128-64s_v6,14.355,E128-64s v6,Virtual Machines Esv6 Series Windows
+DZH318Z0GNH7/00MJ,Standard_E128-64s_v6,8.467,E128-64s v6,Virtual Machines Esv6 Series Windows
+DZH318Z096SL/04GN,Standard_E96-24ds_v5,11.328,E96-24ds v5,Virtual Machines Edsv5 Series Windows
+DZH318Z096SL/04GN,Standard_E96-24ds_v5,6.912,E96-24ds v5,Virtual Machines Edsv5 Series Windows
+DZH318Z0K9K9/01H3,Standard_B4ls_v2,0.1323,B4ls v2 Spot,Virtual Machines Bsv2 Series
+DZH318Z0BX5L/0233,Standard_M416-104ms_v2,18.32292,M416-104ms_v2 Spot,Virtual Machines MSv2 Series
+DZH318Z0BPVT/001C,Standard_F16,1.532,F16/F16s,Virtual Machines F Series Windows
+DZH318Z0BPVT/001C,Standard_F16,0.796,F16/F16s,Virtual Machines F Series Windows
+DZH318Z08MC2/00JB,Standard_D4d_v5,0.050036,D4d v5 Spot,Virtual Machines Ddv5 Series
+DZH318Z0D1L6/00CG,Standard_D32d_v4,1.312,D32d v4 Low Priority,Virtual Machines Ddv4 Series Windows
+DZH318Z0D1L6/00CG,Standard_D32d_v4,0.362,D32d v4 Low Priority,Virtual Machines Ddv4 Series Windows
+DZH318Z0K9JM/009M,Standard_B8ps_v2,0.122,B8ps v2 Low Priority,Bpsv2 Series Cloud Services
+DZH318Z09JCM/00D5,Standard_NV12ads_A10_v5,1.46,NV12ads A10 v5,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z09JCM/00D5,Standard_NV12ads_A10_v5,0.908,NV12ads A10 v5,Virtual Machines NVadsA10v5 Series Windows
+DZH318Z0BQPW/02M0,Standard_DS11-1_v2,0.106,DS11-1 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z0BQPW/02M0,Standard_DS11-1_v2,0.037,DS11-1 v2 Low Priority,Virtual Machines DSv2 Series Windows
+DZH318Z08W0T/0075,Standard_D48as_v5,0.419611,D48as v5 Spot,Virtual Machines Dasv5 Series
+DZH318Z0H7F3/00T6,Standard_FX32-8ms_v2,0.708,FX32-8ms v2 Low Priority,Virtual Machines FXmsv2 Series
+DZH318Z0TBKD/00NZ,Standard_F32-8ams_v7,2.864,F32-8ams v7,Virtual Machines Famsv7 Series
+DZH318Z0BXNH/009T,Standard_HC44-16rs,1.474528,HC44-16rs Spot,Virtual Machines HCS Series Windows
+DZH318Z0BXNH/009T,Standard_HC44-16rs,0.857261,HC44-16rs Spot,Virtual Machines HCS Series Windows
+DZH318Z0TBKR/0060,Standard_F80alds_v7,5.724,F80alds v7,Virtual Machines Faldsv7 Series
+DZH318Z0FXZ1/009V,Standard_F32as_v6,0.780617,F32as v6 Spot,Virtual Machines Fasv6 Series Windows
+DZH318Z0FXZ1/009V,Standard_F32as_v6,0.466492,F32as v6 Spot,Virtual Machines Fasv6 Series Windows
+DZH318Z0TBKC/00M6,Standard_F64-32ams_v7,1.602586,F64-32ams v7 Spot,Virtual Machines Famsv7 Series Windows
+DZH318Z0TBKC/00M6,Standard_F64-32ams_v7,1.058534,F64-32ams v7 Spot,Virtual Machines Famsv7 Series Windows
+DZH318Z0F5F8/008S,Standard_D2ads_v6,0.114,D2ads v6,Virtual Machines Dadsv6 Series
+DZH318Z0CM2B/003J,Standard_D96a_v4,0.912384,D96a v4/D96as v4 Spot,Virtual Machines Dav4 Series
+DZH318Z0GNH6/00PK,Standard_E4s_v6,0.265,E4s v6,Virtual Machines Esv6 Series
+DZH318Z096T1/04MT,Standard_E16s_v5,1.744,E16s v5,Virtual Machines Esv5 Series Windows
+DZH318Z096T1/04MT,Standard_E16s_v5,1.008,E16s v5,Virtual Machines Esv5 Series Windows
+DZH318Z0TBJR/009F,Standard_F80as_v7,5.464,F80as v7,Virtual Machines Fasv7 Series
+DZH318Z0D1L2/00V9,Standard_D8d_v4,0.0904,D8d v4 Low Priority,Virtual Machines Ddv4 Series
+DZH318Z09LR5/0002,Standard_E96bs_v5,1.632086,E96bs v5 Spot,Virtual Machines Ebsv5 Series
+DZH318Z0CSHL/0415,Standard_E80is_v4,1.008,E80is v4 Low Priority,Virtual Machines Esv4 Series
+DZH318Z0BPW5/01MN,Standard_M128-32ms,6.618427,M128-32ms Spot,Virtual Machines MS Series Windows
+DZH318Z0BPW5/01MN,Standard_M128-32ms,4.931942,M128-32ms Spot,Virtual Machines MS Series Windows
+DZH318Z0D1L3/00L3,Standard_E64_v4,6.976,E64 v4,Virtual Machines Ev4 Series Windows
+DZH318Z0D1L3/00L3,Standard_E64_v4,4.032,E64 v4,Virtual Machines Ev4 Series Windows
+DZH318Z0FD2D/003Q,Standard_M624ds_12_v3,144.83694,Standard_M624ds_12_v3,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z0FD2D/003Q,Standard_M624ds_12_v3,116.13294,Standard_M624ds_12_v3,Virtual Machines Mdsv3 High Memory Series Windows
+DZH318Z08M9R/00D6,Standard_E64d_v5,4.608,E64d v5,Virtual Machines Edv5 Series
+DZH318Z0LDRD/004P,Standard_D16nds_v6,0.872,D16nds v6 Low Priority,Virtual Machines Dndv6 Series Windows
+DZH318Z0LDRD/004P,Standard_D16nds_v6,0.289,D16nds v6 Low Priority,Virtual Machines Dndv6 Series Windows
+DZH318Z0CSHB/002H,Standard_E64-32ds_v4,3.021,E64-32ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0CSHB/002H,Standard_E64-32ds_v4,0.922,E64-32ds v4 Low Priority,Virtual Machines Edsv4 Series Windows
+DZH318Z0BDL9/0068,Standard_DC16ads_cc_v5,0.165047,DC16adscc v5 Spot,Virtual Machines DCadsccv5 Series
+DZH318Z0M7XV/001Z,Standard_EC8es_v6,0.097759,EC8esv6 Spot,Virtual Machines ECesv6 Series
+DZH318Z0FRGB/00G8,Standard_M128-64bds_v3,17.6,Standard_M128-64bds_v3,Virtual Machines Mbdsv3 Series Windows
+DZH318Z0FRGB/00G8,Standard_M128-64bds_v3,11.71,Standard_M128-64bds_v3,Virtual Machines Mbdsv3 Series Windows
+DZH318Z0K9K9/01G1,Standard_B16s_v2,0.666,B16s v2,Virtual Machines Bsv2 Series
+DZH318Z0G1GP/0001,Standard_D64pls_v6,0.465645,D64pls v6 Spot,Virtual Machines Dplsv6 Series
+DZH318Z0BQM3/006M,Standard_L48s_v2,0.761155,L48s v2 Spot,Virtual Machines LSv2 Series
+DZH318Z0BQ4R/03C4,Standard_E48s_v3,3.024,E48s v3,Virtual Machines ESv3 Series
+DZH318Z09LQP/0042,Standard_E8bds_v5,0.149832,E8bds v5 Spot,Virtual Machines Ebdsv5 Series
+DZH318Z09LQP/0042,Standard_E8bds_v5,0.147294,E8bds v5 Spot,Virtual Machines Ebdsv5 Series
+DZH318Z0GNH6/0033,Standard_E16-4s_v6,0.195518,E16-4s v6 Spot,Virtual Machines Esv6 Series
+DZH318Z0BX5L/0236,Standard_M208-52ms_v2,8.924,M208-52ms_v2 Low Priority,Virtual Machines MSv2 Series
+DZH318Z0BQ4B/00HF,Standard_D3,0.308,D3/DS3,Virtual Machines D Series
