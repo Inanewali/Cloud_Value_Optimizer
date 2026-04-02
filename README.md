@@ -1,36 +1,22 @@
 # Cloud Value Optimizer
 
-[![GitHub](https://img.shields.io/badge/GitHub-Inanewali%2FCloud__Value__Optimizer-blue?logo=github)](https://github.com/Inanewali/Cloud_Value_Optimizer)
-[![Status](https://img.shields.io/badge/Status-Active-success)]()
-[![R](https://img.shields.io/badge/Language-R-276DC3?logo=r)]()
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+I built this project to identify underpriced Azure Virtual Machines by combining real-time pricing data with CPU benchmark performance metrics. Basically, I wanted to find the best bang for your buck in Azure compute instances.
 
-A comprehensive analysis tool that identifies underpriced Azure Virtual Machines by combining real-time pricing data with CPU benchmark performance metrics.
+**Check it out on GitHub**: [github.com/Inanewali/Cloud_Value_Optimizer](https://github.com/Inanewali/Cloud_Value_Optimizer)
 
-**📊 [View Project on GitHub](https://github.com/Inanewali/Cloud_Value_Optimizer)** | **📈 Power BI Dashboard Included**
+## What This Does
 
-## 🎯 Project Overview
+Cloud Value Optimizer helps identify exceptional value in Azure VM instances by analyzing the relationship between compute performance and hourly pricing. I fetched pricing data from the Azure API and matched it with CPU benchmark scores to spot instances offering the best performance-to-price ratio.
 
-Cloud Value Optimizer helps organizations find exceptional value in Azure VM instances by analyzing the relationship between compute performance and hourly pricing. The project fetches Azure pricing data from the official Azure Retail Prices API and matches it with CPU benchmark scores from cpubenchmark.net to identify instances offering the best performance-to-price ratio.
+The whole pipeline is automated - it pulls live data, joins it intelligently, runs statistical analysis, and gives you actionable insights about which VMs are actually underpriced.
 
-## Key Features
+## What I Did Here
 
-- **Automated Data Pipeline**: Fetches live Azure VM pricing and CPU benchmark data
-- **Intelligent Data Matching**: Joins pricing with performance metrics by CPU type
-- **Statistical Analysis**: Multiple regression models to understand pricing patterns
-- **Value Identification**: Highlights underpriced instances for cost optimization
-- **Power BI Integration**: Exports analysis results for business intelligence dashboards
-
-## 🌐 View Online
-
-This is a **live, production-quality analytics project** available on GitHub with complete documentation and results:
-
-- **GitHub Repository**: [github.com/Inanewali/Cloud_Value_Optimizer](https://github.com/Inanewali/Cloud_Value_Optimizer)
-- **Full Source Code**: All 4 R scripts included with detailed comments
-- **Analysis Results**: CSV exports and Power BI dashboard ready for business use
-- **Complete Documentation**: README with methodology, findings, and recommendations
-
-Perfect for demonstrating **data analysis, statistical modeling, and cloud optimization** expertise.
+- **Automated the data fetching** from Azure's pricing API and CPU benchmark websites
+- **Joined datasets** intelligently on CPU types to connect pricing with performance
+- **Built statistical models** to understand how price relates to performance (and found some interesting patterns)
+- **Identified underpriced instances** - AMD VMs are getting seriously undervalued
+- **Created visualizations** showing the pricing trends
 
 ## Project Structure
 
@@ -47,152 +33,110 @@ Perfect for demonstrating **data analysis, statistical modeling, and cloud optim
 └── README.md                   # This file
 ```
 
-## 💼 Skills Demonstrated
-
-This project showcases expertise across multiple professional domains:
-
-**Data Analysis & Statistics**
-- Statistical modeling (OLS regression) with R²/F-statistics interpretation
-- Multivariate regression with interaction terms
-- Residual analysis and model diagnostics
-- Data visualization and exploratory analysis
-
-**Programmatic Skills**
-- R programming (tidyverse, ggplot2)
-- REST API integration (Azure Retail Prices API)
-- Web scraping with CSS selectors (rvest)
-- Data pipeline automation and error handling
-
-**Cloud & Cost Optimization**
-- Azure VM pricing structures and regions
-- Cost-performance trade-off analysis
-- Cloud optimization methodologies
-- Business value identification
-
-**Business Analytics**
-- Data-driven decision making
-- Executive summary presentation
-- Power BI dashboard development
-- Actionable insights and recommendations
-
 ## Analysis Results
 
-### Key Findings
+### What I Found
 
-1. **Price Elasticity**: VM pricing scales almost linearly with vCPU count (elasticity = 0.976)
-   - Log-log regression model: R² = 0.700 (best fit)
+1. **Price scales with vCPUs almost perfectly** - The elasticity is 0.976, meaning if you double the CPUs, you roughly double the price. My log-log model nailed this (R² = 0.700).
 
-2. **RAM Impact**: Each additional GB of RAM adds approximately $0.0056/hour to the price
-   - RAM-adjusted model: R² = 0.436
+2. **RAM is actually expensive** - Each extra GB adds about $0.0056/hour. That's where a lot of the pricing premium comes from.
 
-3. **Top Undervalued Instances**:
-   - Standard_E112ias_v5 (AMD) - Fair price: $5.60/hr vs Actual: $2.46/hr
-   - Standard_E64as_v4 (AMD) - Fair price: $3.02/hr vs Actual: $0.806/hr
-   - Standard_E64-32as_v4 (AMD) - Fair price: $3.02/hr vs Actual: $1.29/hr
+3. **Some instances are way underpriced** - Like seriously:
+   - Standard_E112ias_v5 should be ~$5.60/hr but it's only $2.46/hr
+   - Standard_E64as_v4 should be ~$3.02/hr but it's only $0.806/hr
+   
+   AMD instances in general are undervalued compared to their performance.
 
-4. **Data Coverage**: 59 VM instances analyzed across 4 unique CPU types
+4. **I analyzed 59 VM instances** across 4 CPU types. The data was clean enough to work with after joining the pricing and benchmark datasets.
 
-## Running the Analysis
+## How to Run This
 
-### Prerequisites
+Want to see how I did it? Here's what you need:
 
-- **R 4.3.x or later**
-- Required packages: `httr`, `rvest`, `dplyr`, `tidyr`, `readr`, `ggplot2`
+**Requirements:**
+- R 4.3 or later
+- Packages: httr, rvest, dplyr, tidyr, readr, ggplot2
 
-### Installation
-
-1. Clone this repository:
+**Steps:**
 ```bash
 git clone https://github.com/Inanewali/Cloud_Value_Optimizer.git
 cd Cloud_Value_Optimizer
 ```
 
-2. Install R packages (run in R):
+2. Install packages:
 ```r
 install.packages(c("httr", "rvest", "dplyr", "tidyr", "readr", "ggplot2"))
 ```
 
-### Execution Steps
-
-Run the analysis pipeline in order:
-
+3. Run the pipeline:
 ```bash
-# 1. Fetch Azure pricing data from the API
+# 1. Get Azure pricing
 Rscript 01_fetch_prices.R
 
-# 2. Scrape CPU benchmark data
+# 2. Grab CPU benchmarks  
 Rscript 02_scrape_benchmarks.R
 
-# 3. Clean and join the datasets
+# 3. Join and clean the data
 Rscript 03_clean_data.R
 
-# 4. Perform statistical analysis
+# 4. Run the analysis
 Rscript 04_analysis.R
 ```
 
-Alternatively, open each file in RStudio and run line-by-line for interactive analysis.
+Or just open them in RStudio and run interactively - whatever works for you.
 
-## Data Sources
+## Where the Data Comes From
 
-- **Azure Pricing**: [Azure Retail Prices API](https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices)
-- **CPU Benchmarks**: [CPU Benchmark - High End CPUs](https://www.cpubenchmark.net/high_end_cpus.html)
+- **Azure Pricing API** - Real-time pricing data for VMs in US East
+- **cpubenchmark.net** - CPU performance scores (web scraped)
 
-## Methodology
+## How I Built It
 
-### 1. Data Collection
-- Fetches Virtual Machines pricing from US East region via REST API
-- Scrapes CPU benchmark scores from cpubenchmark.net
-- Implements pagination and error handling
+**1. Data Collection**
+- Hit the Azure API to get pricing data for US East VMs
+- Scraped cpubenchmark.net for the latest CPU scores
+- Handled pagination and error cases
 
-### 2. Data Integration
-- Joins datasets on CPU type (e.g., "EPYC 7763", "EPYC 7452")
-- Extracts instance configurations (vCPU count, RAM)
-- Handles many-to-many relationships between pricing and benchmarks
+**2. Joining the Data**
+- Matched pricing records to benchmarks by CPU type (EPYC, Xeon, etc.)
+- Extracted vCPU count and RAM from instance names
+- Dealt with the fact that one CPU type maps to multiple VM instances
 
-### 3. Statistical Modeling
-- **Model 1**: Simple performance-price relationship
-- **Model 2**: Adds RAM as explanatory variable (best interpretability)
-- **Model 3**: Evaluates CPU brand premium (AMD vs Intel)
-- **Model 4**: Log-log elasticity model (best predictive fit)
+**3. Regression Analysis**
+- Tried 4 different models to understand the price-performance relationship
+- Simple model (just performance), then added RAM, then brand, then tried log-log
+- The log-log model worked best (R² = 0.700)
 
-### 4. Value Analysis
-- Calculates residuals to identify over/underpriced instances
-- Fair pricing estimated from regression model
-- Visualizations comparing actual vs. expected pricing
+**4. Finding the Good Deals**
+- Used residuals from the model to find instances priced way below expectations
+- Identified AMD instances as the best value overall
 
-## Output Files
+## What's in This Repo
 
-| File | Purpose |
-|------|---------|
-| `azure_prices_raw.csv` | Raw Azure pricing API response |
-| `cpu_benchmarks_raw.csv` | Raw benchmark data from web scrape |
-| `final_cloud_data.csv` | Cleaned dataset with instance type, CPU, mark, price |
-| `final_data_for_powerbi.csv` | Analysis results with predictions and residuals |
-| `Rplots.pdf` | Visualizations (scatter plots, regression fits) |
-| `Final Project Cloud Optimizer.pbix` | Interactive Power BI dashboard |
+- `azure_prices_raw.csv` - The raw pricing data I pulled from Azure
+- `cpu_benchmarks_raw.csv` - Raw benchmark scores from the web scrape
+- `final_cloud_data.csv` - Cleaned data after joining pricing and benchmarks
+- `final_data_for_powerbi.csv` - My analysis results (predictions, residuals, etc.)
+- `Rplots.pdf` - Some charts showing the analysis
+- `Final Project Cloud Optimizer.pbix` - Power BI dashboard if you want to explore interactively
 
-## Insights & Recommendations
+## What I Learned
 
-### Cost Optimization Opportunities
+**AMD is genuinely cheaper** - The EPYC instances are consistently underpriced compared to what the regression model predicts. If you're looking for cost savings, go AMD.
 
-1. **AMD Advantage**: AMD-based instances (EPYC series) show consistent undervaluation
-2. **High-Memory Sweet Spot**: E64 and E112 series offer exceptional value per unit
-3. **Performance Vs. Price Trade-offs**: Some D-series instances offer competitive performance at lower tiers
+**Memory is expensive** - A big chunk of the price premium comes from having more RAM. If you can use smaller instances with less memory, you'll save a lot.
 
-### Next Steps
+**Weird sweet spots** - Some instance types are just weirdly underpriced (like the E112ias), probably because they're not as popular. Those are the ones to go after if they match your workload.
 
-- Monitor pricing trends over time to identify seasonal patterns
-- Extend analysis to other Azure regions
-- Integrate with Azure Cost Management APIs for organization-wide optimization
-- Automate recommendations based on workload requirements
+**The D-series could be smarter** - If you don't need the memory, some D-series instances offer decent price-to-performance compared to the E-series.
 
-## Limitations
+## Limitations (Things to Keep in Mind)
 
-- Analysis based on snapshot data from April 1, 2026
-- Limited to US East region; regional variations not captured
-- CPU matching reliant on naming conventions; some instances may be unmatched
-- Benchmark scores reflect synthetic workloads; real-world performance varies
-- Spot and reserved instance pricing not included
+- This is a snapshot from April 1, 2026. Prices change.
+- I only looked at US East. Azure has like 30+ regions and pricing varies.
+- CPU matching relies on naming conventions. Some instances might not have matched properly.
+- Benchmark scores are synthetic - real-world performance depends on your specific workload.
+- Spot and reserved instances aren't in here - just on-demand pricing.
 
 ## Future Enhancements
 
@@ -202,27 +146,23 @@ Alternatively, open each file in RStudio and run line-by-line for interactive an
 - [ ] API automation for weekly/monthly updates
 - [ ] Cost simulation tool for capacity planning
 
-## Technologies Used
+## What I Used to Build This
 
-- **R**: Data pipeline, analysis, statistical modeling
-- **R Packages**: httr, rvest, dplyr, tidyr, readr, ggplot2
-- **Power BI**: Dashboard and visualization
-- **Azure API**: Cloud pricing data
-- **Web Scraping**: CPU benchmark data collection
+- R for everything (tidyverse, ggplot2, statistical modeling)
+- Azure API for pricing data
+- Web scraping with rvest
+- Power BI to visualize the results
+- Git for version control
 
-## Contact & Support
+## Share This
 
-For questions or improvements, please open an issue on the [GitHub repository](https://github.com/Inanewali/Cloud_Value_Optimizer).
+If you found this interesting or it's relevant to your work, feel free to share it:
 
-## 🔗 Share on LinkedIn
-
-This project demonstrates real-world data analysis and cloud optimization skills. Perfect for your professional profile:
-
-> 📊 **Cloud Value Optimizer** – A data-driven analysis tool identifying underpriced Azure VMs by combining pricing APIs with CPU benchmarks. Statistical modeling (R² = 0.70), complete with Power BI dashboard and automated pipeline.
+> I built **Cloud Value Optimizer** – an analysis tool that found some surprisingly underpriced Azure VMs by combining pricing data with CPU benchmarks. Built the whole thing in R with statistical modeling (log-log regression: R² = 0.70) and a Power BI dashboard.
 >
-> **GitHub**: [github.com/Inanewali/Cloud_Value_Optimizer](https://github.com/Inanewali/Cloud_Value_Optimizer)
-> 
-> Skills: Data Analysis | Statistical Modeling | R Programming | Azure Cloud | Business Analytics
+> Check it out: [github.com/Inanewali/Cloud_Value_Optimizer](https://github.com/Inanewali/Cloud_Value_Optimizer)
+>
+> Key takeaway: AMD instances are getting seriously undervalued right now.
 
 ---
 
