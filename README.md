@@ -138,6 +138,17 @@ Or just open them in RStudio and run interactively - whatever works for you.
 - Benchmark scores are synthetic - real-world performance depends on your specific workload.
 - Spot and reserved instances aren't in here - just on-demand pricing.
 
+## Dashboard & Visualizations
+
+I created a Power BI dashboard that makes it easy to explore the data. It includes:
+
+- **Price Efficiency Analysis** - Scatter plot showing performance (GeekBench Score) vs hourly price, color-coded by value rating
+- **Cost Efficiency Leaderboard** - Rankings of instances by their "bang for buck" ratio
+- **Recommended Deal List** - Top underpriced instances with their total performance score and combined hourly cost
+- **Filter by Memory (RAM)** - Interactive matrix to slice instances by RAM configuration
+
+The dashboard file (`Final Project Cloud Optimizer.pbix`) is in the repo if you want to download and explore it in Power BI Desktop.
+
 ## Future Enhancements
 
 - [ ] Multi-region analysis
