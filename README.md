@@ -154,16 +154,6 @@ Or just open them in RStudio and run interactively - whatever works for you.
 - Power BI to visualize the results
 - Git for version control
 
-## Share This
-
-If you found this interesting or it's relevant to your work, feel free to share it:
-
-> I built **Cloud Value Optimizer** – an analysis tool that found some surprisingly underpriced Azure VMs by combining pricing data with CPU benchmarks. Built the whole thing in R with statistical modeling (log-log regression: R² = 0.70) and a Power BI dashboard.
->
-> Check it out: [github.com/Inanewali/Cloud_Value_Optimizer](https://github.com/Inanewali/Cloud_Value_Optimizer)
->
-> Key takeaway: AMD instances are getting seriously undervalued right now.
-
 ---
 
 ## License
